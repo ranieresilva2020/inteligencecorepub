@@ -1,0 +1,16 @@
+{
+ "produto": "InteligenceCore",
+ "atualizadoEm": "2026-12-13",
+ "versoes": [
+  {
+   "versao": "2.111.0",
+   "build": "20261213.10",
+   "data": "2026-12-13",
+   "titulo": "Pergunte ao IC: perguntas em linguagem natural",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.111.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.111.0/Instalador-Paineis-e-Modulos-2.111.0.zip",
+   "sha256": "e77ffb9c09f41a59c23eff93f88fcc70d93fb17bdab4ef1f6382738ce0d275fa",
+   "bytes": 206532439
+  }
+ ]
+}
