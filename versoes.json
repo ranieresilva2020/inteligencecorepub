@@ -3,6 +3,35 @@
  "atualizadoEm": "2026-12-14",
  "versoes": [
   {
+   "versao": "2.114.0",
+   "build": "20261214.1",
+   "canal": "homologacao",
+   "data": "2026-12-14",
+   "titulo": "Canais de homologação e estável; aviso de versão nova ao administrador",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.114.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.114.0/Instalador-Paineis-e-Modulos-2.114.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.114.0/Instalador-Paineis-e-Modulos-2.114.0.zip.assinatura",
+   "sha256": "56f0859934696d863cef4aa8f5352e74bcd7484b4734eab4d82cb3ed3b087008",
+   "bytes": 208324526,
+   "novidades": [
+    {
+     "tipo": "novo",
+     "area": "Atualização de versão",
+     "texto": "Canais: cada instalação escolhe Estável (padrão, hospitais em produção) ou Homologação (servidor de teste). Versões publicadas entram em homologação e só chegam ao estável quando o fornecedor as promove depois do teste."
+    },
+    {
+     "tipo": "novo",
+     "area": "Visão Geral",
+     "texto": "Aviso de versão nova só para o administrador: um aviso no canto da Visão Geral mostra a versão disponível no canal desta instalação (ou uma instalação agendada), com atalho para Atualização de versão. Os demais usuários não veem nada."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Gerador de Licenças",
+     "texto": "PUBLICAR-VERSAO.cmd publica em homologação; novo PROMOVER-VERSAO.cmd passa a versão para o estável. Os atalhos encontram o GitHub CLI também em C:\\Program Files\\GitHub CLI."
+    }
+   ]
+  },
+  {
    "versao": "2.113.0",
    "build": "20261213.12",
    "data": "2026-12-13",
