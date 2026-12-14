@@ -5,7 +5,7 @@
   {
    "versao": "2.115.0",
    "build": "20261214.2",
-   "canal": "homologacao",
+   "canal": "estavel",
    "data": "2026-12-14",
    "titulo": "Memorial de cálculo em todo o sistema e Custos hospitalares",
    "arquivo": "Instalador-Paineis-e-Modulos-2.115.0.zip",
@@ -34,7 +34,8 @@
      "area": "Painel e indicadores assistenciais",
      "texto": "Sem o botão Personalizar painel: as duas telas mostram sempre todos os blocos."
     }
-   ]
+   ],
+   "promovidaEm": "2026-12-14"
   },
   {
    "versao": "2.114.0",
