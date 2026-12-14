@@ -1,7 +1,40 @@
 {
  "produto": "InteligenceCore",
- "atualizadoEm": "2026-12-13",
+ "atualizadoEm": "2026-12-14",
  "versoes": [
+  {
+   "versao": "2.112.0",
+   "build": "20261213.11",
+   "data": "2026-12-13",
+   "titulo": "Atualizações pela internet: aviso, download conferido e assinatura",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.112.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.112.0/Instalador-Paineis-e-Modulos-2.112.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.112.0/Instalador-Paineis-e-Modulos-2.112.0.zip.assinatura",
+   "sha256": "2f25cdb310f4c27f5684888b5f4be4673cb1414f1d102edca24af32e2ef0540f",
+   "bytes": 207109409,
+   "novidades": [
+    {
+     "tipo": "novo",
+     "area": "Atualização de versão",
+     "texto": "Versões disponíveis: o sistema consulta a lista de versões publicada pelo fornecedor (uma vez por dia ou em Verificar agora) e mostra as versões novas com as novidades de cada uma."
+    },
+    {
+     "tipo": "novo",
+     "area": "Atualização de versão",
+     "texto": "Baixar e conferir: o download roda no servidor e o pacote só é aceito se o tamanho, o SHA-256 publicado e a assinatura do fornecedor conferirem e se a licença cobrir a versão."
+    },
+    {
+     "tipo": "novo",
+     "area": "Atualização de versão",
+     "texto": "Preparar instalador: confere o pacote de novo e extrai no servidor, pronto para rodar o INSTALAR.cmd."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Segurança",
+     "texto": "Assinatura dos pacotes ligada: a importação e o download só aceitam pacotes assinados pela chave do fornecedor. Na importação manual, informe o arquivo .assinatura publicado junto com o zip."
+    }
+   ]
+  },
   {
    "versao": "2.111.0",
    "build": "20261213.10",
