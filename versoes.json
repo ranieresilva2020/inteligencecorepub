@@ -62,7 +62,9 @@
      "area": "Instalador",
      "texto": "Novo ATUALIZAR-SEM-ASSISTENCIA.cmd no pacote, usado pela tarefa agendada. O INSTALAR.cmd com tela continua igual."
     }
-   ]
+   ],
+   "canal": "estavel",
+   "promovidaEm": "2026-12-14"
   },
   {
    "versao": "2.112.0",
