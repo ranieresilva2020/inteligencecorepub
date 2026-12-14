@@ -32,7 +32,13 @@
    "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.116.0/Instalador-Paineis-e-Modulos-2.116.0.zip.assinatura",
    "sha256": "2b6daecca9137b68acb118dee2b0317ff27d60bea903ae85f84fb1ced3a1082a",
    "bytes": 151491492,
-   "novidades": []
+   "novidades": [],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-14T10:09:15.500Z"
+    }
+   ]
   },
   {
    "versao": "2.115.0",
