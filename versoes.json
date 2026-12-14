@@ -209,7 +209,7 @@
   {
    "versao": "2.114.0",
    "build": "20261214.1",
-   "canal": "homologacao",
+   "canal": "estavel",
    "data": "2026-12-14",
    "titulo": "Canais de homologação e estável; aviso de versão nova ao administrador",
    "arquivo": "Instalador-Paineis-e-Modulos-2.114.0.zip",
@@ -232,6 +232,18 @@
      "tipo": "melhoria",
      "area": "Gerador de Licenças",
      "texto": "PUBLICAR-VERSAO.cmd publica em homologação; novo PROMOVER-VERSAO.cmd passa a versão para o estável. Os atalhos encontram o GitHub CLI também em C:\\Program Files\\GitHub CLI."
+    }
+   ],
+   "promovidaEm": "2026-12-14",
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-14"
+    },
+    {
+     "canal": "estavel",
+     "em": "2026-12-14T15:34:11.218Z",
+     "por": "ranieresilva2020"
     }
    ]
   },
