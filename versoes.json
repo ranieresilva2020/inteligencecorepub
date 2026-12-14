@@ -3,6 +3,39 @@
  "atualizadoEm": "2026-12-14",
  "versoes": [
   {
+   "versao": "2.113.0",
+   "build": "20261213.12",
+   "data": "2026-12-13",
+   "titulo": "Instalação assistida: agora ou agendada, com volta automática",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.113.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.113.0/Instalador-Paineis-e-Modulos-2.113.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.113.0/Instalador-Paineis-e-Modulos-2.113.0.zip.assinatura",
+   "sha256": "db7ddee39ece028c07d85805d10789b2332f30f468740e9d6d730fffa8cc9da7",
+   "bytes": 207709219,
+   "novidades": [
+    {
+     "tipo": "novo",
+     "area": "Atualização de versão",
+     "texto": "Instalar agora ou Agendar: com o pacote conferido e preparado, a instalação roda no servidor numa tarefa agendada do Windows, sem ninguém acompanhando, com as mesmas escolhas da instalação atual (pasta, perfil, componentes e conexões)."
+    },
+    {
+     "tipo": "novo",
+     "area": "Atualização de versão",
+     "texto": "Volta automática: se a instalação falhar no meio, os arquivos e serviços voltam ao backup feito antes de começar. Migrações do banco Core já aplicadas permanecem."
+    },
+    {
+     "tipo": "novo",
+     "area": "Atualização de versão",
+     "texto": "A situação aparece no pacote (agendada, instalando, instalada ou não instalada) e o agendamento pode ser cancelado antes de começar. Se a instalação pedir uma decisão, ela não começa e nada é alterado."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Instalador",
+     "texto": "Novo ATUALIZAR-SEM-ASSISTENCIA.cmd no pacote, usado pela tarefa agendada. O INSTALAR.cmd com tela continua igual."
+    }
+   ]
+  },
+  {
    "versao": "2.112.0",
    "build": "20261213.11",
    "data": "2026-12-13",
