@@ -1,7 +1,26 @@
 {
  "produto": "InteligenceCore",
- "atualizadoEm": "2026-12-14",
+ "atualizadoEm": "2026-12-19",
  "versoes": [
+  {
+   "versao": "2.120.3",
+   "build": "20261219.11",
+   "canal": "homologacao",
+   "data": "2026-12-19",
+   "titulo": "",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.120.3.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.120.3/Instalador-Paineis-e-Modulos-2.120.3.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.120.3/Instalador-Paineis-e-Modulos-2.120.3.zip.assinatura",
+   "sha256": "d16a213f74d3e3b9084a4e6327472a9b05390adede54b3de527dc7050011385c",
+   "bytes": 151955077,
+   "novidades": [],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-19T20:08:13.515Z"
+    }
+   ]
+  },
   {
    "versao": "2.120.2",
    "build": "20261214.10",
