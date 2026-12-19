@@ -30,7 +30,7 @@
   {
    "versao": "2.121.0",
    "build": "20261219.12",
-   "canal": "homologacao",
+   "canal": "estavel",
    "data": "2026-12-19",
    "titulo": "",
    "arquivo": "Instalador-Paineis-e-Modulos-2.121.0.zip",
@@ -43,8 +43,14 @@
     {
      "canal": "homologacao",
      "em": "2026-12-19T20:24:28.609Z"
+    },
+    {
+     "canal": "estavel",
+     "em": "2026-12-19T21:06:03.218Z",
+     "por": "ranieresilva2020"
     }
-   ]
+   ],
+   "promovidaEm": "2026-12-19"
   },
   {
    "versao": "2.120.3",
