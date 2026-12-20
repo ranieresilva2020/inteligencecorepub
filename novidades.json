@@ -8,6 +8,22 @@
    "title": "Cupons no tamanho do papel e identificação padronizada nas impressões",
    "items": [
     {
+     "type": "correcao",
+     "area": "Farmácia e Requisições",
+     "text": "Na impressão de prescrição e de requisição, o cupom de 80, 58 ou 50 mm sai na largura do papel e com a altura do conteúdo: sem folha A4 e sem espaço em branco no fim.",
+     "demo": {
+      "antes": "O cupom saía numa folha A4, com um grande espaço em branco no fim.",
+      "agora": "Cada cupom sai na largura do papel e na altura do conteúdo.",
+      "academia": "requisicoes-impressao",
+      "imagens": [
+       {
+        "arquivo": "cupom-requisicao-80mm.webp",
+        "legenda": "Cupom de 80 mm do tamanho do conteúdo"
+       }
+      ]
+     }
+    },
+    {
      "type": "melhoria",
      "area": "Todas as impressões",
      "text": "Todas as impressões trazem o nome do hospital no topo e, no rodapé, o nome do sistema numa única linha em letra pequena.",
