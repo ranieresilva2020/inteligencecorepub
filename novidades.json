@@ -3,6 +3,57 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.124.2",
+   "date": "2026-12-20",
+   "title": "Contas pendentes com particular e listas de parcelas vencidas e notas de entrada",
+   "items": [
+    {
+     "type": "indicadores",
+     "area": "Visão Geral",
+     "text": "Contas Pendentes passa a contar também as contas de particular, que precisam ser faturadas. O card e a janela Detalhes deixam explícita a situação: contas abertas, ainda não faturadas, e AIHs em lançamento.",
+     "demo": {
+      "antes": "Contas Pendentes não contava as contas de particular.",
+      "agora": "Particular entra no número, e cada linha da janela Detalhes mostra a situação da conta (aberta, a faturar, ou AIH em lançamento).",
+      "academia": null,
+      "imagens": []
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Visão Geral",
+     "text": "A pagar vencido e A receber vencido agora listam as parcelas uma a uma, com vencimento, dias de atraso e saldo. Entradas no estoque lista as notas do período com o valor de cada uma. Em todos, o total da lista é conferido com o número do card."
+    }
+   ]
+  },
+  {
+   "version": "2.124.1",
+   "date": "2026-12-20",
+   "title": "Detalhes dos números financeiros conferidos com os cards",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Visão Geral",
+     "text": "Na janela Detalhes de Contas Pendentes, a tabela agora mostra quais contas entram no número do card e o total que fecha com ele. As demais contas abertas aparecem separadas, só para conferência.",
+     "demo": {
+      "antes": "A tabela somava mais contas que o card, porque misturava contas que o número não considera.",
+      "agora": "A tabela mostra o total do card e separa, abaixo, as contas que não entram no número.",
+      "academia": null,
+      "imagens": []
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Visão Geral",
+     "text": "Saldo de caixa: a janela Detalhes mostra o saldo de cada conta bancária, que soma o card. Faturamento do Mês: a tabela é conferida com o valor do card. Valor do estoque e Entradas no estoque mostram o próprio número, sem linhas repetidas."
+    },
+    {
+     "type": "usabilidade",
+     "area": "Visão Geral",
+     "text": "Ao abrir um painel pelo \"Ver no módulo\" da Visão Geral, Ocupação, Estoque, Faturamento, Gestão de contas, Fluxo de caixa e Contas a pagar e a receber já vêm com o mesmo período do card."
+    }
+   ]
+  },
+  {
    "version": "2.124.0",
    "date": "2026-12-20",
    "title": "Cada número da Visão Geral leva aos registros que o formam; tutoriais com telas do sistema",
