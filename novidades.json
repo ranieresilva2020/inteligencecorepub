@@ -3,6 +3,18 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.125.1",
+   "date": "2026-12-20",
+   "title": "Detalhes de cada número levam aos registros que o compõem",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Análise de dados",
+     "text": "Na Análise de dados, o cruzamento Estoque × Compras mostra quais são os produtos abaixo do mínimo, quais estão sem compra em andamento e quais pedidos estão em atraso."
+    }
+   ]
+  },
+  {
    "version": "2.125.0",
    "date": "2026-12-20",
    "title": "Estoque organizado em seções, com compras, doações e empréstimos separados",
