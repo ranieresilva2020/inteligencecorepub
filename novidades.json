@@ -10,6 +10,11 @@
     {
      "type": "correcao",
      "area": "Faturamento",
+     "text": "No Faturamento, os cartões de SUS, Convênios e Particular abrem as contas que formam o valor, e cada mês da evolução por pagador abre as contas daquele mês. A ficha técnica dos indicadores volta a aparecer nas janelas de detalhe."
+    },
+    {
+     "type": "correcao",
+     "area": "Faturamento",
      "text": "No detalhamento do SUS, o procedimento aparece com o código e a descrição."
     },
     {
