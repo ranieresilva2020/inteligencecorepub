@@ -8,6 +8,11 @@
    "title": "Estoque organizado em seções, com compras, doações e empréstimos separados",
    "items": [
     {
+     "type": "usabilidade",
+     "area": "Estoque",
+     "text": "O painel de Estoque foi organizado em seções, como o Compras: Visão geral, Entradas e movimentações, Consumo e dispensação, Giro e cobertura, Validade e estoque parado, e Evolução. A página fica mais curta e sem espaços vazios."
+    },
+    {
      "type": "melhoria",
      "area": "Novidades e Evoluções",
      "text": "Quando uma novidade é publicada e o servidor não a encontra na primeira consulta, ele tenta de novo em 2 minutos."
