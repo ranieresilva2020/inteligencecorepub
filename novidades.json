@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.125.2",
+   "date": "2026-12-20",
+   "title": "Cupons no tamanho do papel e identificação padronizada nas impressões",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Todas as impressões",
+     "text": "Todas as impressões trazem o nome do hospital no topo e, no rodapé, o nome do sistema numa única linha em letra pequena.",
+     "demo": {
+      "antes": "O rodapé ocupava várias linhas com logotipo, e os cupons da farmácia não traziam o nome do hospital.",
+      "agora": "Hospital no topo e o sistema numa linha pequena no rodapé, em todas as impressões.",
+      "academia": "farmacia-impressao",
+      "imagens": [
+       {
+        "arquivo": "cupom-requisicao-80mm.webp",
+        "legenda": "Hospital no topo e o sistema no rodapé"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.125.1",
    "date": "2026-12-20",
    "title": "Detalhes de cada número levam aos registros que o compõem",
@@ -10,22 +33,70 @@
     {
      "type": "melhoria",
      "area": "Todos os painéis",
-     "text": "Em todos os painéis, a janela Detalhes e a janela de gráfico ampliado passam a ter a seção Registros de origem, com botões que abrem o detalhamento com os registros que formam cada número."
+     "text": "Em todos os painéis, a janela Detalhes e a janela de gráfico ampliado passam a ter a seção Registros de origem, com botões que abrem o detalhamento com os registros que formam cada número.",
+     "demo": {
+      "antes": "A janela Detalhes mostrava só o valor e o percentual, sem os registros que formam o número.",
+      "agora": "A seção Registros de origem abre o detalhamento com as contas, AIHs ou itens que compõem o número.",
+      "academia": "faturamento-analise",
+      "imagens": [
+       {
+        "arquivo": "detalhes-registros-origem.webp",
+        "legenda": "Registros de origem na janela Detalhes"
+       }
+      ]
+     }
     },
     {
      "type": "correcao",
      "area": "Faturamento",
-     "text": "No Faturamento, os cartões de SUS, Convênios e Particular abrem as contas que formam o valor, e cada mês da evolução por pagador abre as contas daquele mês. A ficha técnica dos indicadores volta a aparecer nas janelas de detalhe."
+     "text": "No Faturamento, os cartões de SUS, Convênios e Particular abrem as contas que formam o valor, e cada mês da evolução por pagador abre as contas daquele mês. A ficha técnica dos indicadores volta a aparecer nas janelas de detalhe.",
+     "demo": {
+      "antes": "Os cartões SUS, Convênios e Particular não abriam nada, e a ficha técnica não carregava no Faturamento.",
+      "agora": "Cada cartão abre as contas que formam o valor, e cada mês da evolução por pagador abre as contas daquele mês.",
+      "academia": "faturamento-analise",
+      "imagens": [
+       {
+        "arquivo": "faturamento-cartoes-pagador.webp",
+        "legenda": "Cartões por pagador com o botão Detalhes"
+       }
+      ]
+     }
     },
     {
      "type": "correcao",
      "area": "Faturamento",
-     "text": "No detalhamento do SUS, o procedimento aparece com o código e a descrição."
+     "text": "No detalhamento do SUS, o procedimento aparece com o código e a descrição.",
+     "demo": {
+      "antes": "No ambulatório SUS, o procedimento aparecia só com o código.",
+      "agora": "O procedimento aparece com o código e a descrição.",
+      "academia": "faturamento-analise",
+      "imagens": [
+       {
+        "arquivo": "sus-procedimento-descricao.webp",
+        "legenda": "Código e descrição do procedimento"
+       }
+      ]
+     }
     },
     {
      "type": "melhoria",
      "area": "Análise de dados",
-     "text": "Na Análise de dados, o cruzamento Estoque × Compras mostra quais são os produtos abaixo do mínimo, quais estão sem compra em andamento e quais pedidos estão em atraso."
+     "text": "Na Análise de dados, o cruzamento Estoque × Compras mostra quais são os produtos abaixo do mínimo, quais estão sem compra em andamento e quais pedidos estão em atraso.",
+     "demo": {
+      "antes": "O cruzamento Estoque × Compras mostrava só as quantidades.",
+      "agora": "A janela lista quais produtos estão abaixo do mínimo, quais estão sem compra e quais pedidos estão em atraso.",
+      "academia": "central-analise",
+      "imagens": [
+       {
+        "arquivo": "cruzamento-estoque-compras-itens.webp",
+        "legenda": "Produtos abaixo do mínimo, com saldo e compra"
+       },
+       {
+        "arquivo": "cruzamento-pedidos-atraso.webp",
+        "legenda": "Pedidos em atraso, com fornecedor e prazo"
+       }
+      ]
+     }
     }
    ]
   },
@@ -37,12 +108,34 @@
     {
      "type": "melhoria",
      "area": "Estoque",
-     "text": "No Estoque, as entradas por nota passam a aparecer separadas por tipo: compras por nota fiscal, consignado, serviços e compra direta, e bens patrimoniais, cada uma com a sua devolução; doações recebidas e feitas a terceiros; empréstimos recebidos de terceiros, feitos a terceiros e as devoluções de cada um. Cada card abre os itens que formam o número."
+     "text": "No Estoque, as entradas por nota passam a aparecer separadas por tipo: compras por nota fiscal, consignado, serviços e compra direta, e bens patrimoniais, cada uma com a sua devolução; doações recebidas e feitas a terceiros; empréstimos recebidos de terceiros, feitos a terceiros e as devoluções de cada um. Cada card abre os itens que formam o número.",
+     "demo": {
+      "antes": "O gráfico de entradas somava nota fiscal, consignado, serviços e patrimônio num item só, e não mostrava doações nem empréstimos.",
+      "agora": "Cada tipo de entrada aparece separado, em Compras, Doações e Empréstimos, com a devolução, o líquido e o botão para ver os itens.",
+      "academia": "estoque-painel",
+      "imagens": [
+       {
+        "arquivo": "estoque-movimentos-por-tipo.webp",
+        "legenda": "Entradas e movimentações: compras, doações e empréstimos separados"
+       }
+      ]
+     }
     },
     {
      "type": "usabilidade",
      "area": "Estoque",
-     "text": "O painel de Estoque foi organizado em seções, como o Compras: Visão geral, Entradas e movimentações, Consumo e dispensação, Giro e cobertura, Validade e estoque parado, e Evolução. A página fica mais curta e sem espaços vazios."
+     "text": "O painel de Estoque foi organizado em seções, como o Compras: Visão geral, Entradas e movimentações, Consumo e dispensação, Giro e cobertura, Validade e estoque parado, e Evolução. A página fica mais curta e sem espaços vazios.",
+     "demo": {
+      "antes": "O Estoque era uma página longa, com todos os quadros em sequência e espaços vazios.",
+      "agora": "Os indicadores ficam em seções, como no Compras: escolha a seção no topo e veja só o que precisa.",
+      "academia": "estoque-painel",
+      "imagens": [
+       {
+        "arquivo": "estoque-secoes.webp",
+        "legenda": "Seções do Estoque no topo da página"
+       }
+      ]
+     }
     },
     {
      "type": "melhoria",
