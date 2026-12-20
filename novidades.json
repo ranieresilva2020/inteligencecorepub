@@ -8,6 +8,11 @@
    "title": "Detalhes de cada número levam aos registros que o compõem",
    "items": [
     {
+     "type": "correcao",
+     "area": "Faturamento",
+     "text": "No detalhamento do SUS, o procedimento aparece com o código e a descrição."
+    },
+    {
      "type": "melhoria",
      "area": "Análise de dados",
      "text": "Na Análise de dados, o cruzamento Estoque × Compras mostra quais são os produtos abaixo do mínimo, quais estão sem compra em andamento e quais pedidos estão em atraso."
