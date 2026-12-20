@@ -8,6 +8,11 @@
    "title": "Estoque organizado em seções, com compras, doações e empréstimos separados",
    "items": [
     {
+     "type": "melhoria",
+     "area": "Estoque",
+     "text": "No Estoque, as entradas por nota passam a aparecer separadas por tipo: compras por nota fiscal, consignado, serviços e compra direta, e bens patrimoniais, cada uma com a sua devolução; doações recebidas e feitas a terceiros; empréstimos recebidos de terceiros, feitos a terceiros e as devoluções de cada um. Cada card abre os itens que formam o número."
+    },
+    {
      "type": "usabilidade",
      "area": "Estoque",
      "text": "O painel de Estoque foi organizado em seções, como o Compras: Visão geral, Entradas e movimentações, Consumo e dispensação, Giro e cobertura, Validade e estoque parado, e Evolução. A página fica mais curta e sem espaços vazios."
