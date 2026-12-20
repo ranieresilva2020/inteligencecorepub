@@ -3,6 +3,18 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.125.0",
+   "date": "2026-12-20",
+   "title": "Estoque organizado em seções, com compras, doações e empréstimos separados",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Novidades e Evoluções",
+     "text": "Quando uma novidade é publicada e o servidor não a encontra na primeira consulta, ele tenta de novo em 2 minutos."
+    }
+   ]
+  },
+  {
    "version": "2.124.2",
    "date": "2026-12-20",
    "title": "Contas pendentes com particular e listas de parcelas vencidas e notas de entrada",
