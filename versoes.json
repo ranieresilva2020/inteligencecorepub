@@ -3,6 +3,25 @@
  "atualizadoEm": "2026-12-20",
  "versoes": [
   {
+   "versao": "2.122.1",
+   "build": "20261220.1",
+   "canal": "homologacao",
+   "data": "2026-12-20",
+   "titulo": "",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.122.1.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.122.1/Instalador-Paineis-e-Modulos-2.122.1.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.122.1/Instalador-Paineis-e-Modulos-2.122.1.zip.assinatura",
+   "sha256": "606b44b9ae98ce28a7f67831055ddc0ed0e74f54cafd37899b8b39bd5239ae22",
+   "bytes": 151961741,
+   "novidades": [],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-20T08:25:41.975Z"
+    }
+   ]
+  },
+  {
    "versao": "2.122.0",
    "build": "20261219.14",
    "canal": "homologacao",
