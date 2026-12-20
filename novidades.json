@@ -8,6 +8,11 @@
    "title": "Detalhes de cada número levam aos registros que o compõem",
    "items": [
     {
+     "type": "melhoria",
+     "area": "Todos os painéis",
+     "text": "Em todos os painéis, a janela Detalhes e a janela de gráfico ampliado passam a ter a seção Registros de origem, com botões que abrem o detalhamento com os registros que formam cada número."
+    },
+    {
      "type": "correcao",
      "area": "Faturamento",
      "text": "No Faturamento, os cartões de SUS, Convênios e Particular abrem as contas que formam o valor, e cada mês da evolução por pagador abre as contas daquele mês. A ficha técnica dos indicadores volta a aparecer nas janelas de detalhe."
