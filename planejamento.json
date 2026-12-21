@@ -261,10 +261,10 @@
   {
    "id": "ind-acuracidade",
    "titulo": "Acuracidade dos estoques",
-   "descricao": "Resultado dos inventários e balanços: itens contados sem divergência, valor da divergência (para mais e para menos) por setor e por produto. Fica no painel de Estoque.",
+   "descricao": "Resultado dos balanços (BL): acuracidade do mês, de cada mês e de cada balanço, divergência em valor (para mais e para menos) por setor e por produto. Fica no painel de Estoque.",
    "area": "Indicadores",
    "situacao": "em-homologacao",
-   "versaoAlvo": "2.128.0"
+   "versaoAlvo": "2.128.1"
   },
   {
    "id": "ind-ruptura-dias",
@@ -385,6 +385,14 @@
    "area": "Plataforma",
    "situacao": "em-homologacao",
    "versaoAlvo": "2.124.0"
+  },
+  {
+   "id": "modulos-novos-atualizacao",
+   "titulo": "Módulos novos chegam na atualização",
+   "descricao": "A atualização instala os módulos novos da versão e libera o acesso aos administradores; chave de homologação para a máquina de testes.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.128.1"
   }
  ]
 }
