@@ -65,6 +65,26 @@
        }
       ]
      }
+    },
+    {
+     "type": "melhoria",
+     "area": "Estoque",
+     "text": "Acuracidade dos estoques: considera só os balanços, que de fato ajustam o estoque. Mostra a acuracidade do mês (todos os balanços do mês juntos), a de cada mês do período e a de cada balanço.",
+     "demo": {
+      "antes": "A acuracidade somava contagens e balanços, sem a visão do mês.",
+      "agora": "Só balanços, com a acuracidade do mês e de cada balanço.",
+      "academia": "estoque-painel",
+      "imagens": [
+       {
+        "arquivo": "estoque-acuracidade.webp",
+        "legenda": "Acuracidade do mês, por mês e por balanço (dados fictícios)"
+       },
+       {
+        "arquivo": "estoque-acuracidade-detalhe.webp",
+        "legenda": "Itens com divergência nos balanços (dados fictícios)"
+       }
+      ]
+     }
     }
    ]
   },
