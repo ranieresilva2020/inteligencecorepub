@@ -205,10 +205,10 @@
   {
    "id": "ind-patrimonio",
    "titulo": "Patrimônio",
-   "descricao": "Valor do imobilizado, depreciação, inventário, aquisições (conferência com as notas E4), baixas e transferências. Plano em docs/PLANO-PATRIMONIO-MANUTENCAO.md.",
+   "descricao": "Valor do imobilizado, depreciação, inventário, aquisições (conferência com as notas E4), baixas e transferências. Plano em docs/PLANO-PATRIMONIO-MANUTENCAO.md. Em serviço próprio, separado de Compras e Estoque.",
    "area": "Indicadores",
    "situacao": "planejado",
-   "versaoAlvo": null
+   "versaoAlvo": "2.128.0"
   },
   {
    "id": "planejamento-publicado",
@@ -237,10 +237,34 @@
   {
    "id": "ind-manutencao",
    "titulo": "Manutenção",
-   "descricao": "Painel de Manutenção: solicitações em aberto, ordens de serviço corretivas e preventivas, tempo de atendimento e de solução, reincidência, equipamento parado, custo da manutenção (material, terceiros e horas) e produtividade técnica, com o detalhe de cada número.",
+   "descricao": "Painel de Manutenção em serviço próprio: solicitações em aberto, OS corretivas e preventivas, tempo de atendimento e de solução, reincidência, equipamento parado, custo (material e terceiros) e horas técnicas, com o detalhe de cada número.",
    "area": "Indicadores",
    "situacao": "em-desenvolvimento",
    "versaoAlvo": "2.127.0"
+  },
+  {
+   "id": "separar-estoque-compras",
+   "titulo": "Estoque e Compras separados",
+   "descricao": "Cada painel no seu serviço: o código de estoque que ainda estava no serviço de Compras passa para o Estoque, e Manutenção e Patrimônio ganham serviços próprios.",
+   "area": "Plataforma",
+   "situacao": "em-desenvolvimento",
+   "versaoAlvo": "2.127.0"
+  },
+  {
+   "id": "ind-ruptura",
+   "titulo": "Ruptura de estoque (Compras)",
+   "descricao": "Produtos que faltaram: dias sem saldo com consumo, requisições e prescrições não atendidas por falta, e se havia pedido de compra aberto. Fica no painel de Compras.",
+   "area": "Indicadores",
+   "situacao": "planejado",
+   "versaoAlvo": "2.128.0"
+  },
+  {
+   "id": "ind-acuracidade",
+   "titulo": "Acuracidade dos estoques",
+   "descricao": "Resultado dos inventários e balanços: itens contados sem divergência, valor da divergência (para mais e para menos) por setor e por produto. Fica no painel de Estoque.",
+   "area": "Indicadores",
+   "situacao": "planejado",
+   "versaoAlvo": "2.128.0"
   },
   {
    "id": "ind-custos-rh",
