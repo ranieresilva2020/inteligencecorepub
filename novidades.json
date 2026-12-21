@@ -9,6 +9,26 @@
    "items": [
     {
      "type": "novo",
+     "area": "Estoque",
+     "text": "Nova seção Acuracidade no Estoque: quanto do saldo do sistema bateu com a contagem física, faltas e sobras em valor, acuracidade por setor, produtos com divergência e os acertos e perdas lançados fora do inventário.",
+     "demo": {
+      "antes": "O Estoque não mostrava o resultado das contagens e balanços.",
+      "agora": "Acuracidade do inventário, faltas, sobras e perdas, com os itens de cada número.",
+      "academia": "estoque-painel",
+      "imagens": [
+       {
+        "arquivo": "estoque-acuracidade.webp",
+        "legenda": "Seção Acuracidade do Estoque (dados fictícios)"
+       },
+       {
+        "arquivo": "estoque-acuracidade-detalhe.webp",
+        "legenda": "Itens com divergência no inventário (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "novo",
      "area": "Compras",
      "text": "Nova aba Ruptura de estoque nas Compras: produtos sem saldo, com e sem compra aberta, produtos em risco de faltar e requisições não atendidas por falta. Os dias em ruptura e as prescrições não atendidas virão numa próxima versão.",
      "demo": {
