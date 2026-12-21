@@ -9,6 +9,38 @@
    "items": [
     {
      "type": "novo",
+     "area": "Patrimônio",
+     "text": "Novo painel de Patrimônio, na Infraestrutura: bens ativos, custo e valor atual, depreciação do mês (lançada e prevista), bens totalmente depreciados, idade média, inventário vencido, bens sem local, aquisições, baixas e transferências por local e centro de custo. Qualquer número abre a lista de bens.",
+     "demo": {
+      "antes": "O serviço de Patrimônio da 2.127.0 mostrava só a situação dos bens.",
+      "agora": "Painel completo em cinco seções, com detalhe e memorial de cálculo em cada número.",
+      "academia": "patrimonio-painel",
+      "imagens": [
+       {
+        "arquivo": "patrimonio-visao-geral.webp",
+        "legenda": "Visão geral do Patrimônio (dados fictícios)"
+       },
+       {
+        "arquivo": "patrimonio-depreciacao.webp",
+        "legenda": "Valor e depreciação: lançada no mês e prévia (dados fictícios)"
+       },
+       {
+        "arquivo": "patrimonio-movimentacoes.webp",
+        "legenda": "Aquisições, baixas e transferências (dados fictícios)"
+       },
+       {
+        "arquivo": "patrimonio-centros-custo.webp",
+        "legenda": "Bens por local e centro de custo (dados fictícios)"
+       },
+       {
+        "arquivo": "patrimonio-detalhe-previa.webp",
+        "legenda": "Detalhe dos bens da prévia de depreciação (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "novo",
      "area": "Estoque",
      "text": "Nova seção Acuracidade no Estoque: quanto do saldo do sistema bateu com a contagem física, faltas e sobras em valor, acuracidade por setor, produtos com divergência e os acertos e perdas lançados fora do inventário.",
      "demo": {
