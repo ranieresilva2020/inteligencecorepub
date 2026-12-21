@@ -54,6 +54,11 @@
        }
       ]
      }
+    },
+    {
+     "type": "melhoria",
+     "area": "Estoque e Compras",
+     "text": "Estoque e Compras ficaram separados: o serviço de Compras deixou de carregar consultas de estoque, e a previsão de falta de produtos passou para o serviço de Estoque. Nada muda nas telas."
     }
    ]
   },
