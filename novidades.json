@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.128.2",
+   "date": "2026-12-21",
+   "title": "Custos e Infraestrutura no menu de painéis",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Central de Painéis",
+     "text": "No botão de aplicativos, Custos e Infraestrutura deixaram de aparecer em Em breve. Custos hospitalares fica na categoria Inteligência e Manutenção e Patrimônio na categoria Infraestrutura, para quem tem acesso a eles.",
+     "demo": {
+      "antes": "Em breve listava Recursos Humanos, Custos e Infraestrutura.",
+      "agora": "Em breve lista só Recursos Humanos; Infraestrutura tem a sua categoria.",
+      "academia": "central-modulos-e-menus",
+      "imagens": [
+       {
+        "arquivo": "central-categorias.webp",
+        "legenda": "Categorias do botão de aplicativos (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.128.0",
    "date": "2026-12-21",
    "title": "Patrimônio, acuracidade dos estoques e ruptura de estoque",
