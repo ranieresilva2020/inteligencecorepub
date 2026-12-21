@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.127.1",
+   "date": "2026-12-21",
+   "title": "Ocupação hospitalar: paciente transferido no leito certo",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Ocupação hospitalar",
+     "text": "Ocupação hospitalar: o paciente transferido de leito passa a aparecer no leito de destino. Antes ele continuava no leito de onde saiu, e quando outro paciente ocupava esse leito, Pacientes internados não batia com Leitos ocupados. A mesma correção vale para o leito do paciente no Painel de Internação e para os setores por onde o paciente passou na Pesquisa de satisfação.",
+     "demo": {
+      "antes": "Com um paciente transferido de volta ao leito de origem e outro internado no leito que ficou livre, a tela mostrava 11 pacientes internados para 10 leitos ocupados.",
+      "agora": "Cada paciente aparece no leito para onde foi transferido: pacientes internados e leitos ocupados batem.",
+      "academia": "internacao-ocupacao",
+      "imagens": [
+       {
+        "arquivo": "ocupacao-transferencia.webp",
+        "legenda": "Pacientes internados e leitos ocupados iguais, com um paciente transferido de leito (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.127.0",
    "date": "2026-12-21",
    "title": "Painel de Manutenção, Patrimônio em serviço próprio e planejamento sempre atualizado",
