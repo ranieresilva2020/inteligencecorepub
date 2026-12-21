@@ -38,6 +38,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "novo",
+     "area": "Patrimônio",
+     "text": "O Patrimônio ganhou o seu próprio serviço, separado de Compras e Estoque. A tela já mostra os indicadores que estão em desenvolvimento: imobilizado, depreciação, inventário, aquisições, baixas e transferências.",
+     "demo": {
+      "antes": "Não havia tela de Patrimônio.",
+      "agora": "O Patrimônio tem serviço e permissão próprios; os indicadores chegam numa próxima versão.",
+      "academia": "patrimonio-painel",
+      "imagens": [
+       {
+        "arquivo": "patrimonio-servico.webp",
+        "legenda": "Patrimônio: serviço próprio e indicadores planejados"
+       }
+      ]
+     }
     }
    ]
   },
