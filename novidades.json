@@ -30,6 +30,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "correcao",
+     "area": "Faturamento",
+     "text": "No Faturamento, o item lançado sem operador no ERP deixa de aparecer como \"Sem operador\": o sistema procura quem lançou no log de lançamentos e no consumo do paciente e, se não achar, mostra Operador não registrado no ERP, com um aviso para corrigir no Wareline.",
+     "demo": {
+      "antes": "Os itens sem operador apareciam como \"Sem operador\", como se fosse alguém.",
+      "agora": "O painel procura quem lançou em outras tabelas e, se não achar, avisa que o operador não foi registrado no ERP.",
+      "academia": "faturamento-analise",
+      "imagens": [
+       {
+        "arquivo": "faturamento-operador-nao-registrado.webp",
+        "legenda": "Aviso de operador não registrado no ERP"
+       }
+      ]
+     }
     }
    ]
   },
