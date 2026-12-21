@@ -59,6 +59,22 @@
      "type": "melhoria",
      "area": "Estoque e Compras",
      "text": "Estoque e Compras ficaram separados: o serviço de Compras deixou de carregar consultas de estoque, e a previsão de falta de produtos passou para o serviço de Estoque. Nada muda nas telas."
+    },
+    {
+     "type": "melhoria",
+     "area": "Planejamento de versões",
+     "text": "O Planejamento de versões passa a ser atualizado sem esperar a próxima versão: o que entra em planejamento ou em desenvolvimento aparece para o hospital assim que é publicado. Já estão lá a Manutenção e a separação de Estoque e Compras (em desenvolvimento), e o Patrimônio, a ruptura de estoque e a acuracidade dos estoques (planejados).",
+     "demo": {
+      "antes": "O planejamento só mudava ao instalar outra versão, e o que estava em desenvolvimento não aparecia.",
+      "agora": "O planejamento é publicado à parte e mostra o que está planejado, em desenvolvimento e em homologação.",
+      "academia": "central-planejamento",
+      "imagens": [
+       {
+        "arquivo": "planejamento-publicado.webp",
+        "legenda": "Planejamento com os itens em desenvolvimento e em homologação"
+       }
+      ]
+     }
     }
    ]
   },
