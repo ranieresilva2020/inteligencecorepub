@@ -46,6 +46,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "correcao",
+     "area": "Todas as impressões",
+     "text": "Todas as impressões em folha A4 seguem o mesmo padrão: fundo branco, mesmas fontes e tabelas, sem menus, botões e filtros no papel e sem páginas com espaço vazio.",
+     "demo": {
+      "antes": "A impressão levava o fundo cinza da tela, menus e botões, e deixava páginas quase vazias.",
+      "agora": "A folha sai branca, no mesmo padrão de fontes e tabelas, só com o conteúdo.",
+      "academia": "estoque-painel",
+      "imagens": [
+       {
+        "arquivo": "impressao-a4-padrao.webp",
+        "legenda": "Duas páginas A4 no padrão novo"
+       }
+      ]
+     }
     }
    ]
   },
