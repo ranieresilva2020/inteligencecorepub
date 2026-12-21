@@ -31,6 +31,26 @@
    "title": "Manutenção e Patrimônio chegam na atualização; acuracidade por mês",
    "items": [
     {
+     "type": "correcao",
+     "area": "Instalação",
+     "text": "Os painéis de Manutenção e Patrimônio passam a ser instalados na atualização da versão. Antes eles não abriam porque o serviço não era instalado. Os administradores já recebem acesso a eles; os demais usuários são liberados em Usuários e acessos.",
+     "demo": {
+      "antes": "Manutenção e Patrimônio não abriam (a página dizia que a conexão foi recusada): a atualização não instalava serviços novos.",
+      "agora": "A atualização instala os módulos novos da versão e libera o acesso aos administradores.",
+      "academia": "impl-arquitetura",
+      "imagens": [
+       {
+        "arquivo": "patrimonio-visao-geral.webp",
+        "legenda": "Painel de Patrimônio instalado e aberto (dados fictícios)"
+       },
+       {
+        "arquivo": "manutencao-visao-geral.webp",
+        "legenda": "Painel de Manutenção instalado e aberto (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
      "type": "melhoria",
      "area": "Licença",
      "text": "Licença de homologação para a máquina de testes: libera todos os módulos, inclusive os que entrarem nas próximas versões, só naquela instalação. A tela Licença mostra a marcação.",
