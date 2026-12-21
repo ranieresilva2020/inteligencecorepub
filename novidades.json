@@ -3,6 +3,45 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.127.0",
+   "date": "2026-12-21",
+   "title": "Painel de Manutenção, Patrimônio em serviço próprio e planejamento sempre atualizado",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Manutenção",
+     "text": "Novo painel de Manutenção, no seu próprio serviço: solicitações em aberto e vencidas, ordens de serviço corretivas e preventivas, backlog, tempo de atendimento e de solução, concluídas no prazo, reincidência, equipamentos parados (com os críticos de UTI e Centro Cirúrgico), custo de material e de terceiros, horas por técnico e OS em garantia que geraram custo. Cada número abre as ordens de serviço que o formam.",
+     "demo": {
+      "antes": "Não havia indicadores de manutenção.",
+      "agora": "O painel de Manutenção mostra a fila de solicitações, as OS, os equipamentos parados, os custos e os técnicos, com o detalhe de cada número.",
+      "academia": "manutencao-painel",
+      "imagens": [
+       {
+        "arquivo": "manutencao-visao-geral.webp",
+        "legenda": "Visão geral: solicitações, OS, backlog, tempos, preventivas, críticos parados e custo"
+       },
+       {
+        "arquivo": "manutencao-equipamentos.webp",
+        "legenda": "Equipamentos: horas paradas, disponibilidade e custo sobre o valor"
+       },
+       {
+        "arquivo": "manutencao-custos.webp",
+        "legenda": "Custos: material e terceiros"
+       },
+       {
+        "arquivo": "manutencao-tecnicos.webp",
+        "legenda": "Produtividade por técnico"
+       },
+       {
+        "arquivo": "manutencao-detalhe-reincidencia.webp",
+        "legenda": "Detalhe: cada corretiva reincidente com a OS anterior do mesmo equipamento"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.126.0",
    "date": "2026-12-21",
    "title": "Custos do paciente e do hospital separados, operador nos lançamentos e impressões padronizadas",
