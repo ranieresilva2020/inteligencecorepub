@@ -75,6 +75,11 @@
        }
       ]
      }
+    },
+    {
+     "type": "novo",
+     "area": "Menu",
+     "text": "Novo grupo Infraestrutura no menu, com os painéis de Manutenção e de Patrimônio. As permissões aparecem na Administração do Sistema para liberar por operador."
     }
    ]
   },
