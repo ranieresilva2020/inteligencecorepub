@@ -26,6 +26,29 @@
    ]
   },
   {
+   "version": "2.128.1",
+   "date": "2026-12-21",
+   "title": "Manutenção e Patrimônio chegam na atualização; acuracidade por mês",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Licença",
+     "text": "Licença de homologação para a máquina de testes: libera todos os módulos, inclusive os que entrarem nas próximas versões, só naquela instalação. A tela Licença mostra a marcação.",
+     "demo": {
+      "antes": "A chave do plano Completo guardava os módulos do dia da emissão: Manutenção e Patrimônio ficavam fora até uma chave nova.",
+      "agora": "A chave de homologação libera todos os módulos de cada versão nova.",
+      "academia": "central-licenca",
+      "imagens": [
+       {
+        "arquivo": "licenca-homologacao.webp",
+        "legenda": "Tela Licença com a chave de homologação (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.128.0",
    "date": "2026-12-21",
    "title": "Patrimônio, acuracidade dos estoques e ruptura de estoque",
