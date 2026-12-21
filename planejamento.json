@@ -389,10 +389,34 @@
   {
    "id": "modulos-novos-atualizacao",
    "titulo": "Módulos novos chegam na atualização",
-   "descricao": "A atualização instala os módulos novos da versão e libera o acesso aos administradores; chave de homologação para a máquina de testes.",
+   "descricao": "A atualização instala os módulos novos da versão e libera o acesso aos administradores; chave de homologação para a máquina de testes. Na 2.128.2, Custos e Infraestrutura saem de Em breve no menu.",
    "area": "Plataforma",
    "situacao": "em-homologacao",
    "versaoAlvo": "2.128.1"
+  },
+  {
+   "id": "seguranca-comercializacao",
+   "titulo": "Segurança para comercialização",
+   "descricao": "Usuário de banco só leitura no banco do hospital, serviços fechados à rede externa, dependências atualizadas, segredos protegidos pelo Windows, HTTPS na Central e sessão com tempo de inatividade.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "paineis-leem-core",
+   "titulo": "Painéis lendo do Core",
+   "descricao": "Os painéis passam a ler a cópia dos dados no Core, módulo a módulo e com comparação de resultado antes da troca, para não pesar no banco do hospital. Começa pela Internação.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "operacao-confiavel",
+   "titulo": "Operação confiável",
+   "descricao": "Testes automáticos a cada versão, backup diário do sistema com teste de restauração e aviso quando um serviço ou a sincronização para.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
   }
  ]
 }
