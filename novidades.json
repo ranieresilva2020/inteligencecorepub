@@ -3,6 +3,37 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.126.0",
+   "date": "2026-12-21",
+   "title": "Custos do paciente e do hospital separados, operador nos lançamentos e impressões padronizadas",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Custos hospitalares",
+     "text": "Os Custos hospitalares viraram painel: o custo do paciente (o que os pacientes consumiram) aparece separado do custo hospitalar (a estrutura do hospital), com a evolução dos últimos meses, os produtos que mais pesam e as despesas fixas, variáveis e não classificadas.",
+     "demo": {
+      "antes": "Os custos apareciam juntos numa tela de apuração, sem separar o consumo dos pacientes da estrutura do hospital.",
+      "agora": "O painel separa o custo do paciente e o custo hospitalar, com a evolução mensal e uma seção para cada um.",
+      "academia": "central-custos",
+      "imagens": [
+       {
+        "arquivo": "custos-visao-geral.webp",
+        "legenda": "Visão geral: custo do paciente, custo hospitalar e evolução"
+       },
+       {
+        "arquivo": "custos-paciente.webp",
+        "legenda": "Custo do paciente: produtos que mais pesam"
+       },
+       {
+        "arquivo": "custos-hospitalar.webp",
+        "legenda": "Custo hospitalar: fixo, variável e maiores despesas"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.125.2",
    "date": "2026-12-20",
    "title": "Cupons no tamanho do papel e identificação padronizada nas impressões",
