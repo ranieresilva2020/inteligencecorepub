@@ -3,6 +3,25 @@
  "atualizadoEm": "2026-12-21",
  "versoes": [
   {
+   "versao": "2.128.2",
+   "build": "20261221.6",
+   "canal": "homologacao",
+   "data": "2026-12-21",
+   "titulo": "",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.128.2.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.128.2/Instalador-Paineis-e-Modulos-2.128.2.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.128.2/Instalador-Paineis-e-Modulos-2.128.2.zip.assinatura",
+   "sha256": "3dee67f97428ea21b6a26ffa2e0aee96e5881531366fbec99d53cb1382efd4a6",
+   "bytes": 154823835,
+   "novidades": [],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-21T23:20:03.544Z"
+    }
+   ]
+  },
+  {
    "versao": "2.128.1",
    "build": "20261221.5",
    "canal": "homologacao",
@@ -758,16 +777,6 @@
      "texto": "Assinatura dos pacotes ligada: a importação e o download só aceitam pacotes assinados pela chave do fornecedor. Na importação manual, informe o arquivo .assinatura publicado junto com o zip."
     }
    ]
-  },
-  {
-   "versao": "2.111.0",
-   "build": "20261213.10",
-   "data": "2026-12-13",
-   "titulo": "Pergunte ao IC: perguntas em linguagem natural",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.111.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.111.0/Instalador-Paineis-e-Modulos-2.111.0.zip",
-   "sha256": "e77ffb9c09f41a59c23eff93f88fcc70d93fb17bdab4ef1f6382738ce0d275fa",
-   "bytes": 206532439
   }
  ]
 }
