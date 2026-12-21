@@ -216,7 +216,7 @@
    "descricao": "O Planejamento de versões passa a ser publicado como as Novidades: o que entra em planejamento ou em desenvolvimento aparece para o hospital sem esperar a próxima versão.",
    "area": "Plataforma",
    "situacao": "em-homologacao",
-   "versaoAlvo": "2.126.1"
+   "versaoAlvo": "2.127.0"
   },
   {
    "id": "operador-lancamento",
