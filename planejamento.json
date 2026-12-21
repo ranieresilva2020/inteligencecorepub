@@ -1,0 +1,358 @@
+{
+ "aviso": "Previsões sujeitas a alteração. A ordem e as versões podem mudar conforme as prioridades do hospital e a validação de cada entrega.",
+ "atualizadoEm": "2026-12-21",
+ "itens": [
+  {
+   "id": "planejamento",
+   "titulo": "Área de Planejamento na Central",
+   "descricao": "Esta página: o que está previsto, em desenvolvimento e já liberado, atualizada a cada versão.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.101.0"
+  },
+  {
+   "id": "importar-pacote",
+   "titulo": "Importar pacote de nova versão",
+   "descricao": "O administrador envia o pacote pela Central e o sistema confere a versão, o SHA-256 e a assinatura antes de liberar a instalação.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.101.0"
+  },
+  {
+   "id": "licenciamento",
+   "titulo": "Licença de uso com prazo",
+   "descricao": "Tela Licença com o código da instalação e a chave mensal assinada pelo fornecedor, por plano ou por módulo, aviso de vencimento, carência de 10 dias e parada completa depois dela.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.104.0"
+  },
+  {
+   "id": "assinatura-pacotes",
+   "titulo": "Assinatura dos pacotes ligada",
+   "descricao": "Chave pública de atualização dentro do sistema, para que a importação aceite só pacotes assinados pelo fornecedor.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.112.0"
+  },
+  {
+   "id": "busca-automatica",
+   "titulo": "Busca automática de novas versões",
+   "descricao": "O sistema consulta periodicamente um endereço oficial e avisa o administrador quando houver versão nova, com as notas da versão.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.112.0"
+  },
+  {
+   "id": "download-conferido",
+   "titulo": "Download do pacote com conferência de assinatura",
+   "descricao": "O próprio sistema baixa o pacote da versão nova e confere SHA-256 e assinatura antes de importá-lo.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.112.0"
+  },
+  {
+   "id": "instalacao-assistida",
+   "titulo": "Instalação assistida com retorno automático",
+   "descricao": "Instalar a versão importada em janela de manutenção escolhida pelo administrador, com conferência dos serviços e retorno à versão anterior se algo falhar.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.113.0"
+  },
+  {
+   "id": "pacotes-diferenca",
+   "titulo": "Pacotes de diferença",
+   "descricao": "Atualizações menores, só com os arquivos que mudaram entre duas versões, em vez do pacote completo.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "canais",
+   "titulo": "Canais de homologação e estável",
+   "descricao": "Liberar a versão primeiro num ambiente de homologação e só depois nos demais.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.114.0"
+  },
+  {
+   "id": "horas-leito-higienizacao",
+   "titulo": "Horas-leito: higienização aberta em leito ocupado",
+   "descricao": "Aplicar, na visão analítica de horas-leito, a mesma regra da taxa de ocupação: registro de higienização esquecido em leito com paciente não desconta capacidade.",
+   "area": "Ocupação hospitalar",
+   "situacao": "liberado",
+   "versaoAlvo": "2.103.1"
+  },
+  {
+   "id": "ind-integrar-prontos",
+   "titulo": "Integrar os indicadores que ainda faltam ao catálogo",
+   "descricao": "Permanência SUS acima do prazo, fila de espera, consumido e não lançado por período, variação de preço de compra, giro e cobertura do estoque e consumo por setor e por paciente.",
+   "area": "Indicadores",
+   "situacao": "liberado",
+   "versaoAlvo": "2.103.1"
+  },
+  {
+   "id": "ind-seguranca-paciente",
+   "titulo": "Segurança do paciente: monitoramento de queda e lesão por pressão (Anvisa)",
+   "descricao": "Indicador de Braden em 24 h no catálogo, acompanhamento mensal de queda e lesão por pressão, sorteio de 17 prontuários com conferência (inclusive cirurgia segura) e exportação. Profilaxia de tromboembolismo, dispositivos e mortalidade já estavam disponíveis.",
+   "area": "Qualidade e segurança",
+   "situacao": "liberado",
+   "versaoAlvo": "2.103.0"
+  },
+  {
+   "id": "ind-iras-anvisa",
+   "titulo": "Vigilância de infecções pronta para notificar à Anvisa",
+   "descricao": "Folha mensal por tipo de UTI (censo das 07:00, dispositivos-dia, IPCSL, ITU e PAV), UTI neonatal por faixa de peso, sítio cirúrgico por procedimento com 30 ou 90 dias de vigilância, casos registrados pela CCIH e consumo de antimicrobianos em DDD, com exportação mensal.",
+   "area": "Qualidade e segurança",
+   "situacao": "liberado",
+   "versaoAlvo": "2.105.0"
+  },
+  {
+   "id": "ind-higiene-maos",
+   "titulo": "Consumo de produtos para higiene das mãos",
+   "descricao": "Preparação alcoólica e sabonete líquido por 1.000 pacientes-dia nas UTIs, pelas saídas do estoque, para o formulário da Anvisa.",
+   "area": "Qualidade e segurança",
+   "situacao": "liberado",
+   "versaoAlvo": "2.110.0"
+  },
+  {
+   "id": "ind-incidentes",
+   "titulo": "Registro de incidentes e eventos adversos",
+   "descricao": "Notificação por qualquer operador (com opção anônima), classificação pelo NSP, never events da lista oficial, prazos do Notivisa (72 horas para óbito, 15º dia útil para os demais, etapas 5 a 10 em 60 dias) e regularidade da notificação.",
+   "area": "Qualidade e segurança",
+   "situacao": "liberado",
+   "versaoAlvo": "2.106.0"
+  },
+  {
+   "id": "ind-pm-qualiss",
+   "titulo": "PM-QUALISS Hospitalar completo",
+   "descricao": "Os 14 indicadores do Painel Geral pelas fichas técnicas da ANS, com estratos, conferência e ajuste justificado, fechamento do mês, folha em CSV para digitar no SIHOSP, registro de PCR e classificação de Robson.",
+   "area": "Qualidade e segurança",
+   "situacao": "liberado",
+   "versaoAlvo": "2.107.0"
+  },
+  {
+   "id": "ind-command-center",
+   "titulo": "Command Center operacional",
+   "descricao": "Ocupação agora, aguardando leito, altas previstas (ERP ou estimadas) e barreiras de alta, previsão de ocupação para 24, 48 e 72 horas, agenda cirúrgica contra leitos de UTI e alertas, em tela com modo TV e na fonte Command Center de Alertas e resumos.",
+   "area": "Internação",
+   "situacao": "liberado",
+   "versaoAlvo": "2.108.0"
+  },
+  {
+   "id": "ind-sus-filas",
+   "titulo": "SUS, contratualização e filas",
+   "descricao": "Metas físicas e qualitativas, produção apresentada contra aprovada e tempo de espera por cirurgia eletiva.",
+   "area": "Faturamento SUS",
+   "situacao": "liberado",
+   "versaoAlvo": "2.109.0"
+  },
+  {
+   "id": "gerenciador-instalacoes",
+   "titulo": "Gerenciador de instalações",
+   "descricao": "Andamento da instalação em tempo real, histórico de instalações e proteção contra versões anteriores.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.117.0"
+  },
+  {
+   "id": "impressao-padronizada",
+   "titulo": "Impressão padronizada",
+   "descricao": "Cabeçalho com a filial e rodapé do InteligenceCore em todas as impressões e PDFs.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.117.0"
+  },
+  {
+   "id": "academy-interativa",
+   "titulo": "Academy interativa",
+   "descricao": "Acesso direto às telas com demonstração guiada e novas animações.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.117.0"
+  },
+  {
+   "id": "novidades-evolucoes",
+   "titulo": "Novidades e Evoluções",
+   "descricao": "O que mudou em cada versão, em linguagem funcional e com o benefício para o hospital.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.116.0"
+  },
+  {
+   "id": "memorial-calculo",
+   "titulo": "Memorial de cálculo em todo o sistema",
+   "descricao": "Ficha, conta com os valores lidos, tabelas do ERP, filtros, hora da leitura e registros em toda janela Detalhes.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.115.0"
+  },
+  {
+   "id": "custos-hospitalares",
+   "titulo": "Custos hospitalares",
+   "descricao": "Custo por centro de custo com o rateio em cascata do ERP, resultado e custo por atendimento, com memorial de cálculo.",
+   "area": "Indicadores",
+   "situacao": "liberado",
+   "versaoAlvo": "2.115.0"
+  },
+  {
+   "id": "custos-painel",
+   "titulo": "Painel de custos: paciente × hospitalar",
+   "descricao": "Custos em seções, com o custo do paciente (consumo) separado do custo hospitalar (estrutura), evolução mensal, produtos que mais pesam e despesas por tipo.",
+   "area": "Indicadores",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.126.0"
+  },
+  {
+   "id": "ind-patrimonio",
+   "titulo": "Patrimônio",
+   "descricao": "Valor do imobilizado, depreciação, inventário, aquisições (conferência com as notas E4), baixas e transferências. Plano em docs/PLANO-PATRIMONIO-MANUTENCAO.md.",
+   "area": "Indicadores",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "planejamento-publicado",
+   "titulo": "Planejamento sempre atualizado",
+   "descricao": "O Planejamento de versões passa a ser publicado como as Novidades: o que entra em planejamento ou em desenvolvimento aparece para o hospital sem esperar a próxima versão.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.126.1"
+  },
+  {
+   "id": "operador-lancamento",
+   "titulo": "Operador em todos os lançamentos",
+   "descricao": "Quem lançou cada item do faturamento, buscado também no log de lançamentos e no consumo do paciente; aviso quando o ERP não registrou o operador.",
+   "area": "Indicadores",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.126.0"
+  },
+  {
+   "id": "impressao-a4-padrao",
+   "titulo": "Impressões A4 padronizadas",
+   "descricao": "Todas as impressões em folha A4 com fundo branco, as mesmas fontes e tabelas, sem menus e botões no papel e sem páginas com espaço vazio.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.126.0"
+  },
+  {
+   "id": "ind-manutencao",
+   "titulo": "Manutenção",
+   "descricao": "Painel de Manutenção: solicitações em aberto, ordens de serviço corretivas e preventivas, tempo de atendimento e de solução, reincidência, equipamento parado, custo da manutenção (material, terceiros e horas) e produtividade técnica, com o detalhe de cada número.",
+   "area": "Indicadores",
+   "situacao": "em-desenvolvimento",
+   "versaoAlvo": "2.127.0"
+  },
+  {
+   "id": "ind-custos-rh",
+   "titulo": "RH e sustentabilidade",
+   "descricao": "Indicadores que dependem de fontes fora do ERP (pessoal, energia, resíduos); o escopo será definido conforme os dados que o hospital liberar. Os custos por setor saíram na 2.115.0.",
+   "area": "Indicadores",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "ind-linguagem-natural",
+   "titulo": "Perguntas em linguagem natural",
+   "descricao": "Perguntar em texto e receber o gráfico ou a tabela do indicador, sobre o catálogo oficial.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.111.0"
+  },
+  {
+   "id": "diag-fontes-confiavel",
+   "titulo": "Diagnóstico de fontes confiável",
+   "descricao": "O diagnóstico confirma por contagem limitada as tabelas cuja estimativa do banco está zerada, para decidir o escopo das próximas versões com dados reais.",
+   "area": "Indicadores",
+   "situacao": "liberado",
+   "versaoAlvo": "2.101.2"
+  },
+  {
+   "id": "ind-lote-c",
+   "titulo": "Lote C: indicadores de internação, assistencial e qualidade no catálogo",
+   "descricao": "Ocupação por horas-leito, giro do leito, retorno à UTI, triagem, permanência no pronto-socorro e dispositivos invasivos, com meta definida por cada hospital.",
+   "area": "Indicadores",
+   "situacao": "liberado",
+   "versaoAlvo": "2.102.0"
+  },
+  {
+   "id": "ind-lote-a",
+   "titulo": "Lote A: indicadores de financeiro e faturamento no catálogo",
+   "descricao": "Produção e faturado, ciclo da receita, glosas sem retorno, margem negativa, custo financeiro, prazo de recebimento, inadimplência e recebido sobre o previsto, com meta definida por cada hospital.",
+   "area": "Indicadores",
+   "situacao": "liberado",
+   "versaoAlvo": "2.102.1"
+  },
+  {
+   "id": "ind-lote-b",
+   "titulo": "Lote B: indicadores de compras no catálogo",
+   "descricao": "Gasto efetivo, pedidos, urgência, compras diretas, solicitações, entregas no prazo, economia, concentração de fornecedores e consignado, com meta definida por cada hospital.",
+   "area": "Indicadores",
+   "situacao": "liberado",
+   "versaoAlvo": "2.102.2"
+  },
+  {
+   "id": "ind-lote-d",
+   "titulo": "Lote D: indicadores de centro cirúrgico, farmácia, SUS e satisfação no catálogo",
+   "descricao": "Pontualidade, duração, giro de sala, suspensão no dia, tempo em sala, cirurgias após cancelamento, OPME, itens pendentes na farmácia, AIHs em faturamento e satisfação, com meta definida por cada hospital.",
+   "area": "Indicadores",
+   "situacao": "liberado",
+   "versaoAlvo": "2.102.5"
+  },
+  {
+   "id": "licenca-visivel",
+   "titulo": "Licença e versão na Administração",
+   "descricao": "Plano, validade e módulos da licença em lugar visível, com instalação da chave nova para ampliar o plano.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.118.0"
+  },
+  {
+   "id": "consistencia-calculos",
+   "titulo": "Mesmo cálculo em cartões, tabelas e detalhes",
+   "descricao": "Cada número sai de uma única conta em todo o painel, com teste automático de conferência entre seções; na Visão Geral, a janela Detalhes confere a soma da tabela com o card.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.124.1"
+  },
+  {
+   "id": "repasse-efetivo-rentabilidade",
+   "titulo": "Repasse efetivo na rentabilidade",
+   "descricao": "A margem usa o repasse gerado ao médico, já com glosa descontada e glosa recuperada; o que ainda não foi repassado aparece como previsto.",
+   "area": "Faturamento",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.120.2"
+  },
+  {
+   "id": "core-estavel",
+   "titulo": "Core estável",
+   "descricao": "Os serviços reaproveitam as conexões com o banco do Core, que deixa de travar depois de alguns dias ligado.",
+   "area": "Plataforma",
+   "situacao": "liberado",
+   "versaoAlvo": "2.120.3"
+  },
+  {
+   "id": "modalidades-faturamento",
+   "titulo": "Modalidades de faturamento",
+   "descricao": "O hospital escolhe as modalidades que usa (SUS ambulatorial, SUS internação, convênios e particular); telas, indicadores e consultas seguem a escolha.",
+   "area": "Faturamento",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.121.0"
+  },
+  {
+   "id": "motor-sincronizacao",
+   "titulo": "Motor de sincronização de dados",
+   "descricao": "Os dados usados pelos painéis passam a ser copiados do banco do hospital para o Core, só o que mudou, em horários de pouco uso; os painéis ficam mais rápidos e o servidor do hospital, mais leve.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.123.0"
+  },
+  {
+   "id": "academy-telas-reais",
+   "titulo": "Tutoriais com telas reais e passo a passo",
+   "descricao": "Demonstrações da Academy com telas do sistema (dados fictícios), destaque de botões e campos em cada passo, exemplo prático e resultado esperado; Novidades com antes e agora.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.124.0"
+  }
+ ]
+}
