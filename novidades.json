@@ -3,6 +3,33 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.128.0",
+   "date": "2026-12-21",
+   "title": "Patrimônio, acuracidade dos estoques e ruptura de estoque",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Compras",
+     "text": "Nova aba Ruptura de estoque nas Compras: produtos sem saldo, com e sem compra aberta, produtos em risco de faltar e requisições não atendidas por falta. Os dias em ruptura e as prescrições não atendidas virão numa próxima versão.",
+     "demo": {
+      "antes": "As Compras não mostravam o que faltou no estoque.",
+      "agora": "Produtos em ruptura e em risco, com a compra aberta de cada um e as requisições não atendidas.",
+      "academia": "compras-painel",
+      "imagens": [
+       {
+        "arquivo": "compras-ruptura.webp",
+        "legenda": "Aba Ruptura de estoque (dados fictícios)"
+       },
+       {
+        "arquivo": "compras-ruptura-detalhe.webp",
+        "legenda": "Produtos em ruptura sem compra aberta (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.127.1",
    "date": "2026-12-21",
    "title": "Ocupação hospitalar: paciente transferido no leito certo",
@@ -72,8 +99,8 @@
       "academia": "patrimonio-painel",
       "imagens": [
        {
-        "arquivo": "patrimonio-servico.webp",
-        "legenda": "Patrimônio: serviço próprio e indicadores planejados"
+        "arquivo": "patrimonio-visao-geral.webp",
+        "legenda": "Patrimônio em serviço próprio (tela atual, com os indicadores)"
        }
       ]
      }
