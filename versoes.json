@@ -3,6 +3,67 @@
  "atualizadoEm": "2026-12-22",
  "versoes": [
   {
+   "versao": "2.149.0",
+   "build": "20261222.20",
+   "canal": "homologacao",
+   "data": "2026-12-22",
+   "titulo": "Segunda carga de dados no mesmo dia",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.149.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.149.0/Instalador-Paineis-e-Modulos-2.149.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.149.0/Instalador-Paineis-e-Modulos-2.149.0.zip.assinatura",
+   "sha256": "fe823e68a3e3455fe488c7b078d9ff885aa48d1c625e641802d225b38a062fb9",
+   "bytes": 154669604,
+   "diferencas": [
+    {
+     "de": "2.148.0",
+     "sha256De": "9a1fc5223321164bc6bbedf9c2319984d50478d07985ebdf3a09e199f3c24f65",
+     "arquivo": "Atualizacao-2.149.0-desde-2.148.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.149.0/Atualizacao-2.149.0-desde-2.148.0.icdif",
+     "sha256": "9a6c5f4e35067371c50341a4bcb1d46104c135047e984e95b2d16c34d38c0411",
+     "bytes": 5529658
+    },
+    {
+     "de": "2.147.0",
+     "sha256De": "4c46b253326a3547dd772dc2cf1d15f201c20b21c10d1777a1460c13833fcd2a",
+     "arquivo": "Atualizacao-2.149.0-desde-2.147.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.149.0/Atualizacao-2.149.0-desde-2.147.0.icdif",
+     "sha256": "86cef0467f87156efe43b3ae687d720e679613d5cb397741dc6736f2a03226f9",
+     "bytes": 5628083
+    },
+    {
+     "de": "2.146.0",
+     "sha256De": "f6eb959ebb56bbe4fb50da0ab21d66c464fc029ccbc6769917adf86aaa0b339e",
+     "arquivo": "Atualizacao-2.149.0-desde-2.146.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.149.0/Atualizacao-2.149.0-desde-2.146.0.icdif",
+     "sha256": "c14ed93ef4bcc302ed17bdd7207473e3a08158215b7585a5de0e380638e97c82",
+     "bytes": 5729890
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "novo",
+     "area": "Sincronização com o Core",
+     "texto": "O hospital pode fazer uma segunda carga de dados por dia. Ela vem desligada. O administrador escolhe o horário e a duração máxima, só entre os horários que o sistema considera seguros, depois de ler e confirmar o aviso sobre o desempenho."
+    },
+    {
+     "tipo": "novo",
+     "area": "Segurança da operação",
+     "texto": "O sistema não aceita qualquer horário. A segunda carga nunca passa por um período crítico, fica a pelo menos 1 hora da carga principal, para no fim do tempo e recua se o banco do hospital estiver ocupado. Se isso acontecer três dias seguidos, ela se desliga sozinha."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Licença",
+     "texto": "Os períodos críticos padrão, das 6h às 12h e das 13h às 19h, só podem ser reduzidos pelo fornecedor, na licença do hospital."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-22T20:05:47.697Z"
+    }
+   ]
+  },
+  {
    "versao": "2.148.0",
    "build": "20261222.19",
    "canal": "homologacao",
@@ -790,31 +851,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-20T13:22:42.588Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-20"
-  },
-  {
-   "versao": "2.123.0",
-   "build": "20261220.2",
-   "canal": "estavel",
-   "data": "2026-12-20",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.123.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.123.0/Instalador-Paineis-e-Modulos-2.123.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.123.0/Instalador-Paineis-e-Modulos-2.123.0.zip.assinatura",
-   "sha256": "7cdb5dc1e1114a2d77d1001173d51db1b36d16dcf36afb4b6388ecea3f252762",
-   "bytes": 152001793,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-20T08:46:30.166Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-20T13:03:40.280Z",
      "por": "ranieresilva2020"
     }
    ],
