@@ -464,7 +464,7 @@
    "descricao": "As senhas dos bancos passam a ficar só no Core, cifradas. Os arquivos de configuração deixam de ter senha; a única credencial local, a do próprio Core, fica protegida pelo Windows.",
    "area": "Plataforma",
    "situacao": "planejado",
-   "versaoAlvo": null
+   "versaoAlvo": "2.131.0"
   },
   {
    "id": "seg-https",
