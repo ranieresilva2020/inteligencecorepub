@@ -22,6 +22,26 @@
        }
       ]
      }
+    },
+    {
+     "type": "novo",
+     "area": "Segurança",
+     "text": "Novo kit de recuperação: um arquivo protegido por uma senha do administrador, que permite recuperar as chaves do sistema em outro computador se o servidor for perdido. O instalador pede a criação do kit, e a tela Conexões permite criar, trocar a senha e baixar o arquivo.",
+     "demo": {
+      "antes": "Perder o servidor podia significar perder as chaves junto.",
+      "agora": "Com o kit e a senha, as chaves são recuperadas em outro servidor.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-kit-criar.webp",
+        "legenda": "Criação do kit de recuperação (dados fictícios)"
+       },
+       {
+        "arquivo": "conexoes-kit.webp",
+        "legenda": "Kit pronto para baixar (dados fictícios)"
+       }
+      ]
+     }
     }
    ]
   },
