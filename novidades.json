@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.132.0",
+   "date": "2026-12-22",
+   "title": "Acesso seguro: a Central com conexão cifrada",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Segurança",
+     "text": "A Central passa a aceitar conexão cifrada (HTTPS), com o cadeado no navegador e sem aviso de site não confiável. O endereço e a porta não mudam. Cada computador recebe o certificado do hospital uma única vez, por um instalador ou pela política do domínio, e a tela muda sozinha para o acesso seguro.",
+     "demo": {
+      "antes": "Senhas e dados passavam sem cifra na rede interna do hospital.",
+      "agora": "A conexão com a Central é cifrada, no mesmo endereço de sempre.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "acesso-seguro-certificado.webp",
+        "legenda": "Página para instalar o certificado no computador"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.131.0",
    "date": "2026-12-22",
    "title": "Senhas do sistema cifradas e kit de recuperação",
