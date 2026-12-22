@@ -453,9 +453,9 @@
   {
    "id": "seg-rede",
    "titulo": "Serviços protegidos na rede",
-   "descricao": "Só a Central de Painéis fica acessível na rede do hospital; os demais serviços respondem só a ela. Firewall sem o perfil Público.",
+   "descricao": "Os módulos são abertos pela Central e deixam de responder na rede do hospital; só a Central e a Pesquisa de Satisfação ficam acessíveis. Em redes públicas, a Central aceita apenas endereços internos.",
    "area": "Plataforma",
-   "situacao": "planejado",
+   "situacao": "em-homologacao",
    "versaoAlvo": "2.130.0"
   },
   {
