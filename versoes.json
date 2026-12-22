@@ -3,6 +3,41 @@
  "atualizadoEm": "2026-12-22",
  "versoes": [
   {
+   "versao": "2.145.0",
+   "build": "20261222.16",
+   "canal": "homologacao",
+   "data": "2026-12-22",
+   "titulo": "Tela de Glosas abre rápido, com as guias sem retorno",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.145.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.145.0/Instalador-Paineis-e-Modulos-2.145.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.145.0/Instalador-Paineis-e-Modulos-2.145.0.zip.assinatura",
+   "sha256": "3d8b3d480d700f155ff1fb4e46b3c73c7eb11d5d1d1d6b6446660afd83e45a33",
+   "bytes": 154342456,
+   "diferencas": [
+    {
+     "de": "2.144.0",
+     "sha256De": "cc5404c9623b34df0d71463044bbd28f34fa9db6496226f793477a7851751a31",
+     "arquivo": "Atualizacao-2.145.0-desde-2.144.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.145.0/Atualizacao-2.145.0-desde-2.144.0.icdif",
+     "sha256": "c5d92c86b9451465b013027a95bd88ead2d2f945462ddfdf6057fe9653c00aee",
+     "bytes": 5176994
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "correcao",
+     "area": "Faturamento",
+     "texto": "A tela de Glosas voltou a abrir rápido e o quadro Guias sem retorno após 60 dias aparece completo, também em hospitais com muitas contas."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-22T16:46:37.328Z"
+    }
+   ]
+  },
+  {
    "versao": "2.144.0",
    "build": "20261222.15",
    "canal": "homologacao",
@@ -680,31 +715,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-19T20:56:29.908Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-19"
-  },
-  {
-   "versao": "2.121.0",
-   "build": "20261219.12",
-   "canal": "estavel",
-   "data": "2026-12-19",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.121.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.121.0/Instalador-Paineis-e-Modulos-2.121.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.121.0/Instalador-Paineis-e-Modulos-2.121.0.zip.assinatura",
-   "sha256": "835c0cebb8fb5aa10cbc37f5edf8174d0141114198bd3ef194b364774bc93b52",
-   "bytes": 152406999,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-19T20:24:28.609Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-19T21:06:03.218Z",
      "por": "ranieresilva2020"
     }
    ],
