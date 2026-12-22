@@ -443,6 +443,22 @@
    "versaoAlvo": "2.147.0"
   },
   {
+   "id": "carga-protecoes",
+   "titulo": "Proteções em toda carga de dados",
+   "descricao": "Trava de horário crítico, parada e continuação das cópias e recuo quando o banco do hospital está ocupado.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.148.0"
+  },
+  {
+   "id": "carga-segunda",
+   "titulo": "Segunda carga no mesmo dia",
+   "descricao": "Configurável por hospital: ligar ou desligar, horário, faixa segura e períodos críticos, com aviso de impacto. O hospital só amplia os períodos críticos; reduzir depende de liberação do fornecedor.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": "2.149.0"
+  },
+  {
    "id": "paineis-leem-core-internacao",
    "titulo": "Painéis lendo do Core: demais telas da Internação",
    "descricao": "Avaliado na 2.147.0: as telas restantes mostram o nome do paciente, usam funções do próprio ERP ou dependem de registros clínicos, que não são copiados para o Core. Continuam no banco do hospital até haver uma decisão sobre esses dados.",
