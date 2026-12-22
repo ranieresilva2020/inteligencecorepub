@@ -271,8 +271,8 @@
    "titulo": "Dias em ruptura e prescrições não atendidas",
    "descricao": "Quantos dias cada produto ficou sem saldo, pelo movimento diário do estoque, e as prescrições não atendidas por falta na dispensação.",
    "area": "Indicadores",
-   "situacao": "planejado",
-   "versaoAlvo": null
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.141.0"
   },
   {
    "id": "ind-custos-rh",
@@ -415,8 +415,8 @@
    "titulo": "Registros por trás dos cards da Visão Geral",
    "descricao": "Entradas no estoque e contas a pagar e a receber vencidas passam a abrir a lista de registros que forma o valor do card.",
    "area": "Indicadores",
-   "situacao": "planejado",
-   "versaoAlvo": null
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.124.2"
   },
   {
    "id": "planejamento-cumprido",
@@ -485,10 +485,10 @@
   {
    "id": "seg-usuario-por-servico",
    "titulo": "Usuário de banco por serviço",
-   "descricao": "Cada serviço passa a acessar o banco do hospital com o seu próprio usuário: só leitura para os painéis e escrita apenas para os módulos que gravam.",
+   "descricao": "Cada serviço passa a acessar o banco do hospital com permissão própria: só leitura para os painéis e escrita apenas nas tabelas de cada módulo que grava. O hospital liga com um script.",
    "area": "Plataforma",
-   "situacao": "planejado",
-   "versaoAlvo": null
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.141.0"
   },
   {
    "id": "seg-https",
