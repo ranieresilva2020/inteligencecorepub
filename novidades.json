@@ -22,6 +22,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "novo",
+     "area": "Administração e Configuração",
+     "text": "A tela Conexões ganhou o quadro Endereços e rede, com o endereço de cada módulo, da TV de senhas e do totem do pronto-socorro, e um botão para copiar. Na TV e no totem é preciso gerar uma chave nova na aba Aparelhos e abrir o endereço mostrado.",
+     "demo": {
+      "antes": "Não havia uma lista dos endereços de cada módulo.",
+      "agora": "Conexões mostra o endereço de cada módulo, com botão de copiar.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-enderecos.webp",
+        "legenda": "Quadro Endereços e rede na tela Conexões (dados fictícios)"
+       }
+      ]
+     }
     }
    ]
   },
