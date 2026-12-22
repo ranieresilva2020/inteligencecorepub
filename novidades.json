@@ -22,6 +22,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "novo",
+     "area": "Plataforma",
+     "text": "O sistema passa a fazer uma cópia diária do seu próprio banco, conferida e guardada por 14 dias. A tela Conexões mostra a data da última cópia ou o motivo de uma falha.",
+     "demo": {
+      "antes": "O banco do sistema só era copiado na instalação e na atualização.",
+      "agora": "Cópia diária conferida, com 14 dias de retenção.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-seguranca.webp",
+        "legenda": "Linha do backup diário do Core (dados fictícios)"
+       }
+      ]
+     }
     }
    ]
   },
