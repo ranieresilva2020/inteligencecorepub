@@ -508,8 +508,16 @@
   },
   {
    "id": "seg-endurecimento",
-   "titulo": "Cabeçalhos e conta dos serviços",
-   "descricao": "Cabeçalhos de proteção nas páginas e serviços do Windows com conta sem privilégio de administrador.",
+   "titulo": "Cabeçalhos de proteção",
+   "descricao": "As páginas recusam ser abertas dentro de outros sites e não enviam o endereço da tela para fora.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.138.0"
+  },
+  {
+   "id": "seg-conta-servicos",
+   "titulo": "Conta dos serviços do Windows",
+   "descricao": "Serviços do Windows com conta sem privilégio de administrador. Precisa ser testado num servidor Windows antes de chegar aos hospitais.",
    "area": "Plataforma",
    "situacao": "planejado",
    "versaoAlvo": null
@@ -521,6 +529,14 @@
    "area": "Plataforma",
    "situacao": "em-homologacao",
    "versaoAlvo": "2.136.0"
+  },
+  {
+   "id": "op-teste-carga",
+   "titulo": "Teste de carga por versão",
+   "descricao": "Toda versão passa por um teste com 50 pessoas usando o sistema ao mesmo tempo. Se as respostas ficarem lentas ou com erro, a versão não é liberada.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.138.0"
   },
   {
    "id": "fornecedor-instalacoes",
