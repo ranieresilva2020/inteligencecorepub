@@ -22,6 +22,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "melhoria",
+     "area": "Plataforma",
+     "text": "Telas de Compras, Estoque, Financeiro e Faturamento também podem ler do banco do IntelligenceCore, com a mesma regra da Ocupação: comparação diária com o banco do hospital e troca só com a sua autorização.",
+     "demo": {
+      "antes": "Só as telas da Ocupação tinham essa opção.",
+      "agora": "Mais nove grupos de telas entram na comparação diária. Todos nascem desligados.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "leitura-core.webp",
+        "legenda": "Comparação diária e botão de troca (dados fictícios)"
+       }
+      ]
+     }
     }
    ]
   },
