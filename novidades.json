@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.130.0",
+   "date": "2026-12-22",
+   "title": "Módulos protegidos: tudo abre pelo endereço da Central",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Segurança",
+     "text": "Os módulos passam a abrir pelo endereço da Central e deixam de responder sozinhos na rede do hospital. Só a Central e a Pesquisa de Satisfação continuam acessíveis, o que reduz os pontos que alguém na rede pode tentar acessar. O login e as permissões seguem iguais. Favoritos e atalhos que usavam o endereço próprio de um módulo precisam ser trocados.",
+     "demo": {
+      "antes": "Cada módulo tinha um endereço próprio aberto na rede do hospital.",
+      "agora": "Tudo abre pela Central; na rede, só ela e a Pesquisa de Satisfação respondem.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-enderecos.webp",
+        "legenda": "Endereços dos módulos pela Central (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.129.0",
    "date": "2026-12-21",
    "title": "Mais segurança no banco do hospital e backup diário do sistema",
