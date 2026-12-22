@@ -477,10 +477,10 @@
   {
    "id": "seg-https",
    "titulo": "Acesso seguro (HTTPS)",
-   "descricao": "A Central de Painéis passa a usar conexão cifrada, com o certificado do hospital ou um gerado na instalação.",
+   "descricao": "A Central passa a usar conexão cifrada, no mesmo endereço, com um certificado gerado na instalação que os computadores do hospital reconhecem como confiável. O administrador acompanha quem já está pronto e decide quando exigir.",
    "area": "Plataforma",
-   "situacao": "planejado",
-   "versaoAlvo": null
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.132.0"
   },
   {
    "id": "seg-endurecimento",
