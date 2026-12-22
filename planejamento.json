@@ -460,11 +460,19 @@
   },
   {
    "id": "seg-segredos-core",
-   "titulo": "Conexões guardadas no Core, cifradas",
-   "descricao": "As senhas dos bancos passam a ficar só no Core, cifradas. Os arquivos de configuração deixam de ter senha; a única credencial local, a do próprio Core, fica protegida pelo Windows.",
+   "titulo": "Senhas cifradas, fora dos arquivos",
+   "descricao": "As senhas dos bancos e as chaves saem dos arquivos de configuração. A do banco do hospital fica só no Core, cifrada; as demais ficam cifradas pelo Windows e só abrem no servidor. Um kit de recuperação, com senha do administrador, permite abri-las em outro computador.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.131.0"
+  },
+  {
+   "id": "seg-usuario-por-servico",
+   "titulo": "Usuário de banco por serviço",
+   "descricao": "Cada serviço passa a acessar o banco do hospital com o seu próprio usuário: só leitura para os painéis e escrita apenas para os módulos que gravam.",
    "area": "Plataforma",
    "situacao": "planejado",
-   "versaoAlvo": "2.131.0"
+   "versaoAlvo": null
   },
   {
    "id": "seg-https",
