@@ -455,7 +455,7 @@
    "titulo": "Segunda carga no mesmo dia",
    "descricao": "Configurável por hospital: ligar ou desligar, horário, faixa segura e períodos críticos, com aviso de impacto. O hospital só amplia os períodos críticos; reduzir depende de liberação do fornecedor.",
    "area": "Plataforma",
-   "situacao": "planejado",
+   "situacao": "em-homologacao",
    "versaoAlvo": "2.149.0"
   },
   {
