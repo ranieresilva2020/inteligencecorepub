@@ -491,9 +491,17 @@
    "versaoAlvo": "2.132.0"
   },
   {
+   "id": "seg-sessao",
+   "titulo": "Sessão com tempo de inatividade",
+   "descricao": "A sessão dos painéis encerra após 12 horas sem uso. As TVs ficam de fora, e o administrador vê e encerra os aparelhos conectados.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.135.0"
+  },
+  {
    "id": "seg-endurecimento",
-   "titulo": "Sessão e serviços endurecidos",
-   "descricao": "Sessão com tempo de inatividade, cabeçalhos de proteção nas páginas e serviços do Windows com conta sem privilégio de administrador.",
+   "titulo": "Cabeçalhos e conta dos serviços",
+   "descricao": "Cabeçalhos de proteção nas páginas e serviços do Windows com conta sem privilégio de administrador.",
    "area": "Plataforma",
    "situacao": "planejado",
    "versaoAlvo": null
