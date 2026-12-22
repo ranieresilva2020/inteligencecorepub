@@ -54,6 +54,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "melhoria",
+     "area": "Plataforma",
+     "text": "O Planejamento passa a ser cumprido por regra: nenhuma versão é gerada com item planejado atrasado ou com algo adiado sem estar no Planejamento. Os testes do sistema rodam automaticamente a cada mudança.",
+     "demo": {
+      "antes": "Um passo prometido podia ficar fora do Planejamento sem ninguém perceber.",
+      "agora": "Item atrasado ou adiado sem planejamento impede a versão de sair.",
+      "academia": "central-planejamento",
+      "imagens": [
+       {
+        "arquivo": "planejamento-publicado.webp",
+        "legenda": "Planejamento com os itens da segurança e da operação para 2027 (dados fictícios)"
+       }
+      ]
+     }
     }
    ]
   },
