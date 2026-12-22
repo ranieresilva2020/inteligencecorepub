@@ -3,6 +3,61 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.146.0",
+   "date": "2026-12-22",
+   "title": "Listas de pacientes e Visão Geral mais rápidas em hospitais grandes",
+   "items": [
+    {
+     "type": "desempenho",
+     "area": "Fila de espera, Centro Cirúrgico, Internação, Anestesia e Contas",
+     "text": "As listas da Fila de espera, do Centro Cirúrgico, do Painel de Internação, da Anestesia e da Gestão de Contas abrem rápido também com milhares de pacientes. O conteúdo das listas é o mesmo.",
+     "demo": {
+      "antes": "O tempo crescia a cada paciente na lista: com 300, a Fila de espera levava 5 segundos e a lista da Anestesia, 18.",
+      "agora": "As mesmas listas abrem em menos de 1 segundo.",
+      "academia": "faturamento-gestao-contas",
+      "imagens": [
+       {
+        "arquivo": "sus-procedimento-descricao.webp",
+        "legenda": "Gestão de Contas com o procedimento de cada atendimento (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Visão Geral e indicadores",
+     "text": "Um indicador que demora demais não atrasa mais os outros na Visão Geral: ele é tentado de novo alguns minutos depois. O indicador de economia sobre a média das propostas de compra voltou a mostrar o valor.",
+     "demo": {
+      "antes": "Um único indicador lento deixava a página inicial esperando, e a economia nas compras aparecia com erro.",
+      "agora": "Os demais indicadores aparecem sem esperar, e a economia é calculada.",
+      "academia": "central-visao-geral",
+      "imagens": [
+       {
+        "arquivo": "visao-geral-cards.webp",
+        "legenda": "Visão Geral com os indicadores do hospital (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Atualização do sistema",
+     "text": "A atualização ficou mais tolerante: espera a lista de versões terminar de atualizar na internet e dá mais tempo a servidores ocupados.",
+     "demo": {
+      "antes": "Logo após uma publicação, o download podia dizer que a versão não estava na lista. Num servidor ocupado, a instalação podia parar na primeira etapa.",
+      "agora": "O sistema tenta de novo sozinho e avisa o que está esperando.",
+      "academia": "central-atualizacao",
+      "imagens": [
+       {
+        "arquivo": "atualizacao-diferenca.webp",
+        "legenda": "Tela de atualização do sistema (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.145.0",
    "date": "2026-12-22",
    "title": "Tela de Glosas abre rápido, com as guias sem retorno",
