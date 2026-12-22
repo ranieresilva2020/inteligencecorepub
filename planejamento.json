@@ -3,6 +3,14 @@
  "atualizadoEm": "2026-12-21",
  "itens": [
   {
+   "id": "fat-glosas-sem-retorno",
+   "titulo": "Glosas: guias sem retorno com muitas contas",
+   "descricao": "O quadro de guias sem retorno após 60 dias responde em poucos segundos, também em hospitais com muitas contas.",
+   "area": "Faturamento",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.145.0"
+  },
+  {
    "id": "planejamento",
    "titulo": "Área de Planejamento na Central",
    "descricao": "Esta página: o que está previsto, em desenvolvimento e já liberado, atualizada a cada versão.",
