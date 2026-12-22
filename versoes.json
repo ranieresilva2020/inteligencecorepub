@@ -3,6 +3,67 @@
  "atualizadoEm": "2026-12-22",
  "versoes": [
   {
+   "versao": "2.148.0",
+   "build": "20261222.19",
+   "canal": "homologacao",
+   "data": "2026-12-22",
+   "titulo": "Cargas de dados que protegem a operação do hospital",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.148.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.148.0/Instalador-Paineis-e-Modulos-2.148.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.148.0/Instalador-Paineis-e-Modulos-2.148.0.zip.assinatura",
+   "sha256": "9a1fc5223321164bc6bbedf9c2319984d50478d07985ebdf3a09e199f3c24f65",
+   "bytes": 154465062,
+   "diferencas": [
+    {
+     "de": "2.147.0",
+     "sha256De": "4c46b253326a3547dd772dc2cf1d15f201c20b21c10d1777a1460c13833fcd2a",
+     "arquivo": "Atualizacao-2.148.0-desde-2.147.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.148.0/Atualizacao-2.148.0-desde-2.147.0.icdif",
+     "sha256": "03208be8ff27dd3a121503225703cb2fd534ea9606fe309ccef99ef0382d831b",
+     "bytes": 5337007
+    },
+    {
+     "de": "2.146.0",
+     "sha256De": "f6eb959ebb56bbe4fb50da0ab21d66c464fc029ccbc6769917adf86aaa0b339e",
+     "arquivo": "Atualizacao-2.148.0-desde-2.146.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.148.0/Atualizacao-2.148.0-desde-2.146.0.icdif",
+     "sha256": "eb2738c9110b0d056a7d989dc3a4debf73f6278c9da975c5187ec7aa8c54dbc3",
+     "bytes": 5447327
+    },
+    {
+     "de": "2.145.0",
+     "sha256De": "3d8b3d480d700f155ff1fb4e46b3c73c7eb11d5d1d1d6b6446660afd83e45a33",
+     "arquivo": "Atualizacao-2.148.0-desde-2.145.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.148.0/Atualizacao-2.148.0-desde-2.145.0.icdif",
+     "sha256": "eecf722399a900607c27c6f75369ce512e9ba8909abdbcfe69068b1cc6142169",
+     "bytes": 5553356
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "melhoria",
+     "area": "Sincronização com o Core",
+     "texto": "Cópias completas e conferências de dados não rodam mais no horário crítico do hospital: das 6h às 12h e das 13h às 19h. Se uma delas ainda estiver em andamento quando esse horário começa, ela para e continua depois, de onde parou."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Banco do hospital",
+     "texto": "As cargas percebem quando o banco do hospital está ocupado: esperam, e, se ele continuar ocupado, param e tentam de novo mais tarde."
+    },
+    {
+     "tipo": "desempenho",
+     "area": "Sincronização com o Core",
+     "texto": "A atualização ao longo do dia lê só o que mudou. Antes, os registros mais recentes eram lidos de novo a cada 5 minutos."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-22T19:42:56.148Z"
+    }
+   ]
+  },
+  {
    "versao": "2.147.0",
    "build": "20261222.18",
    "canal": "homologacao",
@@ -754,31 +815,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-20T13:03:40.280Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-20"
-  },
-  {
-   "versao": "2.122.1",
-   "build": "20261220.1",
-   "canal": "estavel",
-   "data": "2026-12-20",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.122.1.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.122.1/Instalador-Paineis-e-Modulos-2.122.1.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.122.1/Instalador-Paineis-e-Modulos-2.122.1.zip.assinatura",
-   "sha256": "606b44b9ae98ce28a7f67831055ddc0ed0e74f54cafd37899b8b39bd5239ae22",
-   "bytes": 151961741,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-20T08:25:41.975Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-20T13:03:24.729Z",
      "por": "ranieresilva2020"
     }
    ],
