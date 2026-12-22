@@ -65,6 +65,29 @@
    ]
   },
   {
+   "version": "2.139.0",
+   "date": "2026-12-22",
+   "title": "Suporte mais rápido com o arquivo de situação",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Plataforma",
+     "text": "Em Saúde do sistema, o administrador gera um arquivo com a versão, a licença e a situação dos serviços para entregar ao fornecedor. Dá para ler o conteúdo antes de entregar. O arquivo não leva dados de paciente, de operador, senhas nem endereços da rede, e nada é enviado sozinho.",
+     "demo": {
+      "antes": "O suporte precisava pedir cada informação por telefone.",
+      "agora": "Um arquivo mostra a situação da instalação.",
+      "academia": "impl-saude-sistema",
+      "imagens": [
+       {
+        "arquivo": "saude-arquivo.webp",
+        "legenda": "Arquivo para o fornecedor, com o conteúdo aberto (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.138.0",
    "date": "2026-12-22",
    "title": "Ocupação mais rápida com muitas telas abertas",
