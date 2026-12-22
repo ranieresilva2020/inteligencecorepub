@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.131.0",
+   "date": "2026-12-22",
+   "title": "Senhas do sistema cifradas e kit de recuperação",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Segurança",
+     "text": "As senhas dos bancos e as chaves do sistema deixam de ficar escritas em arquivos no servidor. A senha do banco do hospital fica só no banco do sistema, cifrada, e as demais só abrem no próprio servidor. As cópias antigas guardadas nos backups de instalação também são cifradas.",
+     "demo": {
+      "antes": "As senhas ficavam em texto nos arquivos de configuração de cada serviço.",
+      "agora": "Nenhuma senha fica em texto; os arquivos copiados não abrem em outro computador.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-kit.webp",
+        "legenda": "Situação das senhas na tela Conexões (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.130.0",
    "date": "2026-12-22",
    "title": "Módulos protegidos: tudo abre pelo endereço da Central",
