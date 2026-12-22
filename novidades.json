@@ -22,6 +22,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "melhoria",
+     "area": "Plataforma",
+     "text": "A licença do sistema passa a ser conferida também na leitura dos dados, começando pelo painel de Compras.",
+     "demo": {
+      "antes": "A conferência era feita só na entrada do painel.",
+      "agora": "A conferência é feita na entrada e na leitura dos dados.",
+      "academia": "central-atualizacao",
+      "imagens": [
+       {
+        "arquivo": "atualizacao-diferenca.webp",
+        "legenda": "Atualização de versão (dados fictícios)"
+       }
+      ]
+     }
     }
    ]
   },
