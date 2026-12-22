@@ -157,7 +157,7 @@
   {
    "id": "impressao-padronizada",
    "titulo": "Impressão padronizada",
-   "descricao": "Cabeçalho com a filial e rodapé do InteligenceCore em todas as impressões e PDFs.",
+   "descricao": "Cabeçalho com a filial e rodapé do IntelligenceCore em todas as impressões e PDFs.",
    "area": "Plataforma",
    "situacao": "liberado",
    "versaoAlvo": "2.117.0"
@@ -449,6 +449,14 @@
    "area": "Plataforma",
    "situacao": "em-homologacao",
    "versaoAlvo": "2.129.0"
+  },
+  {
+   "id": "op-restauracao-core",
+   "titulo": "Teste de restauração do backup do Core",
+   "descricao": "Além de conferir a cópia diária, o sistema restaura periodicamente a última cópia num banco temporário e confirma que os dados voltam. O resultado aparece em Conexões.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
   },
   {
    "id": "seg-rede",
