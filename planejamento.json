@@ -453,10 +453,10 @@
   {
    "id": "op-restauracao-core",
    "titulo": "Teste de restauração do backup do Core",
-   "descricao": "Além de conferir a cópia diária, o sistema restaura periodicamente a última cópia num banco temporário e confirma que os dados voltam. O resultado aparece em Conexões.",
+   "descricao": "Uma vez por semana, o sistema restaura a cópia diária num banco separado e compara com o original, tabela por tabela. O resultado aparece em Conexões.",
    "area": "Plataforma",
-   "situacao": "planejado",
-   "versaoAlvo": null
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.134.0"
   },
   {
    "id": "seg-rede",
