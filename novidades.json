@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.134.0",
+   "date": "2026-12-22",
+   "title": "Backup do sistema testado de verdade",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Segurança",
+     "text": "Uma vez por semana, o sistema restaura a cópia de segurança num banco separado e compara com o original, tabela por tabela. O resultado aparece em Administração e Configuração, na aba Conexões. Se algo não conferir, o aviso explica o motivo.",
+     "demo": {
+      "antes": "O backup diário só tinha a leitura do arquivo conferida.",
+      "agora": "A cópia é restaurada e comparada com o original toda semana.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-seguranca.webp",
+        "legenda": "Resultado do teste de restauração em Conexões (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.133.0",
    "date": "2026-12-22",
    "title": "O sistema agora se chama IntelligenceCore",
