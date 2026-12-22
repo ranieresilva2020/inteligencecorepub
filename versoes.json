@@ -3,6 +3,59 @@
  "atualizadoEm": "2026-12-22",
  "versoes": [
   {
+   "versao": "2.146.0",
+   "build": "20261222.17",
+   "canal": "homologacao",
+   "data": "2026-12-22",
+   "titulo": "Listas de pacientes e Visão Geral mais rápidas em hospitais grandes",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.146.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.146.0/Instalador-Paineis-e-Modulos-2.146.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.146.0/Instalador-Paineis-e-Modulos-2.146.0.zip.assinatura",
+   "sha256": "f6eb959ebb56bbe4fb50da0ab21d66c464fc029ccbc6769917adf86aaa0b339e",
+   "bytes": 154619182,
+   "diferencas": [
+    {
+     "de": "2.145.0",
+     "sha256De": "3d8b3d480d700f155ff1fb4e46b3c73c7eb11d5d1d1d6b6446660afd83e45a33",
+     "arquivo": "Atualizacao-2.146.0-desde-2.145.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.146.0/Atualizacao-2.146.0-desde-2.145.0.icdif",
+     "sha256": "74fe7e816495c9d6063a2fb5b433df9db34085332f55086c414ba9f9c5c308db",
+     "bytes": 5501109
+    },
+    {
+     "de": "2.144.0",
+     "sha256De": "cc5404c9623b34df0d71463044bbd28f34fa9db6496226f793477a7851751a31",
+     "arquivo": "Atualizacao-2.146.0-desde-2.144.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.146.0/Atualizacao-2.146.0-desde-2.144.0.icdif",
+     "sha256": "8ec17c923207b9c21c8b8cf641558de6e54da37bcf5370e76dbe7ec5d3700f79",
+     "bytes": 5568189
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "desempenho",
+     "area": "Fila de espera, Centro Cirúrgico, Internação, Anestesia e Contas",
+     "texto": "As listas da Fila de espera, do Centro Cirúrgico, do Painel de Internação, da Anestesia e da Gestão de Contas abrem rápido também com milhares de pacientes. O conteúdo das listas é o mesmo."
+    },
+    {
+     "tipo": "correcao",
+     "area": "Visão Geral e indicadores",
+     "texto": "Um indicador que demora demais não atrasa mais os outros na Visão Geral: ele é tentado de novo alguns minutos depois. O indicador de economia sobre a média das propostas de compra voltou a mostrar o valor."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Atualização do sistema",
+     "texto": "A atualização ficou mais tolerante: espera a lista de versões terminar de atualizar na internet e dá mais tempo a servidores ocupados."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-22T17:53:42.259Z"
+    }
+   ]
+  },
+  {
    "versao": "2.145.0",
    "build": "20261222.16",
    "canal": "homologacao",
@@ -694,31 +747,6 @@
     }
    ],
    "promovidaEm": "2026-12-20"
-  },
-  {
-   "versao": "2.121.1",
-   "build": "20261219.13",
-   "canal": "estavel",
-   "data": "2026-12-19",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.121.1.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.121.1/Instalador-Paineis-e-Modulos-2.121.1.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.121.1/Instalador-Paineis-e-Modulos-2.121.1.zip.assinatura",
-   "sha256": "0b30227c34b109483250cae7121dcc5bec8e64edd19de5fb80aca173681a2978",
-   "bytes": 151837580,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-19T20:26:00.721Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-19T20:56:29.908Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-19"
   }
  ]
 }
