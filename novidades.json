@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.145.0",
+   "date": "2026-12-22",
+   "title": "Tela de Glosas abre rápido, com as guias sem retorno",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Faturamento",
+     "text": "A tela de Glosas voltou a abrir rápido e o quadro Guias sem retorno após 60 dias aparece completo, também em hospitais com muitas contas.",
+     "demo": {
+      "antes": "A tela podia levar 30 segundos e o quadro de guias sem retorno ficava vazio.",
+      "agora": "A tela abre em poucos segundos, com o quadro preenchido.",
+      "academia": "faturamento-glosas",
+      "imagens": [
+       {
+        "arquivo": "glosas-sem-retorno.webp",
+        "legenda": "Quadro Guias sem retorno após 60 dias (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.144.0",
    "date": "2026-12-22",
    "title": "Script do usuário de banco funciona em qualquer banco do hospital",
