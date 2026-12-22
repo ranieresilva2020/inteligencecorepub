@@ -22,6 +22,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "melhoria",
+     "area": "Segurança",
+     "text": "Cada serviço passa a ter permissão própria no banco do hospital: os painéis só leem, e cada módulo que grava só alcança as tabelas dele. O responsável pelo banco liga isso rodando um script. A senha continua sendo uma só.",
+     "demo": {
+      "antes": "Todos os serviços usavam as mesmas permissões no banco.",
+      "agora": "O próprio banco recusa o que estiver fora da permissão de cada serviço.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-seguranca.webp",
+        "legenda": "Segurança da conexão em Administração e Configuração (dados fictícios)"
+       }
+      ]
+     }
     }
    ]
   },
