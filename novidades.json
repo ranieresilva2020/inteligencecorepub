@@ -3,6 +3,61 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.148.0",
+   "date": "2026-12-22",
+   "title": "Cargas de dados que protegem a operação do hospital",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Sincronização com o Core",
+     "text": "Cópias completas e conferências de dados não rodam mais no horário crítico do hospital: das 6h às 12h e das 13h às 19h. Se uma delas ainda estiver em andamento quando esse horário começa, ela para e continua depois, de onde parou.",
+     "demo": {
+      "antes": "Uma cópia iniciada de madrugada seguia até terminar, mesmo com o hospital em movimento, e os botões manuais rodavam a qualquer hora.",
+      "agora": "A trava vale para todas as cargas, inclusive as pedidas pela tela. O pedido fica na fila, e a tela diz a que horas ele roda.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "leitura-core.webp",
+        "legenda": "Horário crítico e situação das cargas (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Banco do hospital",
+     "text": "As cargas percebem quando o banco do hospital está ocupado: esperam, e, se ele continuar ocupado, param e tentam de novo mais tarde.",
+     "demo": {
+      "antes": "O ritmo só diminuía depois de uma consulta muito lenta.",
+      "agora": "O movimento do hospital é conferido antes de cada parte da cópia.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "leitura-core.webp",
+        "legenda": "Horário crítico e situação das cargas (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "desempenho",
+     "area": "Sincronização com o Core",
+     "text": "A atualização ao longo do dia lê só o que mudou. Antes, os registros mais recentes eram lidos de novo a cada 5 minutos.",
+     "demo": {
+      "antes": "Na máquina de testes, cerca de 80 MB por hora eram lidos sem nenhuma mudança.",
+      "agora": "Sem mudança, nenhum registro é lido de novo.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "leitura-core.webp",
+        "legenda": "Horário crítico e situação das cargas (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.147.0",
    "date": "2026-12-22",
    "title": "Conferência diária dos painéis mais completa",
