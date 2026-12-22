@@ -396,8 +396,16 @@
   },
   {
    "id": "paineis-leem-core",
-   "titulo": "Painéis lendo do Core",
-   "descricao": "Os painéis passam a ler a cópia dos dados no Core, módulo a módulo e com comparação de resultado antes da troca, para não pesar no banco do hospital. Começa pela Internação. O motor de sincronização ganha serviço próprio quando sair do modo de conferência.",
+   "titulo": "Painéis lendo do Core: Internação",
+   "descricao": "Giro do leito, Permanência, Horas-leito e Consolidado mensal podem ler a cópia dos dados no Core, para não pesar no banco do hospital. A troca exige sete dias de resultados iguais e a autorização do administrador.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.137.0"
+  },
+  {
+   "id": "paineis-leem-core-demais",
+   "titulo": "Painéis lendo do Core: demais módulos",
+   "descricao": "Os demais painéis da Internação, Faturamento, Financeiro, Estoque e Compras passam a poder ler do Core, com a mesma comparação diária.",
    "area": "Plataforma",
    "situacao": "planejado",
    "versaoAlvo": null
