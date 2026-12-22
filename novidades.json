@@ -3,12 +3,35 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.142.0",
+   "date": "2026-12-22",
+   "title": "Atualizações menores e mais rápidas",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Atualização de versão",
+     "text": "A atualização passa a baixar só o que mudou desde o pacote que já está no servidor: de cerca de 150 MB para poucos megabytes. O pacote completo é montado no próprio servidor e conferido como antes. A preparação da instalação também ficou mais rápida.",
+     "demo": {
+      "antes": "Toda atualização baixava o pacote inteiro.",
+      "agora": "Só o que mudou é baixado. Se algo não conferir, o pacote inteiro é baixado sozinho.",
+      "academia": "central-atualizacao",
+      "imagens": [
+       {
+        "arquivo": "atualizacao-diferenca.webp",
+        "legenda": "Pacote baixado por diferença (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.141.0",
    "date": "2026-12-22",
    "title": "Dias em ruptura, prescrições não atendidas e mais segurança no banco",
    "items": [
     {
-     "type": "novidade",
+     "type": "novo",
      "area": "Compras",
      "text": "A aba Ruptura de estoque, nas Compras, passa a mostrar quantos dias cada produto ficou sem saldo no período e as prescrições não atendidas por falta. Só entram os meses em que o movimento registrado chega ao saldo final do sistema do hospital; os outros são informados à parte.",
      "demo": {
