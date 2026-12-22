@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.144.0",
+   "date": "2026-12-22",
+   "title": "Script do usuário de banco funciona em qualquer banco do hospital",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Implantação",
+     "text": "O script que cria o usuário de banco do IntelligenceCore roda em qualquer banco do hospital, inclusive nos que usam a codificação LATIN1.",
+     "demo": {
+      "antes": "Em bancos LATIN1, o script parava na primeira linha com um erro de codificação.",
+      "agora": "O script roda inteiro e pode ser repetido quando for preciso.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-seguranca.webp",
+        "legenda": "Tela Conexões com o usuário de banco (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.143.0",
    "date": "2026-12-22",
    "title": "Painéis mais rápidos com muita gente usando",
@@ -237,6 +260,84 @@
        {
         "arquivo": "saude-sistema.webp",
         "legenda": "Saúde do sistema (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "version": "2.136.0",
+   "date": "2026-12-22",
+   "title": "Aviso quando um serviço para",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Plataforma",
+     "text": "A nova aba Saúde do sistema mostra se os serviços, os bancos, a sincronização, a cópia de segurança e o disco estão bem. Quando algo para, quem estiver cadastrado recebe um aviso por Telegram ou e-mail em cerca de três minutos, e outro quando volta. O sistema avisa também quando a própria Central para.",
+     "demo": {
+      "antes": "A equipe só descobria a parada quando alguém reclamava.",
+      "agora": "O aviso chega em cerca de três minutos.",
+      "academia": "impl-saude-sistema",
+      "imagens": [
+       {
+        "arquivo": "saude-sistema.webp",
+        "legenda": "Saúde do sistema com um serviço parado (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Configurações",
+     "text": "Em Administração e Configuração, Modalidades de faturamento aparece só na aba Conexões.",
+     "demo": {
+      "antes": "O quadro se repetia em todas as abas.",
+      "agora": "O quadro fica só na aba Conexões.",
+      "academia": "impl-saude-sistema",
+      "imagens": [
+       {
+        "arquivo": "saude-sistema.webp",
+        "legenda": "A aba Saúde do sistema mostra só o que é dela (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "version": "2.135.0",
+   "date": "2026-12-22",
+   "title": "Painéis encerram a sessão por falta de uso",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Segurança",
+     "text": "A sessão dos painéis passa a encerrar depois de 12 horas sem ninguém tocar, clicar ou digitar no aparelho. Antes ela valia por um ano. A atualização automática da tela não conta como uso. Quem já estava conectado tem sete dias antes de a regra valer. Trocar a senha encerra as sessões abertas do operador.",
+     "demo": {
+      "antes": "Um computador esquecido aberto continuava conectado por até um ano.",
+      "agora": "Sem uso por 12 horas, a tela volta para a entrada.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "acessos-aparelhos.webp",
+        "legenda": "Aparelhos conectados e quando cada um encerra (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "novo",
+     "area": "Segurança",
+     "text": "Em Usuários e acessos, a nova lista Aparelhos conectados mostra quem está nos painéis, em qual navegador e quando a sessão encerra. O administrador marca as TVs de parede, que não encerram, e encerra na hora o acesso de um aparelho perdido.",
+     "demo": {
+      "antes": "Não havia como ver nem encerrar as sessões abertas.",
+      "agora": "O administrador vê os aparelhos, marca as TVs e encerra acessos.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "acessos-aparelhos.webp",
+        "legenda": "Lista de aparelhos com uma TV marcada (dados fictícios)"
        }
       ]
      }
