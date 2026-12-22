@@ -541,7 +541,15 @@
   {
    "id": "fornecedor-instalacoes",
    "titulo": "Painel do fornecedor",
-   "descricao": "Versão, saúde e licença de cada hospital num só lugar, com atualização em lote.",
+   "descricao": "O hospital gera um arquivo com versão, licença e saúde da instalação, e o fornecedor acompanha todos os hospitais numa tela só. Sem dados de paciente.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.139.0"
+  },
+  {
+   "id": "fornecedor-envio-automatico",
+   "titulo": "Envio automático da situação",
+   "descricao": "Com a autorização do hospital, o arquivo de situação passa a ser enviado sozinho ao fornecedor.",
    "area": "Plataforma",
    "situacao": "planejado",
    "versaoAlvo": null
