@@ -515,6 +515,14 @@
    "versaoAlvo": "2.138.0"
   },
   {
+   "id": "seg-testes-invasao",
+   "titulo": "Testes de invasão por versão",
+   "descricao": "Todas as rotas do sistema são testadas sem login, com operador limitado, com pedidos forjados e com texto malicioso.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.140.0"
+  },
+  {
    "id": "seg-conta-servicos",
    "titulo": "Conta dos serviços do Windows",
    "descricao": "Serviços do Windows com conta sem privilégio de administrador. Precisa ser testado num servidor Windows antes de chegar aos hospitais.",
