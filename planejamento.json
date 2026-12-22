@@ -63,8 +63,8 @@
    "titulo": "Pacotes de diferença",
    "descricao": "Atualizações menores, só com os arquivos que mudaram entre duas versões, em vez do pacote completo.",
    "area": "Plataforma",
-   "situacao": "planejado",
-   "versaoAlvo": null
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.142.0"
   },
   {
    "id": "canais",
@@ -564,8 +564,16 @@
   },
   {
    "id": "seg-protecao-codigo",
-   "titulo": "Proteção do código e da licença",
-   "descricao": "Servidor empacotado, com o código protegido e a licença conferida em mais de um ponto.",
+   "titulo": "Proteção do código e da licença: primeiro serviço",
+   "descricao": "O painel de Compras é entregue com o código protegido e a licença conferida em dois pontos. Primeiro na máquina de teste.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.142.0"
+  },
+  {
+   "id": "seg-protecao-codigo-demais",
+   "titulo": "Proteção do código: demais serviços",
+   "descricao": "Depois da homologação em Compras, os demais serviços passam a ser entregues com o código protegido.",
    "area": "Plataforma",
    "situacao": "planejado",
    "versaoAlvo": null
