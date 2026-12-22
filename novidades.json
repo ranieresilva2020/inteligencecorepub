@@ -3,6 +3,61 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.147.0",
+   "date": "2026-12-22",
+   "title": "Conferência diária dos painéis mais completa",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Sincronização com o Core",
+     "text": "O Painel de faturamento e as Glosas voltaram a ser conferidos todos os dias entre o banco do hospital e a cópia interna. Só depois de 7 dias iguais, e com a sua autorização, eles passam a usar a cópia, o que alivia o banco do hospital.",
+     "demo": {
+      "antes": "A comparação desses dois painéis falhava todos os dias, e eles nunca poderiam ser trocados.",
+      "agora": "Os dados que faltavam entram na cópia na próxima madrugada, e a contagem dos 7 dias começa.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "leitura-core.webp",
+        "legenda": "Painéis que podem ler do Core, com os dias iguais (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "evolucao",
+     "area": "Rentabilidade, Financeiro e Faturamento",
+     "text": "A Rentabilidade entra na conferência diária com a cópia interna. Em Contas a pagar, Fluxo de caixa e Faturamento, a comparação agora passa por todas as abas e formas de agrupar.",
+     "demo": {
+      "antes": "Em algumas telas, só a aba principal era comparada.",
+      "agora": "Um painel só pode ser trocado depois que todas as suas abas derem o mesmo resultado.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "leitura-core.webp",
+        "legenda": "Painéis que podem ler do Core, com os dias iguais (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Saúde do sistema",
+     "text": "A Saúde do sistema avisa quando a conferência diária de um painel falha três vezes seguidas.",
+     "demo": {
+      "antes": "A falha aparecia só na tela de Sincronização.",
+      "agora": "O aviso aparece na Saúde e chega a quem recebe os avisos do sistema.",
+      "academia": "impl-saude-sistema",
+      "imagens": [
+       {
+        "arquivo": "saude-sistema.webp",
+        "legenda": "Saúde do sistema (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.146.0",
    "date": "2026-12-22",
    "title": "Listas de pacientes e Visão Geral mais rápidas em hospitais grandes",
