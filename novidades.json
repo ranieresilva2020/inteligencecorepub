@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.129.0",
+   "date": "2026-12-21",
+   "title": "Mais segurança no banco do hospital e backup diário do sistema",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Segurança",
+     "text": "A tela Conexões avisa quando a base clínica está ligada com um superusuário do banco, que pode alterar ou apagar qualquer dado do ERP. O pacote traz o script para o responsável pelo banco do hospital criar o usuário do InteligenceCore, que só lê o ERP e grava apenas nas tabelas dos módulos de Fila, Centro Cirúrgico, Anestesia, Prescrição e Requisição.",
+     "demo": {
+      "antes": "A conexão com a base clínica podia usar um superusuário sem nenhum aviso.",
+      "agora": "Conexões avisa e o pacote traz o script do usuário restrito.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-seguranca.webp",
+        "legenda": "Aviso de superusuário e backup diário na tela Conexões (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.128.2",
    "date": "2026-12-21",
    "title": "Custos e Infraestrutura no menu de painéis",
