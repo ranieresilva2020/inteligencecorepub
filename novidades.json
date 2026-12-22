@@ -3,6 +3,61 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.149.0",
+   "date": "2026-12-22",
+   "title": "Segunda carga de dados no mesmo dia",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Sincronização com o Core",
+     "text": "O hospital pode fazer uma segunda carga de dados por dia. Ela vem desligada. O administrador escolhe o horário e a duração máxima, só entre os horários que o sistema considera seguros, depois de ler e confirmar o aviso sobre o desempenho.",
+     "demo": {
+      "antes": "Os dados eram conferidos com o banco do hospital uma vez, de madrugada.",
+      "agora": "A conferência também pode acontecer ao meio-dia ou à noite, uma vez por dia, com data, horário e resultado na tela.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "segunda-carga.webp",
+        "legenda": "Segunda carga do dia: aviso, horário, faixas seguras e períodos críticos (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "novo",
+     "area": "Segurança da operação",
+     "text": "O sistema não aceita qualquer horário. A segunda carga nunca passa por um período crítico, fica a pelo menos 1 hora da carga principal, para no fim do tempo e recua se o banco do hospital estiver ocupado. Se isso acontecer três dias seguidos, ela se desliga sozinha.",
+     "demo": {
+      "antes": "Não havia uma definição de períodos críticos por hospital.",
+      "agora": "O hospital acrescenta os seus períodos críticos e define as suas faixas seguras.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "segunda-carga.webp",
+        "legenda": "Segunda carga do dia: aviso, horário, faixas seguras e períodos críticos (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Licença",
+     "text": "Os períodos críticos padrão, das 6h às 12h e das 13h às 19h, só podem ser reduzidos pelo fornecedor, na licença do hospital.",
+     "demo": {
+      "antes": "Não havia como adaptar os períodos a um hospital com outra rotina.",
+      "agora": "O fornecedor libera caso a caso, e a tela mostra de onde vem a definição.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "segunda-carga.webp",
+        "legenda": "Segunda carga do dia: aviso, horário, faixas seguras e períodos críticos (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.148.0",
    "date": "2026-12-22",
    "title": "Cargas de dados que protegem a operação do hospital",
