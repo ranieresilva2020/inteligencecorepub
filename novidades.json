@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.133.0",
+   "date": "2026-12-22",
+   "title": "O sistema agora se chama IntelligenceCore",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Plataforma",
+     "text": "O nome do sistema passa a ser IntelligenceCore em todas as telas, impressos, e-mails, tutoriais e no instalador. Endereços, senhas, usuários e configurações não mudam. No aplicativo autenticador, a conta já cadastrada continua funcionando com o nome antigo.",
+     "demo": {
+      "antes": "O nome aparecia com um L só.",
+      "agora": "IntelligenceCore em todas as telas.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "visao-geral-cards.webp",
+        "legenda": "Visão Geral com o novo nome (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.132.0",
    "date": "2026-12-22",
    "title": "Acesso seguro: a Central com conexão cifrada",
@@ -131,7 +154,7 @@
     {
      "type": "melhoria",
      "area": "Segurança",
-     "text": "A tela Conexões avisa quando a base clínica está ligada com um superusuário do banco, que pode alterar ou apagar qualquer dado do ERP. O pacote traz o script para o responsável pelo banco do hospital criar o usuário do InteligenceCore, que só lê o ERP e grava apenas nas tabelas dos módulos de Fila, Centro Cirúrgico, Anestesia, Prescrição e Requisição.",
+     "text": "A tela Conexões avisa quando a base clínica está ligada com um superusuário do banco, que pode alterar ou apagar qualquer dado do ERP. O pacote traz o script para o responsável pelo banco do hospital criar o usuário do IntelligenceCore, que só lê o ERP e grava apenas nas tabelas dos módulos de Fila, Centro Cirúrgico, Anestesia, Prescrição e Requisição.",
      "demo": {
       "antes": "A conexão com a base clínica podia usar um superusuário sem nenhum aviso.",
       "agora": "Conexões avisa e o pacote traz o script do usuário restrito.",
@@ -1102,7 +1125,7 @@
     {
      "type": "melhoria",
      "area": "Impressão",
-     "text": "Impressões e PDFs com padrão único em todas as telas: nome e logotipo da filial dos dados no cabeçalho, filtros aplicados, data de emissão, identificação do InteligenceCore no rodapé e numeração das páginas."
+     "text": "Impressões e PDFs com padrão único em todas as telas: nome e logotipo da filial dos dados no cabeçalho, filtros aplicados, data de emissão, identificação do IntelligenceCore no rodapé e numeração das páginas."
     },
     {
      "type": "evolucao",
@@ -1173,7 +1196,7 @@
     {
      "type": "melhoria",
      "area": "Gerador de Licenças",
-     "text": "Aprimoramentos nos recursos internos de gerenciamento e controle de licenças e versões do InteligenceCore."
+     "text": "Aprimoramentos nos recursos internos de gerenciamento e controle de licenças e versões do IntelligenceCore."
     }
    ]
   },
@@ -2312,7 +2335,7 @@
     {
      "type": "melhoria",
      "area": "Desempenho",
-     "text": "Menos carga no servidor do banco do hospital: as consultas do InteligenceCore deixam de gerar picos de processamento. O sistema de gestão do hospital não é afetado."
+     "text": "Menos carga no servidor do banco do hospital: as consultas do IntelligenceCore deixam de gerar picos de processamento. O sistema de gestão do hospital não é afetado."
     },
     {
      "type": "correcao",
@@ -2772,12 +2795,12 @@
   {
    "version": "2.79.0",
    "date": "2026-11-29",
-   "title": "InteligenceCore Academy — Central de Aprendizagem",
+   "title": "IntelligenceCore Academy — Central de Aprendizagem",
    "items": [
     {
      "type": "novo",
      "area": "Academy",
-     "text": "Menu Tutoriais: a InteligenceCore Academy reúne tutoriais por módulo e por tela, primeiros passos, trilha de implantação, perguntas frequentes, solução de problemas e boas práticas, com busca e filtros por módulo, tipo, nível, perfil e situação."
+     "text": "Menu Tutoriais: a IntelligenceCore Academy reúne tutoriais por módulo e por tela, primeiros passos, trilha de implantação, perguntas frequentes, solução de problemas e boas práticas, com busca e filtros por módulo, tipo, nível, perfil e situação."
     },
     {
      "type": "novo",
@@ -3627,7 +3650,7 @@
   {
    "version": "2.63.19",
    "date": "2026-11-22",
-   "title": "Ciclo de receita no Faturamento e marca única InteligenceCore",
+   "title": "Ciclo de receita no Faturamento e marca única IntelligenceCore",
    "items": [
     {
      "type": "novo",
@@ -3642,7 +3665,7 @@
     {
      "type": "melhoria",
      "area": "Plataforma",
-     "text": "Marca única: o InteligenceCore deixa de ser personalizável (white label). Nome, logotipo e rodapé do sistema são sempre InteligenceCore; o nome e os dados do hospital continuam vindo da filial e aparecem nas páginas e impressos. A tela de Conexões mostra só a seção Instituição nas páginas e impressos."
+     "text": "Marca única: o IntelligenceCore deixa de ser personalizável (white label). Nome, logotipo e rodapé do sistema são sempre IntelligenceCore; o nome e os dados do hospital continuam vindo da filial e aparecem nas páginas e impressos. A tela de Conexões mostra só a seção Instituição nas páginas e impressos."
     }
    ]
   },
@@ -4252,7 +4275,7 @@
     {
      "type": "correcao",
      "area": "Banco de dados",
-     "text": "O InteligenceCore deixou de criar qualquer estrutura no banco do sistema de gestão do hospital; tudo o que o produto guarda fica no seu próprio banco."
+     "text": "O IntelligenceCore deixou de criar qualquer estrutura no banco do sistema de gestão do hospital; tudo o que o produto guarda fica no seu próprio banco."
     },
     {
      "type": "melhoria",
@@ -4262,7 +4285,7 @@
     {
      "type": "melhoria",
      "area": "Instalador",
-     "text": "Na atualização, as informações que versões antigas guardavam no banco do hospital são copiadas para o banco do InteligenceCore, sem alterar o banco do hospital."
+     "text": "Na atualização, as informações que versões antigas guardavam no banco do hospital são copiadas para o banco do IntelligenceCore, sem alterar o banco do hospital."
     },
     {
      "type": "melhoria",
@@ -4284,7 +4307,7 @@
     {
      "type": "novo",
      "area": "Instalador",
-     "text": "A desinstalação remove os serviços, o banco e os arquivos instalados pelo InteligenceCore, sem tocar em outros programas."
+     "text": "A desinstalação remove os serviços, o banco e os arquivos instalados pelo IntelligenceCore, sem tocar em outros programas."
     },
     {
      "type": "melhoria",
@@ -4604,12 +4627,12 @@
     {
      "type": "melhoria",
      "area": "Banco de dados",
-     "text": "O produto passa a usar o nome InteligenceCore em todas as áreas; após atualizar, os usuários entram novamente uma vez."
+     "text": "O produto passa a usar o nome IntelligenceCore em todas as áreas; após atualizar, os usuários entram novamente uma vez."
     },
     {
      "type": "melhoria",
      "area": "Interface",
-     "text": "Os nomes internos de arquivos, estilos e preferências locais também passaram para InteligenceCore; as preferências de menu lateral e de visualização retornam ao padrão uma vez."
+     "text": "Os nomes internos de arquivos, estilos e preferências locais também passaram para IntelligenceCore; as preferências de menu lateral e de visualização retornam ao padrão uma vez."
     }
    ]
   },
@@ -5159,7 +5182,7 @@
     {
      "type": "melhoria",
      "area": "Banco de dados",
-     "text": "Todos os dados do produto (identidade, permissões, auditoria, configurações e regras) ficam no banco do InteligenceCore; o banco do hospital continua somente leitura."
+     "text": "Todos os dados do produto (identidade, permissões, auditoria, configurações e regras) ficam no banco do IntelligenceCore; o banco do hospital continua somente leitura."
     },
     {
      "type": "melhoria",
