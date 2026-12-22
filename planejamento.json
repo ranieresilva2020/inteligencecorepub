@@ -404,16 +404,8 @@
   },
   {
    "id": "paineis-leem-core-demais",
-   "titulo": "Painéis lendo do Core: Compras, Estoque, Financeiro e Faturamento",
-   "descricao": "Nove grupos de telas desses painéis passam a poder ler do Core, com a mesma comparação diária.",
-   "area": "Plataforma",
-   "situacao": "em-homologacao",
-   "versaoAlvo": "2.143.0"
-  },
-  {
-   "id": "paineis-leem-core-internacao",
-   "titulo": "Painéis lendo do Core: demais telas da Internação",
-   "descricao": "Depois que as telas atuais completarem os sete dias iguais, as demais telas de números da Internação entram na comparação.",
+   "titulo": "Painéis lendo do Core: demais módulos",
+   "descricao": "Os demais painéis da Internação, Faturamento, Financeiro, Estoque e Compras passam a poder ler do Core, com a mesma comparação diária.",
    "area": "Plataforma",
    "situacao": "planejado",
    "versaoAlvo": null
