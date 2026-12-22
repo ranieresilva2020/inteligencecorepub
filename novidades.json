@@ -47,6 +47,22 @@
    "title": "Internação pode ler sem pesar no banco do hospital",
    "items": [
     {
+     "type": "novo",
+     "area": "Plataforma",
+     "text": "Giro do leito, Permanência, Horas-leito e Consolidado mensal com consultas mais leves.",
+     "demo": {
+      "antes": "Todo painel consultava o banco do hospital.",
+      "agora": "O administrador escolhe a fonte, com sete dias de comparação.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "leitura-core.webp",
+        "legenda": "Comparação diária entre o banco do hospital e o Core (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
      "type": "correcao",
      "area": "Plataforma",
      "text": "O aviso de que a Central parou passa a funcionar também nas instalações Somente Painéis.",
