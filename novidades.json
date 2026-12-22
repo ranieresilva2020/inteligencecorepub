@@ -22,6 +22,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "melhoria",
+     "area": "Segurança",
+     "text": "As páginas passam a recusar ser abertas dentro de outros sites, o que impede uma tela falsa por cima do sistema. O endereço da tela também deixa de ser enviado a outros sites. Se o hospital mostra um painel dentro do próprio portal, a TI libera o endereço do portal.",
+     "demo": {
+      "antes": "Qualquer site podia mostrar uma tela do sistema dentro dele.",
+      "agora": "Só o próprio sistema, e os portais liberados pela TI.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-enderecos.webp",
+        "legenda": "Endereços e rede, em Administração e Configuração (dados fictícios)"
+       }
+      ]
+     }
     }
    ]
   },
