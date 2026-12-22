@@ -38,6 +38,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "melhoria",
+     "area": "Segurança",
+     "text": "As bibliotecas usadas pelos serviços foram atualizadas e nenhuma tem falha de segurança conhecida. A partir desta versão, nenhum pacote é gerado com biblioteca de falha crítica ou alta.",
+     "demo": {
+      "antes": "13 serviços tinham bibliotecas com falhas de segurança conhecidas.",
+      "agora": "Nenhuma falha conhecida, conferida a cada pacote.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-seguranca.webp",
+        "legenda": "Administração e Configuração (dados fictícios)"
+       }
+      ]
+     }
     }
    ]
   },
