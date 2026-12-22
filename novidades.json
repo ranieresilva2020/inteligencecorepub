@@ -22,6 +22,22 @@
        }
       ]
      }
+    },
+    {
+     "type": "novo",
+     "area": "Segurança",
+     "text": "Em Conexões, o quadro Acesso seguro mostra quais computadores ainda estão sem o certificado. Quando todos estiverem prontos, o administrador pode exigir a conexão cifrada para abrir a Central e liberar, uma a uma, TVs e totens que não aceitam o certificado.",
+     "demo": {
+      "antes": "Não havia como saber nem exigir a conexão cifrada.",
+      "agora": "O administrador acompanha os computadores e decide quando exigir.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-acesso-seguro.webp",
+        "legenda": "Acompanhamento e exigência do acesso seguro (dados fictícios)"
+       }
+      ]
+     }
     }
    ]
   },
