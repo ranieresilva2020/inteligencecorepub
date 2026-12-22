@@ -3,6 +3,25 @@
  "atualizadoEm": "2026-12-22",
  "versoes": [
   {
+   "versao": "2.132.0",
+   "build": "20261222.3",
+   "canal": "homologacao",
+   "data": "2026-12-22",
+   "titulo": "",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.132.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.132.0/Instalador-Paineis-e-Modulos-2.132.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.132.0/Instalador-Paineis-e-Modulos-2.132.0.zip.assinatura",
+   "sha256": "5753a06b5ee6aaaa306845f16d7ffc77454cd4b0fdce7c90e0e4c17e59643ff6",
+   "bytes": 153791200,
+   "novidades": [],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-22T04:59:52.745Z"
+    }
+   ]
+  },
+  {
    "versao": "2.131.0",
    "build": "20261222.2",
    "canal": "homologacao",
@@ -717,41 +736,6 @@
      "canal": "estavel",
      "em": "2026-12-14T10:12:38.382Z",
      "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-14"
-  },
-  {
-   "versao": "2.115.0",
-   "build": "20261214.2",
-   "canal": "estavel",
-   "data": "2026-12-14",
-   "titulo": "Memorial de cálculo em todo o sistema e Custos hospitalares",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.115.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.115.0/Instalador-Paineis-e-Modulos-2.115.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.115.0/Instalador-Paineis-e-Modulos-2.115.0.zip.assinatura",
-   "sha256": "56dd2f587807065c9735aa66875b19c8c25482f6cc0078a7bc8b4f5897ee7657",
-   "bytes": 209833502,
-   "novidades": [
-    {
-     "tipo": "novo",
-     "area": "Todos os painéis e módulos",
-     "texto": "Memorial de cálculo e origem dos dados: a janela Detalhes (e Expandir, nos gráficos) mostra a ficha do indicador, a conta com os valores lidos, as tabelas do ERP, os filtros, a hora da leitura, o que entra e o que fica de fora e os registros que formam o número. Número sem ficha no catálogo aparece com aviso, para a lacuna ficar visível na homologação."
-    },
-    {
-     "tipo": "novo",
-     "area": "Custos hospitalares",
-     "texto": "Nova tela na lista de painéis e módulos: custo por centro de custo com o rateio em cascata do ERP (despesas, tabelas de rateio e bases do mês), resultado (receita − custo), custo por atendimento e conferência de que tudo o que entrou foi distribuído. Se o ERP já apurou o mês, mostra os valores do ERP e a diferença; senão, a prévia do IC com as regras do ERP. Cada apuração pode ser registrada no Core para auditoria."
-    },
-    {
-     "tipo": "melhoria",
-     "area": "Catálogo de indicadores",
-     "texto": "Quatro fichas novas de custos (CUS-01 a CUS-04) e a ligação de cada ficha com os números das telas."
-    },
-    {
-     "tipo": "melhoria",
-     "area": "Painel e indicadores assistenciais",
-     "texto": "Sem o botão Personalizar painel: as duas telas mostram sempre todos os blocos."
     }
    ],
    "promovidaEm": "2026-12-14"
