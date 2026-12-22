@@ -511,8 +511,8 @@
    "titulo": "Aviso quando um serviço para",
    "descricao": "Aviso por Telegram ou e-mail quando um serviço ou a sincronização para, e painel de saúde na Central.",
    "area": "Plataforma",
-   "situacao": "planejado",
-   "versaoAlvo": null
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.136.0"
   },
   {
    "id": "fornecedor-instalacoes",
