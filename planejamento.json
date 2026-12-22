@@ -3,6 +3,22 @@
  "atualizadoEm": "2026-12-21",
  "itens": [
   {
+   "id": "des-listas-procedimento",
+   "titulo": "Listas de pacientes rápidas em hospitais grandes",
+   "descricao": "Fila de espera, Centro Cirúrgico, Internação, Anestesia e Gestão de Contas abrem rápido com milhares de pacientes.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.146.0"
+  },
+  {
+   "id": "des-visao-geral-indicador-lento",
+   "titulo": "Indicador lento não atrasa os demais",
+   "descricao": "Um indicador que demora demais é tentado de novo depois, sem segurar a página inicial.",
+   "area": "Visão Geral",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.146.0"
+  },
+  {
    "id": "fat-glosas-sem-retorno",
    "titulo": "Glosas: guias sem retorno com muitas contas",
    "descricao": "O quadro de guias sem retorno após 60 dias responde em poucos segundos, também em hospitais com muitas contas.",
