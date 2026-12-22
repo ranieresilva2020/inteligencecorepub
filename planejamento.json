@@ -395,25 +395,113 @@
    "versaoAlvo": "2.128.1"
   },
   {
-   "id": "seguranca-comercializacao",
-   "titulo": "Segurança para comercialização",
-   "descricao": "Usuário de banco só leitura no banco do hospital, serviços fechados à rede externa, dependências atualizadas, segredos protegidos pelo Windows, HTTPS na Central e sessão com tempo de inatividade.",
-   "area": "Plataforma",
-   "situacao": "planejado",
-   "versaoAlvo": null
-  },
-  {
    "id": "paineis-leem-core",
    "titulo": "Painéis lendo do Core",
-   "descricao": "Os painéis passam a ler a cópia dos dados no Core, módulo a módulo e com comparação de resultado antes da troca, para não pesar no banco do hospital. Começa pela Internação.",
+   "descricao": "Os painéis passam a ler a cópia dos dados no Core, módulo a módulo e com comparação de resultado antes da troca, para não pesar no banco do hospital. Começa pela Internação. O motor de sincronização ganha serviço próprio quando sair do modo de conferência.",
    "area": "Plataforma",
    "situacao": "planejado",
    "versaoAlvo": null
   },
   {
-   "id": "operacao-confiavel",
-   "titulo": "Operação confiável",
-   "descricao": "Testes automáticos a cada versão, backup diário do sistema com teste de restauração e aviso quando um serviço ou a sincronização para.",
+   "id": "visao-geral-detalhe-registros",
+   "titulo": "Registros por trás dos cards da Visão Geral",
+   "descricao": "Entradas no estoque e contas a pagar e a receber vencidas passam a abrir a lista de registros que forma o valor do card.",
+   "area": "Indicadores",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "planejamento-cumprido",
+   "titulo": "Planejamento sempre cumprido",
+   "descricao": "Nenhuma versão é gerada com item planejado vencido ou com algo adiado sem item no Planejamento.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.129.0"
+  },
+  {
+   "id": "seg-usuario-leitura",
+   "titulo": "Usuário de banco só de leitura",
+   "descricao": "Script para o hospital criar um usuário de banco só de leitura para os painéis, com escrita apenas nas tabelas que Fila, Centro Cirúrgico, Anestesia, Farmácia e Requisições gravam. O sistema avisa quando a conexão usa um superusuário.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.129.0"
+  },
+  {
+   "id": "seg-dependencias",
+   "titulo": "Bibliotecas atualizadas",
+   "descricao": "Atualização das bibliotecas com falhas de segurança conhecidas em todos os serviços, conferida a cada versão.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.129.0"
+  },
+  {
+   "id": "op-testes-automaticos",
+   "titulo": "Testes automáticos a cada versão",
+   "descricao": "Todos os testes rodam no repositório a cada mudança e nenhuma versão sai com teste falhando.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.129.0"
+  },
+  {
+   "id": "op-backup-core",
+   "titulo": "Backup diário do sistema",
+   "descricao": "Cópia diária do banco do sistema, conferida, com 14 dias de retenção e o estado na tela Conexões.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.129.0"
+  },
+  {
+   "id": "seg-rede",
+   "titulo": "Serviços protegidos na rede",
+   "descricao": "Só a Central de Painéis fica acessível na rede do hospital; os demais serviços respondem só a ela. Firewall sem o perfil Público.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": "2.130.0"
+  },
+  {
+   "id": "seg-segredos-core",
+   "titulo": "Conexões guardadas no Core, cifradas",
+   "descricao": "As senhas dos bancos passam a ficar só no Core, cifradas. Os arquivos de configuração deixam de ter senha; a única credencial local, a do próprio Core, fica protegida pelo Windows.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "seg-https",
+   "titulo": "Acesso seguro (HTTPS)",
+   "descricao": "A Central de Painéis passa a usar conexão cifrada, com o certificado do hospital ou um gerado na instalação.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "seg-endurecimento",
+   "titulo": "Sessão e serviços endurecidos",
+   "descricao": "Sessão com tempo de inatividade, cabeçalhos de proteção nas páginas e serviços do Windows com conta sem privilégio de administrador.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "op-monitoramento",
+   "titulo": "Aviso quando um serviço para",
+   "descricao": "Aviso por Telegram ou e-mail quando um serviço ou a sincronização para, e painel de saúde na Central.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "fornecedor-instalacoes",
+   "titulo": "Painel do fornecedor",
+   "descricao": "Versão, saúde e licença de cada hospital num só lugar, com atualização em lote.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "seg-protecao-codigo",
+   "titulo": "Proteção do código e da licença",
+   "descricao": "Servidor empacotado, com o código protegido e a licença conferida em mais de um ponto.",
    "area": "Plataforma",
    "situacao": "planejado",
    "versaoAlvo": null
