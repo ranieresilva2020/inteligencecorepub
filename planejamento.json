@@ -435,9 +435,17 @@
    "versaoAlvo": "2.143.0"
   },
   {
+   "id": "paineis-leem-core-faturamento",
+   "titulo": "Painéis lendo do Core: Faturamento completo e Rentabilidade",
+   "descricao": "Painel de faturamento, Glosas e Rentabilidade entram na comparação diária, e a prova passa por todas as abas do Financeiro e do Faturamento.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.147.0"
+  },
+  {
    "id": "paineis-leem-core-internacao",
    "titulo": "Painéis lendo do Core: demais telas da Internação",
-   "descricao": "Depois que as telas atuais completarem os sete dias iguais, as demais telas de números da Internação entram na comparação.",
+   "descricao": "Avaliado na 2.147.0: as telas restantes mostram o nome do paciente, usam funções do próprio ERP ou dependem de registros clínicos, que não são copiados para o Core. Continuam no banco do hospital até haver uma decisão sobre esses dados.",
    "area": "Plataforma",
    "situacao": "planejado",
    "versaoAlvo": null
