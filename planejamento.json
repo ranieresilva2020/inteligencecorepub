@@ -459,6 +459,14 @@
    "versaoAlvo": "2.149.0"
   },
   {
+   "id": "core-leitura-rapida",
+   "titulo": "Core rápido",
+   "descricao": "A leitura do Core leva o mesmo tempo que a do banco do hospital, e um painel só troca de fonte se não ficar mais lento.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.150.0"
+  },
+  {
    "id": "paineis-leem-core-internacao",
    "titulo": "Painéis lendo do Core: demais telas da Internação",
    "descricao": "Avaliado na 2.147.0: as telas restantes mostram o nome do paciente, usam funções do próprio ERP ou dependem de registros clínicos, que não são copiados para o Core. Continuam no banco do hospital até haver uma decisão sobre esses dados.",
