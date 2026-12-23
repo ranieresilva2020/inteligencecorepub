@@ -467,6 +467,14 @@
    "versaoAlvo": "2.150.0"
   },
   {
+   "id": "licenca-partida",
+   "titulo": "Licença firme na partida do servidor",
+   "descricao": "Reiniciar o servidor nunca faz o sistema recusar uma licença em dia, e uma parada por licença avisa o administrador.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.150.1"
+  },
+  {
    "id": "paineis-leem-core-internacao",
    "titulo": "Painéis lendo do Core: demais telas da Internação",
    "descricao": "Avaliado na 2.147.0: as telas restantes mostram o nome do paciente, usam funções do próprio ERP ou dependem de registros clínicos, que não são copiados para o Core. Continuam no banco do hospital até haver uma decisão sobre esses dados.",
