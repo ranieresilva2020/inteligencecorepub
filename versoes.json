@@ -1,7 +1,68 @@
 {
  "produto": "IntelligenceCore",
- "atualizadoEm": "2026-12-22",
+ "atualizadoEm": "2026-12-23",
  "versoes": [
+  {
+   "versao": "2.150.1",
+   "build": "20261223.2",
+   "canal": "homologacao",
+   "data": "2026-12-23",
+   "titulo": "Licença em dia não é mais recusada depois de reiniciar o servidor",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.150.1.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.150.1/Instalador-Paineis-e-Modulos-2.150.1.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.150.1/Instalador-Paineis-e-Modulos-2.150.1.zip.assinatura",
+   "sha256": "f725a215f30a76cbf5d96115fb3e85de4a036b371c50838886cd1bc6fc47129c",
+   "bytes": 154631917,
+   "diferencas": [
+    {
+     "de": "2.149.0",
+     "sha256De": "fe823e68a3e3455fe488c7b078d9ff885aa48d1c625e641802d225b38a062fb9",
+     "arquivo": "Atualizacao-2.150.1-desde-2.149.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.150.1/Atualizacao-2.150.1-desde-2.149.0.icdif",
+     "sha256": "8731bcacca5b2b595c6c26a38cbaba22c2a291658e5bd83f6fad4e6f13f71a10",
+     "bytes": 5586887
+    },
+    {
+     "de": "2.148.0",
+     "sha256De": "9a1fc5223321164bc6bbedf9c2319984d50478d07985ebdf3a09e199f3c24f65",
+     "arquivo": "Atualizacao-2.150.1-desde-2.148.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.150.1/Atualizacao-2.150.1-desde-2.148.0.icdif",
+     "sha256": "9017aa022d2d45ec53563ace92ec76e7b0e9ec10aabd377dd1129af5f1ade2fa",
+     "bytes": 5713552
+    },
+    {
+     "de": "2.147.0",
+     "sha256De": "4c46b253326a3547dd772dc2cf1d15f201c20b21c10d1777a1460c13833fcd2a",
+     "arquivo": "Atualizacao-2.150.1-desde-2.147.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.150.1/Atualizacao-2.150.1-desde-2.147.0.icdif",
+     "sha256": "9124fb3ab52180b1e7d46345841891a3034f7b0261899675cc0d27f9002aaa69",
+     "bytes": 5722834
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "correcao",
+     "area": "Licença",
+     "texto": "Quando o servidor reiniciava e o Windows demorava a responder, o sistema podia deixar de reconhecer uma licença em dia e parar. Isso não acontece mais."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Saúde do sistema",
+     "texto": "A Saúde do sistema mostra a situação da licença. Se o uso for interrompido por causa dela, o administrador é avisado como em qualquer outra parada."
+    },
+    {
+     "tipo": "desempenho",
+     "area": "Faturamento",
+     "texto": "O Painel de faturamento calcula mais rápido quando o lançamento já informa quem o fez, que é o caso mais comum."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-23T23:21:21.756Z"
+    }
+   ]
+  },
   {
    "versao": "2.149.0",
    "build": "20261222.20",
@@ -832,31 +893,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-20T13:20:39.994Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-20"
-  },
-  {
-   "versao": "2.124.0",
-   "build": "20261220.3",
-   "canal": "estavel",
-   "data": "2026-12-20",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.124.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.124.0/Instalador-Paineis-e-Modulos-2.124.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.124.0/Instalador-Paineis-e-Modulos-2.124.0.zip.assinatura",
-   "sha256": "b6199d4393da3c36651d07b1d7d05fb29ec7857ff7dc9b2940dd4109c65c9a1f",
-   "bytes": 152544559,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-20T12:59:21.726Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-20T13:22:42.588Z",
      "por": "ranieresilva2020"
     }
    ],
