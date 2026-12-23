@@ -3,6 +3,61 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.150.1",
+   "date": "2026-12-23",
+   "title": "Licença em dia não é mais recusada depois de reiniciar o servidor",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Licença",
+     "text": "Quando o servidor reiniciava e o Windows demorava a responder, o sistema podia deixar de reconhecer uma licença em dia e parar. Isso não acontece mais.",
+     "demo": {
+      "antes": "O sistema só voltava depois de reiniciar o serviço da Central.",
+      "agora": "A licença instalada continua valendo enquanto o servidor termina de ligar, e a conferência se completa sozinha.",
+      "academia": "impl-saude-sistema",
+      "imagens": [
+       {
+        "arquivo": "saude-sistema.webp",
+        "legenda": "Saúde do sistema, agora com a licença de uso (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Saúde do sistema",
+     "text": "A Saúde do sistema mostra a situação da licença. Se o uso for interrompido por causa dela, o administrador é avisado como em qualquer outra parada.",
+     "demo": {
+      "antes": "Uma parada por licença só era percebida quando alguém abria a tela.",
+      "agora": "O aviso sai em cerca de três minutos, por e-mail ou Telegram.",
+      "academia": "impl-saude-sistema",
+      "imagens": [
+       {
+        "arquivo": "saude-sistema.webp",
+        "legenda": "Saúde do sistema, agora com a licença de uso (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "desempenho",
+     "area": "Faturamento",
+     "text": "O Painel de faturamento calcula mais rápido quando o lançamento já informa quem o fez, que é o caso mais comum.",
+     "demo": {
+      "antes": "Para cada item, o sistema procurava o responsável em três lugares, mesmo quando o primeiro já respondia.",
+      "agora": "A busca extra só acontece quando o lançamento não traz o operador. Os valores são os mesmos.",
+      "academia": "impl-saude-sistema",
+      "imagens": [
+       {
+        "arquivo": "leitura-core.webp",
+        "legenda": "Painel de faturamento na lista de comparação de tempo (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.150.0",
    "date": "2026-12-23",
    "title": "Leitura da cópia tão rápida quanto a do banco do hospital",
