@@ -3,6 +3,61 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.150.0",
+   "date": "2026-12-23",
+   "title": "Leitura da cópia tão rápida quanto a do banco do hospital",
+   "items": [
+    {
+     "type": "desempenho",
+     "area": "Painéis lendo do Core",
+     "text": "Os painéis que puderem ler da cópia dos dados abrem no mesmo tempo de hoje. Antes, alguns cálculos demoravam de duas a cinco vezes mais nessa cópia.",
+     "demo": {
+      "antes": "Trocar a fonte de Compras, Estoque ou Faturamento deixaria o painel mais lento.",
+      "agora": "O tempo é equivalente nas duas fontes, com o mesmo resultado.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "leitura-core.webp",
+        "legenda": "Painéis que podem ler do Core, com o tempo de cada fonte (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Sincronização com o Core",
+     "text": "Além de conferir o resultado, o sistema agora compara o tempo. Um painel só pode trocar de fonte se não ficar mais lento, e volta sozinho se ficar.",
+     "demo": {
+      "antes": "A troca dependia só dos 7 dias com resultados iguais.",
+      "agora": "A tela mostra o tempo das duas fontes e avisa quando a troca ainda não compensa.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "leitura-core.webp",
+        "legenda": "Painéis que podem ler do Core, com o tempo de cada fonte (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Sincronização com o Core",
+     "text": "As horas de espera mudam a cada minuto. Isso não é mais confundido com diferença entre as duas fontes, o que poderia recomeçar a contagem dos 7 dias sem motivo.",
+     "demo": {
+      "antes": "Uma espera que passava de 10,0 para 10,1 horas durante a conferência podia ser vista como erro.",
+      "agora": "A conferência considera o tempo que passou entre um cálculo e o outro. Os demais números continuam comparados com exatidão.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "leitura-core.webp",
+        "legenda": "Painéis que podem ler do Core, com o tempo de cada fonte (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.149.0",
    "date": "2026-12-22",
    "title": "Segunda carga de dados no mesmo dia",
