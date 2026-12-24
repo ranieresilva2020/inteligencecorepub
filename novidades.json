@@ -3,6 +3,45 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.151.1",
+   "date": "2026-12-24",
+   "title": "Visão Geral sem espera de um minuto",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Visão Geral",
+     "text": "Em hospitais com o uso de recursos do banco em Mínimo, alguns indicadores da Visão Geral podiam levar um minuto ou mais, ou aparecer com erro. Isso foi corrigido.",
+     "demo": {
+      "antes": "Ocupação, atendimentos e previsões podiam esperar 60 segundos depois de o sistema ligar.",
+      "agora": "Os cálculos não esperam mais uns pelos outros. Os valores são os mesmos.",
+      "academia": "impl-saude-sistema",
+      "imagens": [
+       {
+        "arquivo": "visao-geral-cards.webp",
+        "legenda": "Cartões da Visão Geral (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Pesquisa de Satisfação",
+     "text": "Quando o CNPJ da instituição ainda não foi vinculado na Pesquisa de Satisfação, o registro técnico diz isso com clareza, sem parecer uma falha do banco.",
+     "demo": {
+      "antes": "A mesma mensagem de falha se repetia a cada 30 segundos.",
+      "agora": "O aviso correto aparece uma vez por dia, até o CNPJ ser vinculado.",
+      "academia": "impl-saude-sistema",
+      "imagens": [
+       {
+        "arquivo": "visao-geral-cards.webp",
+        "legenda": "Cartões da Visão Geral (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.151.0",
    "date": "2026-12-23",
    "title": "Pacote de instalação com o código do sistema protegido",
