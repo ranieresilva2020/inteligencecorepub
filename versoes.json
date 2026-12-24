@@ -1,7 +1,58 @@
 {
  "produto": "IntelligenceCore",
- "atualizadoEm": "2026-12-23",
+ "atualizadoEm": "2026-12-24",
  "versoes": [
+  {
+   "versao": "2.151.0",
+   "build": "20261223.3",
+   "canal": "homologacao",
+   "data": "2026-12-23",
+   "titulo": "Pacote de instalação com o código do sistema protegido",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.151.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.151.0/Instalador-Paineis-e-Modulos-2.151.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.151.0/Instalador-Paineis-e-Modulos-2.151.0.zip.assinatura",
+   "sha256": "03e39c4594ff1c3afa18c00f552dcf72db48c43e15015149e9d06c3a21a8860e",
+   "bytes": 153746482,
+   "diferencas": [
+    {
+     "de": "2.150.1",
+     "sha256De": "f725a215f30a76cbf5d96115fb3e85de4a036b371c50838886cd1bc6fc47129c",
+     "arquivo": "Atualizacao-2.151.0-desde-2.150.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.151.0/Atualizacao-2.151.0-desde-2.150.1.icdif",
+     "sha256": "bf19d66bc957a272fbff9e7bc71dec75412a1604fa878a2c8c8443cd48f0277a",
+     "bytes": 6457898
+    },
+    {
+     "de": "2.149.0",
+     "sha256De": "fe823e68a3e3455fe488c7b078d9ff885aa48d1c625e641802d225b38a062fb9",
+     "arquivo": "Atualizacao-2.151.0-desde-2.149.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.151.0/Atualizacao-2.151.0-desde-2.149.0.icdif",
+     "sha256": "e4a9b862dc1a28cd5c89145b5391cfc00c6bdd243237c4c093c4913932145418",
+     "bytes": 6674055
+    },
+    {
+     "de": "2.148.0",
+     "sha256De": "9a1fc5223321164bc6bbedf9c2319984d50478d07985ebdf3a09e199f3c24f65",
+     "arquivo": "Atualizacao-2.151.0-desde-2.148.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.151.0/Atualizacao-2.151.0-desde-2.148.0.icdif",
+     "sha256": "15f5b09c1e0f03b069576a5f8aa97582df25e67de28c0e15664e371cf0ce0754",
+     "bytes": 6772255
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "melhoria",
+     "area": "Plataforma",
+     "texto": "O código de todos os serviços passa a ser entregue protegido, como já acontecia no painel de Compras. Nada muda no uso, nos números nem no tempo das telas."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-24T00:39:23.090Z"
+    }
+   ]
+  },
   {
    "versao": "2.150.1",
    "build": "20261223.2",
@@ -868,31 +919,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-20T14:27:51.048Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-20"
-  },
-  {
-   "versao": "2.124.1",
-   "build": "20261220.4",
-   "canal": "estavel",
-   "data": "2026-12-20",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.124.1.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.124.1/Instalador-Paineis-e-Modulos-2.124.1.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.124.1/Instalador-Paineis-e-Modulos-2.124.1.zip.assinatura",
-   "sha256": "17826758fa62970060ab0dace016b29e77ab38cf938b570008545ba84999e320",
-   "bytes": 152494455,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-20T13:20:18.029Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-20T13:20:39.994Z",
      "por": "ranieresilva2020"
     }
    ],
