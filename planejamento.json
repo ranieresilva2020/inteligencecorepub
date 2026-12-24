@@ -645,10 +645,10 @@
   {
    "id": "seg-protecao-codigo-demais",
    "titulo": "Proteção do código: demais serviços",
-   "descricao": "Depois da homologação em Compras, os demais serviços passam a ser entregues com o código protegido.",
+   "descricao": "Os 20 serviços e o código comum são entregues com o código protegido, com o mesmo funcionamento.",
    "area": "Plataforma",
-   "situacao": "planejado",
-   "versaoAlvo": null
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.151.0"
   }
  ]
 }
