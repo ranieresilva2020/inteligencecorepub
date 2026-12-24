@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.151.0",
+   "date": "2026-12-23",
+   "title": "Pacote de instalação com o código do sistema protegido",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Plataforma",
+     "text": "O código de todos os serviços passa a ser entregue protegido, como já acontecia no painel de Compras. Nada muda no uso, nos números nem no tempo das telas.",
+     "demo": {
+      "antes": "Só o painel de Compras era entregue com o código protegido.",
+      "agora": "Todos os 20 serviços são entregues assim. A primeira atualização baixa um pouco mais do que o habitual.",
+      "academia": "central-atualizacao",
+      "imagens": [
+       {
+        "arquivo": "atualizacao-diferenca.webp",
+        "legenda": "Atualização de versão (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.150.1",
    "date": "2026-12-23",
    "title": "Licença em dia não é mais recusada depois de reiniciar o servidor",
