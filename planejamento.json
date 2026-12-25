@@ -663,8 +663,8 @@
    "titulo": "Envio automático da situação",
    "descricao": "Com a autorização do hospital, a situação da instalação é enviada sozinha ao fornecedor, por e-mail e para uma página que reúne todos os hospitais.",
    "area": "Plataforma",
-   "situacao": "planejado",
-   "versaoAlvo": null
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.154.0"
   },
   {
    "id": "seg-protecao-codigo",
