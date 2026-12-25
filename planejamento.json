@@ -584,7 +584,7 @@
    "descricao": "O sistema abre por um nome na rede do hospital, como intelligencecore.saude.br, sem IP nem porta. O administrador define o nome e prepara os computadores pela mesma página do certificado.",
    "area": "Plataforma",
    "situacao": "em-homologacao",
-   "versaoAlvo": "2.152.0"
+   "versaoAlvo": "2.152.1"
   },
   {
    "id": "seg-sessao",
