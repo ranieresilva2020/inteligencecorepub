@@ -3,6 +3,61 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.153.0",
+   "date": "2026-12-25",
+   "title": "Nova marca e nova tela de entrada",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Identidade visual",
+     "text": "O sistema tem um novo logotipo, em todas as telas, nos impressos e na aba do navegador.",
+     "demo": {
+      "antes": "O nome aparecia só como texto no alto das telas.",
+      "agora": "O novo logotipo aparece em todas as telas, com a versão certa para fundo claro ou escuro. O logotipo do hospital continua onde estava.",
+      "academia": "pp-primeiro-acesso",
+      "imagens": [
+       {
+        "arquivo": "entrada.webp",
+        "legenda": "Nova tela de entrada"
+       }
+      ]
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Acesso",
+     "text": "A entrada do sistema ficou mais simples: a marca de um lado, usuário e senha do outro, igual em todos os módulos e também no celular.",
+     "demo": {
+      "antes": "Cada módulo tinha uma tela de entrada diferente, e a Central podia abrir dois quadros de login, um sobre o outro.",
+      "agora": "Uma só tela de entrada, com um pedido de senha por vez.",
+      "academia": "pp-primeiro-acesso",
+      "imagens": [
+       {
+        "arquivo": "entrada.webp",
+        "legenda": "Nova tela de entrada"
+       }
+      ]
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Sincronização com o Core",
+     "text": "Todas as tabelas do hospital que o sistema consulta passam a ser copiadas para o banco do IntelligenceCore, sem nome, documento, contato ou texto clínico dos pacientes. É a base para os painéis pesarem menos no banco do hospital.",
+     "demo": {
+      "antes": "Eram copiadas 72 tabelas.",
+      "agora": "São 182, agrupadas por módulo na tela, com aviso no que precisar de atenção.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "copia-assistencia.webp",
+        "legenda": "Tabelas copiadas, por módulo (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.152.1",
    "date": "2026-12-25",
    "title": "Endereço por nome mais fácil de conferir",
