@@ -3,6 +3,57 @@
  "atualizadoEm": "2026-12-25",
  "versoes": [
   {
+   "versao": "2.154.0",
+   "build": "20261225.4",
+   "canal": "homologacao",
+   "data": "2026-12-25",
+   "titulo": "Envio automático da situação ao suporte",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.154.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.154.0/Instalador-Paineis-e-Modulos-2.154.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.154.0/Instalador-Paineis-e-Modulos-2.154.0.zip.assinatura",
+   "sha256": "5349a7c6db47a4dc274ee4b2236705298200077f803e4132cc6d7d013c62fdaa",
+   "bytes": 154202893,
+   "diferencas": [
+    {
+     "de": "2.153.0",
+     "sha256De": "7c1392e563d6483306f849c509a872f2e134948ba79239e5af52a692dd1987a9",
+     "arquivo": "Atualizacao-2.154.0-desde-2.153.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.154.0/Atualizacao-2.154.0-desde-2.153.0.icdif",
+     "sha256": "4ace053616863a24cfc3cb282bc6efb51303027583fc7ab552386713e9aaf245",
+     "bytes": 5450961
+    },
+    {
+     "de": "2.152.1",
+     "sha256De": "d1b85e47ad8350ca4f682dc9014f43641a0301948d420f79552e2b6c655495c7",
+     "arquivo": "Atualizacao-2.154.0-desde-2.152.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.154.0/Atualizacao-2.154.0-desde-2.152.1.icdif",
+     "sha256": "3203e8dc8eda9db1e56f742c5199f396c6a30481a424c8bdc3a9fa11db914263",
+     "bytes": 6959672
+    },
+    {
+     "de": "2.152.0",
+     "sha256De": "c2d3934774890c60847a1fbcbf1291ef8927d331ab1e22dfbca7c9c2238d9f96",
+     "arquivo": "Atualizacao-2.154.0-desde-2.152.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.154.0/Atualizacao-2.154.0-desde-2.152.0.icdif",
+     "sha256": "eb8c5742da0bf19f17185befde9571cd89d299f82d424521a3b923ff318bcc7e",
+     "bytes": 7035997
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "novo",
+     "area": "Saúde do sistema",
+     "texto": "O hospital pode autorizar o envio automático da situação do sistema ao fornecedor, por e-mail, por uma página ou pelos dois. O suporte fica sabendo de um problema sem depender de ninguém baixar o arquivo."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-25T23:46:13.889Z"
+    }
+   ]
+  },
+  {
    "versao": "2.153.0",
    "build": "20261225.3",
    "canal": "homologacao",
@@ -1013,31 +1064,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-21T22:03:44.808Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-21"
-  },
-  {
-   "versao": "2.126.0",
-   "build": "20261221.1",
-   "canal": "estavel",
-   "data": "2026-12-21",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.126.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.126.0/Instalador-Paineis-e-Modulos-2.126.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.126.0/Instalador-Paineis-e-Modulos-2.126.0.zip.assinatura",
-   "sha256": "3b5a1608205e7f0729f62319c9acfb505f1dbf9ff4b741ca36ebedee81ae15a0",
-   "bytes": 153174464,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-21T16:24:01.620Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-21T21:25:29.619Z",
      "por": "ranieresilva2020"
     }
    ],
