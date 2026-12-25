@@ -485,10 +485,18 @@
   {
    "id": "paineis-leem-core-internacao",
    "titulo": "Painéis lendo do Core: demais telas da Internação",
-   "descricao": "Avaliado na 2.147.0: as telas restantes mostram o nome do paciente, usam funções do próprio ERP ou dependem de registros clínicos, que não são copiados para o Core. Continuam no banco do hospital até haver uma decisão sobre esses dados.",
+   "descricao": "As tabelas dessas telas já são copiadas para o Core desde a 2.153.0, sem identificação do paciente. Falta adaptar cada tela, comparar os resultados por 7 dias e resolver as que mostram o nome do paciente, que continuam no banco do hospital.",
    "area": "Plataforma",
    "situacao": "planejado",
    "versaoAlvo": null
+  },
+  {
+   "id": "copia-todas-tabelas",
+   "titulo": "Cópia de todas as tabelas usadas",
+   "descricao": "Todas as tabelas do ERP que o sistema consulta são copiadas para o Core, sem identificação do paciente.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.153.0"
   },
   {
    "id": "visao-geral-detalhe-registros",
@@ -585,6 +593,14 @@
    "area": "Plataforma",
    "situacao": "em-homologacao",
    "versaoAlvo": "2.152.1"
+  },
+  {
+   "id": "marca-nova",
+   "titulo": "Nova marca e tela de entrada",
+   "descricao": "Novo logotipo em todas as telas e uma só tela de entrada para todos os módulos.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.153.0"
   },
   {
    "id": "seg-sessao",
