@@ -3,6 +3,57 @@
  "atualizadoEm": "2026-12-25",
  "versoes": [
   {
+   "versao": "2.152.1",
+   "build": "20261225.2",
+   "canal": "homologacao",
+   "data": "2026-12-25",
+   "titulo": "Endereço por nome mais fácil de conferir",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.152.1.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.152.1/Instalador-Paineis-e-Modulos-2.152.1.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.152.1/Instalador-Paineis-e-Modulos-2.152.1.zip.assinatura",
+   "sha256": "d1b85e47ad8350ca4f682dc9014f43641a0301948d420f79552e2b6c655495c7",
+   "bytes": 153855006,
+   "diferencas": [
+    {
+     "de": "2.152.0",
+     "sha256De": "c2d3934774890c60847a1fbcbf1291ef8927d331ab1e22dfbca7c9c2238d9f96",
+     "arquivo": "Atualizacao-2.152.1-desde-2.152.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.152.1/Atualizacao-2.152.1-desde-2.152.0.icdif",
+     "sha256": "a42c9fef232bdd27c42dd15879386b2f24dd2e5678ca7028e62693248c50272e",
+     "bytes": 5209933
+    },
+    {
+     "de": "2.151.1",
+     "sha256De": "ff2e3fd36c1841c82f9030247bdc4a30fadcaa0005c4d79d28545d8defed9ffd",
+     "arquivo": "Atualizacao-2.152.1-desde-2.151.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.152.1/Atualizacao-2.152.1-desde-2.151.1.icdif",
+     "sha256": "7860341a5f0ce2d0320e5e766bc19ba50710e0515f7ebcf48b63ecac99cd2cf2",
+     "bytes": 5288319
+    },
+    {
+     "de": "2.151.0",
+     "sha256De": "03e39c4594ff1c3afa18c00f552dcf72db48c43e15015149e9d06c3a21a8860e",
+     "arquivo": "Atualizacao-2.152.1-desde-2.151.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.152.1/Atualizacao-2.152.1-desde-2.151.0.icdif",
+     "sha256": "b37b9d6f6869ce387aa45636e990477085088386dbb8251b44d24de628b927b8",
+     "bytes": 5295289
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "correcao",
+     "area": "Administração e Configuração",
+     "texto": "A tela Endereço por nome mostra o IP da rede do hospital, mesmo em servidores com placas de rede virtuais, e confere se o sistema abre de fato pelo nome."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-25T11:38:56.221Z"
+    }
+   ]
+  },
+  {
    "versao": "2.152.0",
    "build": "20261225.1",
    "canal": "homologacao",
@@ -955,31 +1006,6 @@
     }
    ],
    "promovidaEm": "2026-12-21"
-  },
-  {
-   "versao": "2.125.1",
-   "build": "20261220.7",
-   "canal": "estavel",
-   "data": "2026-12-20",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.125.1.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.125.1/Instalador-Paineis-e-Modulos-2.125.1.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.125.1/Instalador-Paineis-e-Modulos-2.125.1.zip.assinatura",
-   "sha256": "df8b37ede2a53ca3ec886eb6f44cf8cd11b7da47e202c5b57590d4a6ba3288bf",
-   "bytes": 153062608,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-20T14:46:29.459Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-20T14:46:59.908Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-20"
   }
  ]
 }
