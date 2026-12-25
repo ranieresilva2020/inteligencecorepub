@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.152.0",
+   "date": "2026-12-25",
+   "title": "Abra o sistema por um nome",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Administração e Configuração",
+     "text": "O sistema pode ser aberto por um nome, como intelligencecore.saude.br, sem decorar o IP do servidor nem o número da porta. O endereço de hoje continua valendo.",
+     "demo": {
+      "antes": "Era preciso digitar o IP e a porta do servidor.",
+      "agora": "O administrador define o nome em Conexões e a tela mostra como preparar os computadores: todos de uma vez, pela TI, ou um por vez.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-endereco-nome.webp",
+        "legenda": "Endereço por nome em Conexões (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.151.1",
    "date": "2026-12-24",
    "title": "Visão Geral sem espera de um minuto",
