@@ -1,7 +1,58 @@
 {
  "produto": "IntelligenceCore",
- "atualizadoEm": "2026-12-24",
+ "atualizadoEm": "2026-12-25",
  "versoes": [
+  {
+   "versao": "2.152.0",
+   "build": "20261225.1",
+   "canal": "homologacao",
+   "data": "2026-12-25",
+   "titulo": "Abra o sistema por um nome",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.152.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.152.0/Instalador-Paineis-e-Modulos-2.152.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.152.0/Instalador-Paineis-e-Modulos-2.152.0.zip.assinatura",
+   "sha256": "c2d3934774890c60847a1fbcbf1291ef8927d331ab1e22dfbca7c9c2238d9f96",
+   "bytes": 153877930,
+   "diferencas": [
+    {
+     "de": "2.151.1",
+     "sha256De": "ff2e3fd36c1841c82f9030247bdc4a30fadcaa0005c4d79d28545d8defed9ffd",
+     "arquivo": "Atualizacao-2.152.0-desde-2.151.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.152.0/Atualizacao-2.152.0-desde-2.151.1.icdif",
+     "sha256": "b0b3125fa149dfe4cf0ff5c1197f77a05cc0510edd6513a4bb392805827d3e29",
+     "bytes": 5311020
+    },
+    {
+     "de": "2.151.0",
+     "sha256De": "03e39c4594ff1c3afa18c00f552dcf72db48c43e15015149e9d06c3a21a8860e",
+     "arquivo": "Atualizacao-2.152.0-desde-2.151.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.152.0/Atualizacao-2.152.0-desde-2.151.0.icdif",
+     "sha256": "24c1f049c549e85daa78d45fa2d9c174f6a22b512c05f36cca911a605e85fbd9",
+     "bytes": 5317332
+    },
+    {
+     "de": "2.150.1",
+     "sha256De": "f725a215f30a76cbf5d96115fb3e85de4a036b371c50838886cd1bc6fc47129c",
+     "arquivo": "Atualizacao-2.152.0-desde-2.150.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.152.0/Atualizacao-2.152.0-desde-2.150.1.icdif",
+     "sha256": "773899a07a23e75fca11173763d95dce68bac6528c496d310c0add0d564a4bf0",
+     "bytes": 6641369
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "novo",
+     "area": "Administração e Configuração",
+     "texto": "O sistema pode ser aberto por um nome, como intelligencecore.saude.br, sem decorar o IP do servidor nem o número da porta. O endereço de hoje continua valendo."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-25T10:54:24.681Z"
+    }
+   ]
+  },
   {
    "versao": "2.151.1",
    "build": "20261224.1",
@@ -925,31 +976,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-20T14:46:59.908Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-20"
-  },
-  {
-   "versao": "2.125.0",
-   "build": "20261220.6",
-   "canal": "estavel",
-   "data": "2026-12-20",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.125.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.125.0/Instalador-Paineis-e-Modulos-2.125.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.125.0/Instalador-Paineis-e-Modulos-2.125.0.zip.assinatura",
-   "sha256": "bf612f4de906016b8dcf2bc90b0afec1427d993efa6e20437477d9c5ccb7fa9f",
-   "bytes": 152395078,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-20T14:24:50.073Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-20T14:45:40.042Z",
      "por": "ranieresilva2020"
     }
    ],
