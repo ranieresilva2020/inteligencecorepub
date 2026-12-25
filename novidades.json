@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.152.1",
+   "date": "2026-12-25",
+   "title": "Endereço por nome mais fácil de conferir",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Administração e Configuração",
+     "text": "A tela Endereço por nome mostra o IP da rede do hospital, mesmo em servidores com placas de rede virtuais, e confere se o sistema abre de fato pelo nome.",
+     "demo": {
+      "antes": "Em servidores com placa virtual, a tela podia sugerir um IP que os outros computadores não alcançam.",
+      "agora": "O IP sugerido é o da rede de verdade, e a tela confirma a abertura pelo nome, com e sem o cadeado.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "conexoes-endereco-nome.webp",
+        "legenda": "Endereço por nome em Conexões (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.152.0",
    "date": "2026-12-25",
    "title": "Abra o sistema por um nome",
