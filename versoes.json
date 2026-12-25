@@ -3,6 +3,67 @@
  "atualizadoEm": "2026-12-25",
  "versoes": [
   {
+   "versao": "2.153.0",
+   "build": "20261225.3",
+   "canal": "homologacao",
+   "data": "2026-12-25",
+   "titulo": "Nova marca e nova tela de entrada",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.153.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.153.0/Instalador-Paineis-e-Modulos-2.153.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.153.0/Instalador-Paineis-e-Modulos-2.153.0.zip.assinatura",
+   "sha256": "7c1392e563d6483306f849c509a872f2e134948ba79239e5af52a692dd1987a9",
+   "bytes": 154155816,
+   "diferencas": [
+    {
+     "de": "2.152.1",
+     "sha256De": "d1b85e47ad8350ca4f682dc9014f43641a0301948d420f79552e2b6c655495c7",
+     "arquivo": "Atualizacao-2.153.0-desde-2.152.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.153.0/Atualizacao-2.153.0-desde-2.152.1.icdif",
+     "sha256": "d473e11c02350814cd518dfb390583e9dfc164362d47e69b11c4cf823f658bb8",
+     "bytes": 6773146
+    },
+    {
+     "de": "2.152.0",
+     "sha256De": "c2d3934774890c60847a1fbcbf1291ef8927d331ab1e22dfbca7c9c2238d9f96",
+     "arquivo": "Atualizacao-2.153.0-desde-2.152.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.153.0/Atualizacao-2.153.0-desde-2.152.0.icdif",
+     "sha256": "1d19e0adffec60a88872009f066e1b70549c172b409adb2c3acae24282a61269",
+     "bytes": 6849388
+    },
+    {
+     "de": "2.151.1",
+     "sha256De": "ff2e3fd36c1841c82f9030247bdc4a30fadcaa0005c4d79d28545d8defed9ffd",
+     "arquivo": "Atualizacao-2.153.0-desde-2.151.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.153.0/Atualizacao-2.153.0-desde-2.151.1.icdif",
+     "sha256": "f29566313351fba907077b4bee03082a7a601303288d20e35787c6f6173c705e",
+     "bytes": 6879577
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "novo",
+     "area": "Identidade visual",
+     "texto": "O sistema tem um novo logotipo, em todas as telas, nos impressos e na aba do navegador."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Acesso",
+     "texto": "A entrada do sistema ficou mais simples: a marca de um lado, usuário e senha do outro, igual em todos os módulos e também no celular."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Sincronização com o Core",
+     "texto": "Todas as tabelas do hospital que o sistema consulta passam a ser copiadas para o banco do IntelligenceCore, sem nome, documento, contato ou texto clínico dos pacientes. É a base para os painéis pesarem menos no banco do hospital."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-25T22:48:02.402Z"
+    }
+   ]
+  },
+  {
    "versao": "2.152.1",
    "build": "20261225.2",
    "canal": "homologacao",
@@ -977,31 +1038,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-21T21:25:29.619Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-21"
-  },
-  {
-   "versao": "2.125.2",
-   "build": "20261220.8",
-   "canal": "estavel",
-   "data": "2026-12-20",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.125.2.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.125.2/Instalador-Paineis-e-Modulos-2.125.2.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.125.2/Instalador-Paineis-e-Modulos-2.125.2.zip.assinatura",
-   "sha256": "969c1fd49cdf4b217ae322a5f97536aee14a75aa01e60307c980948fc5657cb1",
-   "bytes": 153543231,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-20T15:13:27.386Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-21T21:25:09.744Z",
      "por": "ranieresilva2020"
     }
    ],
