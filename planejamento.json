@@ -579,6 +579,14 @@
    "versaoAlvo": "2.132.0"
   },
   {
+   "id": "rede-endereco-nome",
+   "titulo": "Endereço por nome",
+   "descricao": "O sistema abre por um nome na rede do hospital, como intelligencecore.saude.br, sem IP nem porta. O administrador define o nome e prepara os computadores pela mesma página do certificado.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.152.0"
+  },
+  {
    "id": "seg-sessao",
    "titulo": "Sessão com tempo de inatividade",
    "descricao": "A sessão dos painéis encerra após 12 horas sem uso. As TVs ficam de fora, e o administrador vê e encerra os aparelhos conectados.",
@@ -637,7 +645,7 @@
   {
    "id": "fornecedor-envio-automatico",
    "titulo": "Envio automático da situação",
-   "descricao": "Com a autorização do hospital, o arquivo de situação passa a ser enviado sozinho ao fornecedor.",
+   "descricao": "Com a autorização do hospital, a situação da instalação é enviada sozinha ao fornecedor, por e-mail e para uma página que reúne todos os hospitais.",
    "area": "Plataforma",
    "situacao": "planejado",
    "versaoAlvo": null
