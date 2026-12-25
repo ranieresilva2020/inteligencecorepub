@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.154.0",
+   "date": "2026-12-25",
+   "title": "Envio automático da situação ao suporte",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Saúde do sistema",
+     "text": "O hospital pode autorizar o envio automático da situação do sistema ao fornecedor, por e-mail, por uma página ou pelos dois. O suporte fica sabendo de um problema sem depender de ninguém baixar o arquivo.",
+     "demo": {
+      "antes": "O administrador precisava gerar o arquivo, baixar e entregar.",
+      "agora": "Com a autorização, a situação vai sozinha uma vez por dia e quando algo para ou volta. Não leva dados de paciente, e a autorização pode ser retirada a qualquer momento.",
+      "academia": "impl-saude-sistema",
+      "imagens": [
+       {
+        "arquivo": "envio-fornecedor.webp",
+        "legenda": "Envio automático ao fornecedor (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.153.0",
    "date": "2026-12-25",
    "title": "Nova marca e nova tela de entrada",
