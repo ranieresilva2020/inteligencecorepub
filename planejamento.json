@@ -684,11 +684,11 @@
   },
   {
    "id": "marca-em-tudo",
-   "titulo": "Marca nova em telas, impressos e e-mails",
-   "descricao": "A marca nova no alto de todos os impressos, nos cupons, no PDF da anestesia, nos e-mails e nas telas. O nome do fornecedor do ERP saiu do sistema.",
+   "titulo": "Marca nova em telas, impressos e e-mails, sem opção de troca",
+   "descricao": "A marca e o nome IntelligenceCore são fixos em todas as telas, impressos e e-mails. A única escolha é o logotipo do hospital, por filial. O nome do hospital vem do cadastro de filiais.",
    "area": "Plataforma",
    "situacao": "em-homologacao",
-   "versaoAlvo": "2.156.0"
+   "versaoAlvo": "2.156.1"
   },
   {
    "id": "sino-e-tv",
