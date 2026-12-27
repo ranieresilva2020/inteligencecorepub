@@ -3,6 +3,45 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.155.0",
+   "date": "2026-12-27",
+   "title": "Proteção contra a troca do banco do hospital",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Sincronização com o Core",
+     "text": "Se a conexão passa a apontar para outro banco, a cópia para na hora e o administrador é avisado. Dados de dois bancos nunca se misturam.",
+     "demo": {
+      "antes": "A cópia tentava continuar no banco novo, e várias tabelas paravam por erro.",
+      "agora": "A cópia fica em pausa e a tela mostra o banco de antes e o de agora. O administrador diz se é a mesma base em outro endereço ou outra base. Se foi engano, basta voltar a conexão.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "origem-copia.webp",
+        "legenda": "Aviso de que o banco do hospital mudou (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Configurações",
+     "text": "Alterar conexões mostra o resultado certo depois de gravar, e a lista de módulos mostra o banco que está mesmo em uso.",
+     "demo": {
+      "antes": "A conexão era gravada, mas a tela podia mostrar um erro; a lista podia mostrar o banco anterior.",
+      "agora": "A tela confirma a gravação e lista o banco em uso.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "origem-copia.webp",
+        "legenda": "A tela Sincronização acompanha o banco em uso (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.154.0",
    "date": "2026-12-25",
    "title": "Envio automático da situação ao suporte",
