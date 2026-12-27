@@ -3,6 +3,77 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.156.0",
+   "date": "2026-12-27",
+   "title": "Marca nova em todo o sistema, sino que avisa e modo TV",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Impressos",
+     "text": "Todos os impressos saem com a marca nova no alto da folha, ao lado do nome do hospital, e no rodapé. Manutenção, Patrimônio, Indicadores Financeiros, Metas, Licença, Planejamento e outras telas, que saíam sem cabeçalho, passaram a ter. Cartões de números que não saíam no papel agora saem.",
+     "demo": {
+      "antes": "A marca antiga aparecia no rodapé, várias telas imprimiam sem cabeçalho e os cartões clicáveis sumiam do papel.",
+      "agora": "Mesmo cabeçalho em todas as folhas, com a marca nova, os filtros usados e a hora da emissão.",
+      "academia": "central-visao-geral",
+      "imagens": [
+       {
+        "arquivo": "impresso-marca.webp",
+        "legenda": "Impresso com a marca nova (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "novo",
+     "area": "Visão Geral",
+     "text": "O sino da Visão Geral mostra se o sistema está funcionando. Número vermelho: algo parou. Número laranja: há alerta de indicador em aberto. Clique no sino para ver a lista.",
+     "demo": {
+      "antes": "O sino abria uma janela sem informação.",
+      "agora": "O sino confere a cada minuto e avisa na própria tela.",
+      "academia": "central-visao-geral",
+      "imagens": [
+       {
+        "arquivo": "sino-avisos.webp",
+        "legenda": "Sino da Visão Geral com um serviço parado (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Visão Geral",
+     "text": "\"Modo parede\" virou \"Exibir na TV\": a tela cheia mostra só os números, grandes, para uma TV na parede. Atualiza sozinha, desce para mostrar o restante e volta ao começo. Para sair, use Esc ou o botão no alto.",
+     "demo": {
+      "antes": "O botão \"Modo parede\" só aumentava as letras, com menus e filtros na tela.",
+      "agora": "Só os números, com o nome do hospital e a hora no alto.",
+      "academia": "central-visao-geral",
+      "imagens": [
+       {
+        "arquivo": "exibir-na-tv.webp",
+        "legenda": "Visão Geral na TV (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Marca do sistema",
+     "text": "A marca nova vale em todas as telas e nos e-mails. Uma imagem antiga salva em Conexões ainda aparecia no alto da Central; essa opção saiu. O logotipo do hospital continua igual. O sistema também deixou de citar o nome do fornecedor do ERP.",
+     "demo": {
+      "antes": "Uma imagem antiga salva podia cobrir a marca nova.",
+      "agora": "Uma marca só, em todas as telas, impressos e e-mails.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "exibir-na-tv.webp",
+        "legenda": "A marca nova no alto da tela (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.155.1",
    "date": "2026-12-27",
    "title": "Correção na cópia das tabelas para o Core",
@@ -1484,7 +1555,7 @@
     {
      "type": "correcao",
      "area": "Faturamento",
-     "text": "No Faturamento, o item lançado sem operador no ERP deixa de aparecer como \"Sem operador\": o sistema procura quem lançou no log de lançamentos e no consumo do paciente e, se não achar, mostra Operador não registrado no ERP, com um aviso para corrigir no Wareline.",
+     "text": "No Faturamento, o item lançado sem operador no ERP deixa de aparecer como \"Sem operador\": o sistema procura quem lançou no log de lançamentos e no consumo do paciente e, se não achar, mostra Operador não registrado no ERP, com um aviso para corrigir no ERP.",
      "demo": {
       "antes": "Os itens sem operador apareciam como \"Sem operador\", como se fosse alguém.",
       "agora": "O painel procura quem lançou em outras tabelas e, se não achar, avisa que o operador não foi registrado no ERP.",
@@ -2879,7 +2950,7 @@
     {
      "type": "novo",
      "area": "Central",
-     "text": "Diagnóstico de fontes: confere, só lendo e contando, quais tabelas do Wareline o hospital usa para os próximos indicadores."
+     "text": "Diagnóstico de fontes: confere, só lendo e contando, quais tabelas do ERP o hospital usa para os próximos indicadores."
     },
     {
      "type": "correcao",
@@ -3045,7 +3116,7 @@
     {
      "type": "novo",
      "area": "Senhas do PS",
-     "text": "Tela de chamada do guichê (chamar próxima, rechamar, iniciar, concluir, não respondeu, cancelar e encaminhar), gravando nas tabelas de senhas do Wareline, e liberação dos totens e TVs por chave do aparelho."
+     "text": "Tela de chamada do guichê (chamar próxima, rechamar, iniciar, concluir, não respondeu, cancelar e encaminhar), gravando nas tabelas de senhas do ERP, e liberação dos totens e TVs por chave do aparelho."
     }
    ]
   },
@@ -3291,7 +3362,7 @@
     {
      "type": "melhoria",
      "area": "Desempenho",
-     "text": "Consultas mais leves para o servidor do ERP. Medido numa base com volume de hospital de 250 leitos e os índices do Wareline: Ocupação analítica de 8 a 20 s para 0,2 a 1,9 s; PS de 8 s para 0,2 s; Estoque de 98 s para 17 s; resumo do Estoque na Visão Geral de 35 s para 3 s. Os números das telas não mudam."
+     "text": "Consultas mais leves para o servidor do ERP. Medido numa base com volume de hospital de 250 leitos e os índices do ERP: Ocupação analítica de 8 a 20 s para 0,2 a 1,9 s; PS de 8 s para 0,2 s; Estoque de 98 s para 17 s; resumo do Estoque na Visão Geral de 35 s para 3 s. Os números das telas não mudam."
     },
     {
      "type": "melhoria",
@@ -3333,7 +3404,7 @@
     {
      "type": "correcao",
      "area": "Compras",
-     "text": "Colunas de produto mostravam só o código: a descrição era lida de campos que não existem no cadastro de produtos do Wareline. Agora todas as colunas de produto, fornecedor, departamento, grupo e tipo mostram código e descrição; o mesmo vale para os módulos de suprimentos (ajustes, estoque e previsão)."
+     "text": "Colunas de produto mostravam só o código: a descrição era lida de campos que não existem no cadastro de produtos do ERP. Agora todas as colunas de produto, fornecedor, departamento, grupo e tipo mostram código e descrição; o mesmo vale para os módulos de suprimentos (ajustes, estoque e previsão)."
     },
     {
      "type": "novo",
@@ -3508,7 +3579,7 @@
     {
      "type": "melhoria",
      "area": "Construtor de indicadores",
-     "text": "O assistente de IA conhece o APACHE II (UTIAPA), o SOFA (UTISOFA) e a regra de UTI do Wareline."
+     "text": "O assistente de IA conhece o APACHE II (UTIAPA), o SOFA (UTISOFA) e a regra de UTI do ERP."
     },
     {
      "type": "melhoria",
@@ -3545,7 +3616,7 @@
     {
      "type": "melhoria",
      "area": "Construtor de indicadores",
-     "text": "O assistente de IA conhece os tipos de saída do Wareline (classe OC = óbito) e a regra da mortalidade institucional."
+     "text": "O assistente de IA conhece os tipos de saída do ERP (classe OC = óbito) e a regra da mortalidade institucional."
     },
     {
      "type": "melhoria",
@@ -3808,7 +3879,7 @@
     {
      "type": "novo",
      "area": "Glosas",
-     "text": "Glosa por convênio, por motivo (descrito pela tabela de glosas do Wareline quando cadastrado; senão, o código), itens mais glosados, por setor do atendimento e evolução mensal. Cada linha abre a lista dos itens glosados, até a conta e o item, com valor, glosa, recuperado, em recurso e motivo."
+     "text": "Glosa por convênio, por motivo (descrito pela tabela de glosas do ERP quando cadastrado; senão, o código), itens mais glosados, por setor do atendimento e evolução mensal. Cada linha abre a lista dos itens glosados, até a conta e o item, com valor, glosa, recuperado, em recurso e motivo."
     },
     {
      "type": "novo",
