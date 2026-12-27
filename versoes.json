@@ -56,7 +56,7 @@
   {
    "versao": "2.155.0",
    "build": "20261227.1",
-   "canal": "homologacao",
+   "canal": "estavel",
    "data": "2026-12-27",
    "titulo": "Proteção contra a troca do banco do hospital",
    "arquivo": "Instalador-Paineis-e-Modulos-2.155.0.zip",
@@ -106,8 +106,14 @@
     {
      "canal": "homologacao",
      "em": "2026-12-27T14:59:31.241Z"
+    },
+    {
+     "canal": "estavel",
+     "em": "2026-12-27T18:19:53.926Z",
+     "por": "ranieresilva2020"
     }
-   ]
+   ],
+   "promovidaEm": "2026-12-27"
   },
   {
    "versao": "2.154.0",
