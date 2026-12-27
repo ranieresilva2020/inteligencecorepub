@@ -683,6 +683,30 @@
    "versaoAlvo": "2.155.1"
   },
   {
+   "id": "marca-em-tudo",
+   "titulo": "Marca nova em telas, impressos e e-mails",
+   "descricao": "A marca nova no alto de todos os impressos, nos cupons, no PDF da anestesia, nos e-mails e nas telas. O nome do fornecedor do ERP saiu do sistema.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.156.0"
+  },
+  {
+   "id": "sino-e-tv",
+   "titulo": "Sino com a saúde do sistema e Exibir na TV",
+   "descricao": "O sino da Visão Geral avisa quando algo para. Exibir na TV mostra só os números, em tela cheia.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.156.0"
+  },
+  {
+   "id": "base-ficticia",
+   "titulo": "Base fictícia para testes e demonstração",
+   "descricao": "Um hospital inventado, com 120 mil registros, para testar e demonstrar o sistema sem dados de pacientes.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.156.0"
+  },
+  {
    "id": "servidor-linux",
    "titulo": "Instalação em servidor Linux",
    "descricao": "O mesmo sistema, com instalador, serviços e atualização próprios para Linux. O Windows continua igual, e as duas instalações recebem as mesmas versões.",
