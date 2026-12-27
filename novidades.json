@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.155.1",
+   "date": "2026-12-27",
+   "title": "Correção na cópia das tabelas para o Core",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Sincronização com o Core",
+     "text": "Em servidores que passaram pela 2.153.0, alguns campos pessoais, como nome do cônjuge e complemento do endereço, podiam ter sido copiados para o banco interno do sistema. Eles são apagados na primeira hora depois da atualização. Nenhuma tela mostrava esses campos.",
+     "demo": {
+      "antes": "A regra que deixa esses campos de fora podia não valer para as tabelas novas durante a atualização.",
+      "agora": "O sistema confere cada tabela ao iniciar e apaga o que não pode ficar. Durante uma atualização, tabela nova espera a versão nova.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "copia-assistencia.webp",
+        "legenda": "Sincronização com o Core (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.155.0",
    "date": "2026-12-27",
    "title": "Proteção contra a troca do banco do hospital",
