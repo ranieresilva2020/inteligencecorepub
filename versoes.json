@@ -112,7 +112,7 @@
   {
    "versao": "2.154.0",
    "build": "20261225.4",
-   "canal": "homologacao",
+   "canal": "estavel",
    "data": "2026-12-25",
    "titulo": "Envio automático da situação ao suporte",
    "arquivo": "Instalador-Paineis-e-Modulos-2.154.0.zip",
@@ -157,8 +157,14 @@
     {
      "canal": "homologacao",
      "em": "2026-12-25T23:46:13.889Z"
+    },
+    {
+     "canal": "estavel",
+     "em": "2026-12-27T18:19:38.677Z",
+     "por": "ranieresilva2020"
     }
-   ]
+   ],
+   "promovidaEm": "2026-12-27"
   },
   {
    "versao": "2.153.0",
