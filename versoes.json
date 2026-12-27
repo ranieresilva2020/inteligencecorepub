@@ -689,7 +689,7 @@
   {
    "versao": "2.146.0",
    "build": "20261222.17",
-   "canal": "homologacao",
+   "canal": "estavel",
    "data": "2026-12-22",
    "titulo": "Listas de pacientes e Visão Geral mais rápidas em hospitais grandes",
    "arquivo": "Instalador-Paineis-e-Modulos-2.146.0.zip",
@@ -736,8 +736,14 @@
     {
      "canal": "homologacao",
      "em": "2026-12-22T17:53:42.259Z"
+    },
+    {
+     "canal": "estavel",
+     "em": "2026-12-27T18:21:57.394Z",
+     "por": "ranieresilva2020"
     }
-   ]
+   ],
+   "promovidaEm": "2026-12-27"
   },
   {
    "versao": "2.145.0",
