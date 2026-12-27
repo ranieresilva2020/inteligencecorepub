@@ -287,7 +287,7 @@
   {
    "versao": "2.152.0",
    "build": "20261225.1",
-   "canal": "homologacao",
+   "canal": "estavel",
    "data": "2026-12-25",
    "titulo": "Abra o sistema por um nome",
    "arquivo": "Instalador-Paineis-e-Modulos-2.152.0.zip",
@@ -332,8 +332,14 @@
     {
      "canal": "homologacao",
      "em": "2026-12-25T10:54:24.681Z"
+    },
+    {
+     "canal": "estavel",
+     "em": "2026-12-27T18:25:48.603Z",
+     "por": "ranieresilva2020"
     }
-   ]
+   ],
+   "promovidaEm": "2026-12-27"
   },
   {
    "versao": "2.151.1",
