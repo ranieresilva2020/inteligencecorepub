@@ -675,6 +675,14 @@
    "versaoAlvo": "2.155.0"
   },
   {
+   "id": "limpeza-copia-core",
+   "titulo": "Limpeza automática de campos pessoais na cópia",
+   "descricao": "O sistema confere as tabelas copiadas e apaga campos pessoais que não podem ficar no Core. Durante uma atualização, tabela nova espera a versão nova.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.155.1"
+  },
+  {
    "id": "servidor-linux",
    "titulo": "Instalação em servidor Linux",
    "descricao": "O mesmo sistema, com instalador, serviços e atualização próprios para Linux. O Windows continua igual, e as duas instalações recebem as mesmas versões.",
