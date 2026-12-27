@@ -3,6 +3,57 @@
  "atualizadoEm": "2026-12-27",
  "versoes": [
   {
+   "versao": "2.155.1",
+   "build": "20261227.2",
+   "canal": "homologacao",
+   "data": "2026-12-27",
+   "titulo": "Correção na cópia das tabelas para o Core",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.155.1.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.155.1/Instalador-Paineis-e-Modulos-2.155.1.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.155.1/Instalador-Paineis-e-Modulos-2.155.1.zip.assinatura",
+   "sha256": "ed7d73a6c5f8fc4752a53acea53fa1d725735c5b3079335e4cf2f05918a70027",
+   "bytes": 154259297,
+   "diferencas": [
+    {
+     "de": "2.155.0",
+     "sha256De": "875146d62ed2ec5947baa178edef38eb37b4804fbc39537ae33b6e00b92f2b93",
+     "arquivo": "Atualizacao-2.155.1-desde-2.155.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.155.1/Atualizacao-2.155.1-desde-2.155.0.icdif",
+     "sha256": "5a6e42206f0f2a6be22c9efe0cae6742a62cc7a2c8fb62ff0d35a214775c04ed",
+     "bytes": 5194982
+    },
+    {
+     "de": "2.154.0",
+     "sha256De": "5349a7c6db47a4dc274ee4b2236705298200077f803e4132cc6d7d013c62fdaa",
+     "arquivo": "Atualizacao-2.155.1-desde-2.154.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.155.1/Atualizacao-2.155.1-desde-2.154.0.icdif",
+     "sha256": "4df4a2f1f99eacb4d6118be24cd0831a4f2e0fb33b3df2ea634a3fd65a4ebe0b",
+     "bytes": 5384952
+    },
+    {
+     "de": "2.153.0",
+     "sha256De": "7c1392e563d6483306f849c509a872f2e134948ba79239e5af52a692dd1987a9",
+     "arquivo": "Atualizacao-2.155.1-desde-2.153.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.155.1/Atualizacao-2.155.1-desde-2.153.0.icdif",
+     "sha256": "679981b1dcc44489f7c86dcc1e524f62723d32e8c8834cbb309e38b6395ad5dd",
+     "bytes": 5575644
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "correcao",
+     "area": "Sincronização com o Core",
+     "texto": "Em servidores que passaram pela 2.153.0, alguns campos pessoais, como nome do cônjuge e complemento do endereço, podiam ter sido copiados para o banco interno do sistema. Eles são apagados na primeira hora depois da atualização. Nenhuma tela mostrava esses campos."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-27T17:25:47.584Z"
+    }
+   ]
+  },
+  {
    "versao": "2.155.0",
    "build": "20261227.1",
    "canal": "homologacao",
@@ -1070,31 +1121,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-21T23:47:26.748Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-21"
-  },
-  {
-   "versao": "2.127.1",
-   "build": "20261221.3",
-   "canal": "estavel",
-   "data": "2026-12-21",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.127.1.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.127.1/Instalador-Paineis-e-Modulos-2.127.1.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.127.1/Instalador-Paineis-e-Modulos-2.127.1.zip.assinatura",
-   "sha256": "347b004e0b355616d4475bdbc171e62c06b31ceb1209631de0df98244b14fa51",
-   "bytes": 154274925,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-21T21:53:09.090Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-21T22:03:27.105Z",
      "por": "ranieresilva2020"
     }
    ],
