@@ -394,7 +394,7 @@
   {
    "versao": "2.151.0",
    "build": "20261223.3",
-   "canal": "homologacao",
+   "canal": "estavel",
    "data": "2026-12-23",
    "titulo": "Pacote de instalação com o código do sistema protegido",
    "arquivo": "Instalador-Paineis-e-Modulos-2.151.0.zip",
@@ -439,8 +439,14 @@
     {
      "canal": "homologacao",
      "em": "2026-12-24T00:39:23.090Z"
+    },
+    {
+     "canal": "estavel",
+     "em": "2026-12-27T18:25:36.223Z",
+     "por": "ranieresilva2020"
     }
-   ]
+   ],
+   "promovidaEm": "2026-12-27"
   },
   {
    "versao": "2.150.1",
