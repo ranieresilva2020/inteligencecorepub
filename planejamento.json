@@ -1,6 +1,6 @@
 {
  "aviso": "Previsões sujeitas a alteração. A ordem e as versões podem mudar conforme as prioridades do hospital e a validação de cada entrega.",
- "atualizadoEm": "2026-12-21",
+ "atualizadoEm": "2026-12-27",
  "itens": [
   {
    "id": "des-listas-procedimento",
@@ -665,6 +665,30 @@
    "area": "Plataforma",
    "situacao": "em-homologacao",
    "versaoAlvo": "2.154.0"
+  },
+  {
+   "id": "protecao-troca-base",
+   "titulo": "Proteção contra a troca do banco do hospital",
+   "descricao": "Se a conexão passar a apontar para outro banco, a cópia para e o administrador confirma antes de continuar. Dados de dois bancos não se misturam.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.155.0"
+  },
+  {
+   "id": "servidor-linux",
+   "titulo": "Instalação em servidor Linux",
+   "descricao": "O mesmo sistema, com instalador, serviços e atualização próprios para Linux. O Windows continua igual, e as duas instalações recebem as mesmas versões.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
+  },
+  {
+   "id": "aplicativo-celular",
+   "titulo": "Aplicativo para celular e tablet",
+   "descricao": "Aplicativo para Android que abre o sistema do hospital com o login e as permissões de sempre, sem guardar dados de paciente no aparelho. No iPhone e no iPad, instalação pelo navegador.",
+   "area": "Plataforma",
+   "situacao": "planejado",
+   "versaoAlvo": null
   },
   {
    "id": "seg-protecao-codigo",
