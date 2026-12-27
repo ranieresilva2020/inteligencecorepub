@@ -506,7 +506,7 @@
   {
    "versao": "2.149.0",
    "build": "20261222.20",
-   "canal": "homologacao",
+   "canal": "estavel",
    "data": "2026-12-22",
    "titulo": "Segunda carga de dados no mesmo dia",
    "arquivo": "Instalador-Paineis-e-Modulos-2.149.0.zip",
@@ -561,8 +561,14 @@
     {
      "canal": "homologacao",
      "em": "2026-12-22T20:05:47.697Z"
+    },
+    {
+     "canal": "estavel",
+     "em": "2026-12-27T18:22:21.070Z",
+     "por": "ranieresilva2020"
     }
-   ]
+   ],
+   "promovidaEm": "2026-12-27"
   },
   {
    "versao": "2.148.0",
