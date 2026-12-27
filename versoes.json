@@ -3,6 +3,62 @@
  "atualizadoEm": "2026-12-27",
  "versoes": [
   {
+   "versao": "2.156.1",
+   "build": "20261227.4",
+   "canal": "homologacao",
+   "data": "2026-12-27",
+   "titulo": "Nome e marca do sistema fixos em todas as telas",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.156.1.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.156.1/Instalador-Paineis-e-Modulos-2.156.1.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.156.1/Instalador-Paineis-e-Modulos-2.156.1.zip.assinatura",
+   "sha256": "0be3f65bb0f3da980ed1732aa0c59a6d1dbf14cd76be8d2f5869e6577e48fc7a",
+   "bytes": 154527278,
+   "diferencas": [
+    {
+     "de": "2.156.0",
+     "sha256De": "69e6bde49e49160f2347867fca07792cafd7f963752a8a2792a816e616f5f544",
+     "arquivo": "Atualizacao-2.156.1-desde-2.156.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.156.1/Atualizacao-2.156.1-desde-2.156.0.icdif",
+     "sha256": "77dc530391572eaadaf88f44b54f028e3790d5ecc1eb53e107c1eeae2a189dbb",
+     "bytes": 6828628
+    },
+    {
+     "de": "2.155.1",
+     "sha256De": "ed7d73a6c5f8fc4752a53acea53fa1d725735c5b3079335e4cf2f05918a70027",
+     "arquivo": "Atualizacao-2.156.1-desde-2.155.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.156.1/Atualizacao-2.156.1-desde-2.155.1.icdif",
+     "sha256": "09ebaf2fbb2840449ecc9dfcba5298f51a49dbf12bffe8e525acabb273bdf04a",
+     "bytes": 9445461
+    },
+    {
+     "de": "2.155.0",
+     "sha256De": "875146d62ed2ec5947baa178edef38eb37b4804fbc39537ae33b6e00b92f2b93",
+     "arquivo": "Atualizacao-2.156.1-desde-2.155.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.156.1/Atualizacao-2.156.1-desde-2.155.0.icdif",
+     "sha256": "05551205afe0863c9a8ecd711d75b16c553ed0617e24dfa71ac72292f3a48440",
+     "bytes": 9458793
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "correcao",
+     "area": "Marca do sistema",
+     "texto": "O nome e a marca IntelligenceCore são os mesmos em todas as telas e não podem ser trocados. A única escolha é o logotipo do hospital, por filial, em Administração e Configuração, Identidade visual. O nome do hospital vem sempre do cadastro de filiais: saíram os campos que deixavam digitar o nome ou escolher outro logotipo na Fila, no Centro Cirúrgico, na Internação, na Farmácia e na Pesquisa."
+    },
+    {
+     "tipo": "correcao",
+     "area": "Visão Geral",
+     "texto": "Em telas estreitas ou com zoom, a marca no alto da Central aparecia cortada."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-27T21:16:50.766Z"
+    }
+   ]
+  },
+  {
    "versao": "2.156.0",
    "build": "20261227.3",
    "canal": "homologacao",
@@ -1219,31 +1275,6 @@
     }
    ],
    "promovidaEm": "2026-12-22"
-  },
-  {
-   "versao": "2.128.1",
-   "build": "20261221.5",
-   "canal": "estavel",
-   "data": "2026-12-21",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.128.1.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.128.1/Instalador-Paineis-e-Modulos-2.128.1.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.128.1/Instalador-Paineis-e-Modulos-2.128.1.zip.assinatura",
-   "sha256": "c60d579ab1c94adf714d413b46e264a0ac667a07ca5c1ff488d898657ab8306b",
-   "bytes": 155097011,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-21T22:47:39.936Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-21T23:47:45.272Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-21"
   }
  ]
 }
