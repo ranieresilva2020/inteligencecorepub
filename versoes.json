@@ -1,7 +1,63 @@
 {
  "produto": "IntelligenceCore",
- "atualizadoEm": "2026-12-25",
+ "atualizadoEm": "2026-12-27",
  "versoes": [
+  {
+   "versao": "2.155.0",
+   "build": "20261227.1",
+   "canal": "homologacao",
+   "data": "2026-12-27",
+   "titulo": "Proteção contra a troca do banco do hospital",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.155.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.155.0/Instalador-Paineis-e-Modulos-2.155.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.155.0/Instalador-Paineis-e-Modulos-2.155.0.zip.assinatura",
+   "sha256": "875146d62ed2ec5947baa178edef38eb37b4804fbc39537ae33b6e00b92f2b93",
+   "bytes": 154283026,
+   "diferencas": [
+    {
+     "de": "2.154.0",
+     "sha256De": "5349a7c6db47a4dc274ee4b2236705298200077f803e4132cc6d7d013c62fdaa",
+     "arquivo": "Atualizacao-2.155.0-desde-2.154.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.155.0/Atualizacao-2.155.0-desde-2.154.0.icdif",
+     "sha256": "9e30b51430ef08e5cf91955278cf26ed80a2ece7d032fcab995f5fc0dba2f27c",
+     "bytes": 5408476
+    },
+    {
+     "de": "2.153.0",
+     "sha256De": "7c1392e563d6483306f849c509a872f2e134948ba79239e5af52a692dd1987a9",
+     "arquivo": "Atualizacao-2.155.0-desde-2.153.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.155.0/Atualizacao-2.155.0-desde-2.153.0.icdif",
+     "sha256": "5ba5fcb559b8a218451fc0bc220493317bc62edb4bbec2d79768337b1afba60a",
+     "bytes": 5600226
+    },
+    {
+     "de": "2.152.1",
+     "sha256De": "d1b85e47ad8350ca4f682dc9014f43641a0301948d420f79552e2b6c655495c7",
+     "arquivo": "Atualizacao-2.155.0-desde-2.152.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.155.0/Atualizacao-2.155.0-desde-2.152.1.icdif",
+     "sha256": "72f5983b25026124ab19f0779409727f2c3b7cd71089431dd1efbbba0e4a402d",
+     "bytes": 7067537
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "novo",
+     "area": "Sincronização com o Core",
+     "texto": "Se a conexão passa a apontar para outro banco, a cópia para na hora e o administrador é avisado. Dados de dois bancos nunca se misturam."
+    },
+    {
+     "tipo": "correcao",
+     "area": "Configurações",
+     "texto": "Alterar conexões mostra o resultado certo depois de gravar, e a lista de módulos mostra o banco que está mesmo em uso."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-27T14:59:31.241Z"
+    }
+   ]
+  },
   {
    "versao": "2.154.0",
    "build": "20261225.4",
@@ -1039,31 +1095,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-21T22:03:27.105Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-21"
-  },
-  {
-   "versao": "2.127.0",
-   "build": "20261221.2",
-   "canal": "estavel",
-   "data": "2026-12-21",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.127.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.127.0/Instalador-Paineis-e-Modulos-2.127.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.127.0/Instalador-Paineis-e-Modulos-2.127.0.zip.assinatura",
-   "sha256": "f1152827bdb5d93278c75d451b5df9d8ad0a779a50d1f07afd0d98d4a8623007",
-   "bytes": 154608446,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-21T21:17:02.857Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-21T22:03:44.808Z",
      "por": "ranieresilva2020"
     }
    ],
