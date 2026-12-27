@@ -3,6 +3,72 @@
  "atualizadoEm": "2026-12-27",
  "versoes": [
   {
+   "versao": "2.156.0",
+   "build": "20261227.3",
+   "canal": "homologacao",
+   "data": "2026-12-27",
+   "titulo": "Marca nova em todo o sistema, sino que avisa e modo TV",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.156.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.156.0/Instalador-Paineis-e-Modulos-2.156.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.156.0/Instalador-Paineis-e-Modulos-2.156.0.zip.assinatura",
+   "sha256": "69e6bde49e49160f2347867fca07792cafd7f963752a8a2792a816e616f5f544",
+   "bytes": 155412835,
+   "diferencas": [
+    {
+     "de": "2.155.1",
+     "sha256De": "ed7d73a6c5f8fc4752a53acea53fa1d725735c5b3079335e4cf2f05918a70027",
+     "arquivo": "Atualizacao-2.156.0-desde-2.155.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.156.0/Atualizacao-2.156.0-desde-2.155.1.icdif",
+     "sha256": "9733383d3db5ad222224031a4aa3d24821e1a1279256e7ee97e878d5fda47c3c",
+     "bytes": 10300271
+    },
+    {
+     "de": "2.155.0",
+     "sha256De": "875146d62ed2ec5947baa178edef38eb37b4804fbc39537ae33b6e00b92f2b93",
+     "arquivo": "Atualizacao-2.156.0-desde-2.155.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.156.0/Atualizacao-2.156.0-desde-2.155.0.icdif",
+     "sha256": "ee67ba6101601ba86f668f4b30a5536c6f8f20ca56db4a0db0bafff3c6a3bd61",
+     "bytes": 10313336
+    },
+    {
+     "de": "2.154.0",
+     "sha256De": "5349a7c6db47a4dc274ee4b2236705298200077f803e4132cc6d7d013c62fdaa",
+     "arquivo": "Atualizacao-2.156.0-desde-2.154.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.156.0/Atualizacao-2.156.0-desde-2.154.0.icdif",
+     "sha256": "d43d8772b4a4f2a63fc11dc8a9eba840b3e346a4189b9b78ecea17d1bd2d570a",
+     "bytes": 10398249
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "melhoria",
+     "area": "Impressos",
+     "texto": "Todos os impressos saem com a marca nova no alto da folha, ao lado do nome do hospital, e no rodapé. Manutenção, Patrimônio, Indicadores Financeiros, Metas, Licença, Planejamento e outras telas, que saíam sem cabeçalho, passaram a ter. Cartões de números que não saíam no papel agora saem."
+    },
+    {
+     "tipo": "novo",
+     "area": "Visão Geral",
+     "texto": "O sino da Visão Geral mostra se o sistema está funcionando. Número vermelho: algo parou. Número laranja: há alerta de indicador em aberto. Clique no sino para ver a lista."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Visão Geral",
+     "texto": "\"Modo parede\" virou \"Exibir na TV\": a tela cheia mostra só os números, grandes, para uma TV na parede. Atualiza sozinha, desce para mostrar o restante e volta ao começo. Para sair, use Esc ou o botão no alto."
+    },
+    {
+     "tipo": "correcao",
+     "area": "Marca do sistema",
+     "texto": "A marca nova vale em todas as telas e nos e-mails. Uma imagem antiga salva em Conexões ainda aparecia no alto da Central; essa opção saiu. O logotipo do hospital continua igual. O sistema também deixou de citar o nome do fornecedor do ERP."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-27T20:22:03.309Z"
+    }
+   ]
+  },
+  {
    "versao": "2.155.1",
    "build": "20261227.2",
    "canal": "homologacao",
@@ -1174,31 +1240,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-21T23:47:45.272Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-21"
-  },
-  {
-   "versao": "2.128.0",
-   "build": "20261221.4",
-   "canal": "estavel",
-   "data": "2026-12-21",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.128.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.128.0/Instalador-Paineis-e-Modulos-2.128.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.128.0/Instalador-Paineis-e-Modulos-2.128.0.zip.assinatura",
-   "sha256": "023f93f1b4111d1361b2347990692cff19a571cade720dbc8c2e20f00a9b9cc5",
-   "bytes": 155135196,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-21T22:27:35.227Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-21T23:47:26.748Z",
      "por": "ranieresilva2020"
     }
    ],
