@@ -3,6 +3,45 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.156.1",
+   "date": "2026-12-27",
+   "title": "Nome e marca do sistema fixos em todas as telas",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Marca do sistema",
+     "text": "O nome e a marca IntelligenceCore são os mesmos em todas as telas e não podem ser trocados. A única escolha é o logotipo do hospital, por filial, em Administração e Configuração, Identidade visual. O nome do hospital vem sempre do cadastro de filiais: saíram os campos que deixavam digitar o nome ou escolher outro logotipo na Fila, no Centro Cirúrgico, na Internação, na Farmácia e na Pesquisa.",
+     "demo": {
+      "antes": "Alguns módulos ainda guardavam um logotipo próprio ou um nome digitado, e a administração do sistema podia trocar o nome IntelligenceCore pelo do hospital.",
+      "agora": "Um lugar só para o logotipo do hospital, e o nome sempre igual ao do cadastro.",
+      "academia": "impl-conexoes",
+      "imagens": [
+       {
+        "arquivo": "impresso-marca.webp",
+        "legenda": "Nome do hospital à esquerda e marca do sistema à direita (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Visão Geral",
+     "text": "Em telas estreitas ou com zoom, a marca no alto da Central aparecia cortada.",
+     "demo": {
+      "antes": "A marca saía cortada nas laterais.",
+      "agora": "A marca aparece inteira em qualquer largura.",
+      "academia": "central-visao-geral",
+      "imagens": [
+       {
+        "arquivo": "visao-geral-cards.webp",
+        "legenda": "Cabeçalho da Central (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.156.0",
    "date": "2026-12-27",
    "title": "Marca nova em todo o sistema, sino que avisa e modo TV",
