@@ -723,6 +723,14 @@
    "versaoAlvo": "2.158.0"
   },
   {
+   "id": "modulos-independentes",
+   "titulo": "Módulos com instalação independente",
+   "descricao": "Os módulos de operação passam a ser instalados e atualizados separados dos painéis. Quem já usa continua com tudo funcionando, e nenhum dado é apagado.",
+   "area": "Plataforma",
+   "situacao": "em-desenvolvimento",
+   "versaoAlvo": "2.162.0"
+  },
+  {
    "id": "servidor-linux",
    "titulo": "Instalação em servidor Linux",
    "descricao": "O mesmo sistema, com instalador, serviços e atualização próprios para Linux. O Windows continua igual, e as duas instalações recebem as mesmas versões.",
