@@ -3,6 +3,62 @@
  "atualizadoEm": "2026-12-28",
  "versoes": [
   {
+   "versao": "2.158.0",
+   "build": "20261228.2",
+   "canal": "homologacao",
+   "data": "2026-12-28",
+   "titulo": "Telas mais limpas: a composição da informação abre em janela",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.158.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.158.0/Instalador-Paineis-e-Modulos-2.158.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.158.0/Instalador-Paineis-e-Modulos-2.158.0.zip.assinatura",
+   "sha256": "ebe7b017cb38337a3efd332627f70a7a51acb5e596860f4aa6b7389942c9ed45",
+   "bytes": 155426625,
+   "diferencas": [
+    {
+     "de": "2.157.0",
+     "sha256De": "1f3253523649ad62c2bb900533f93d01ccefb1f5976d038472a17859758d5cd5",
+     "arquivo": "Atualizacao-2.158.0-desde-2.157.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.158.0/Atualizacao-2.158.0-desde-2.157.0.icdif",
+     "sha256": "8d382d30276ae713ab1125f023351d02693205932b944f8e91a15d91ad62b0c1",
+     "bytes": 7129658
+    },
+    {
+     "de": "2.156.1",
+     "sha256De": "0be3f65bb0f3da980ed1732aa0c59a6d1dbf14cd76be8d2f5869e6577e48fc7a",
+     "arquivo": "Atualizacao-2.158.0-desde-2.156.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.158.0/Atualizacao-2.158.0-desde-2.156.1.icdif",
+     "sha256": "207f32a4d6a449bcd061a2bc5480d21420128e3c658c5bbe164db18f4b673a77",
+     "bytes": 8183546
+    },
+    {
+     "de": "2.156.0",
+     "sha256De": "69e6bde49e49160f2347867fca07792cafd7f963752a8a2792a816e616f5f544",
+     "arquivo": "Atualizacao-2.158.0-desde-2.156.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.158.0/Atualizacao-2.158.0-desde-2.156.0.icdif",
+     "sha256": "69bc32373a15979536af60b6d1c22585ad4df5646b799bb1a4a1815b8ad4f3be",
+     "bytes": 8711670
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "melhoria",
+     "area": "Todas as telas",
+     "texto": "Os textos que explicam de onde vem cada número ocupavam espaço em todas as telas. Agora ficam no link Composição da informação, ao lado do título do quadro. Um clique abre a janela com o critério, a fórmula e as tabelas de origem. Avisos e mensagens de erro continuam na tela, e a impressão sai como antes."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Alto das telas",
+     "texto": "A linha com versão, servidor e nome do banco saiu do alto das telas. Esses dados estão na mesma janela, no link embaixo do título. O nome do hospital continua à vista."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-28T18:07:11.581Z"
+    }
+   ]
+  },
+  {
    "versao": "2.157.0",
    "build": "20261228.1",
    "canal": "homologacao",
@@ -1341,31 +1397,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-22T03:49:43.492Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-22"
-  },
-  {
-   "versao": "2.129.0",
-   "build": "20261221.7",
-   "canal": "estavel",
-   "data": "2026-12-21",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.129.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.129.0/Instalador-Paineis-e-Modulos-2.129.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.129.0/Instalador-Paineis-e-Modulos-2.129.0.zip.assinatura",
-   "sha256": "69d82ea9bd9703393f48ea8e6858568622911a66d3300f7e238f7bb700d3e429",
-   "bytes": 153345942,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-22T01:59:37.459Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-22T03:49:17.708Z",
      "por": "ranieresilva2020"
     }
    ],
