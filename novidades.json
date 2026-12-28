@@ -3,6 +3,77 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.157.0",
+   "date": "2026-12-28",
+   "title": "Telas revisadas uma a uma",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Farmácia, Patrimônio e Visão Geral",
+     "text": "Os cartões da Farmácia tinham um desenho por cima do número. No Patrimônio, valores altos passavam da borda do cartão. Na Visão Geral, o seletor Faturamento e Recebimentos saía cortado. Os três foram corrigidos.",
+     "demo": {
+      "antes": "Números cobertos, cortados ou fora do cartão.",
+      "agora": "O valor inteiro aparece dentro do cartão.",
+      "academia": "patrimonio-painel",
+      "imagens": [
+       {
+        "arquivo": "patrimonio-cartoes.webp",
+        "legenda": "Valores inteiros nos cartões do Patrimônio (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Personalizar cartões",
+     "text": "Na Farmácia, na Internação e nas Requisições havia dois botões com o mesmo nome, e um deles ficava coberto pelo botão de ajuda. Agora os dois ficam no alto: Personalizar painel escolhe os indicadores; Personalizar cartões muda as cores e quantos cartões cabem por linha.",
+     "demo": {
+      "antes": "Botão repetido e coberto pela ajuda.",
+      "agora": "Dois botões no alto da tela, cada um com o seu nome.",
+      "academia": "farmacia-prescricao",
+      "imagens": [
+       {
+        "arquivo": "farmacia-cabecalho.webp",
+        "legenda": "Os dois botões no alto da Farmácia (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Padrão das telas",
+     "text": "Datas no formato dia/mês/ano e porcentagens com vírgula em todas as telas. Os botões principais usam a cor da marca. Textos e abas que quase não se liam ganharam contraste. O nome antigo que ainda aparecia no menu de módulos saiu.",
+     "demo": {
+      "antes": "Algumas telas mostravam 2026-12-28, 55.2% e textos claros em fundo claro.",
+      "agora": "28/12/2026, 55,2% e textos legíveis.",
+      "academia": "farmacia-prescricao",
+      "imagens": [
+       {
+        "arquivo": "farmacia-cabecalho.webp",
+        "legenda": "Cabeçalho e botões no padrão (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Planejamento",
+     "text": "Itens de versões já liberadas continuavam como Em homologação no Planejamento. A situação agora acompanha a versão liberada.",
+     "demo": {
+      "antes": "Entregas antigas ficavam em homologação para sempre.",
+      "agora": "O que já foi liberado aparece em Liberado.",
+      "academia": "central-visao-geral",
+      "imagens": [
+       {
+        "arquivo": "planejamento-publicado.webp",
+        "legenda": "Tela Planejamento (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.156.1",
    "date": "2026-12-27",
    "title": "Nome e marca do sistema fixos em todas as telas",
@@ -5596,7 +5667,7 @@
     },
     {
      "type": "correcao",
-     "area": "ConecteCore",
+     "area": "Administração do Sistema",
      "text": "Correção: o primeiro administrador criado na instalação passa a entrar na Central de Painéis e em Configurações."
     }
    ]
