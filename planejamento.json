@@ -715,6 +715,14 @@
    "versaoAlvo": "2.157.0"
   },
   {
+   "id": "composicao-janela",
+   "titulo": "Composição da informação em janela",
+   "descricao": "Critério, fórmula e tabelas de origem saem do corpo das telas e abrem em janela, pelo link de cada quadro. Avisos continuam na tela.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.158.0"
+  },
+  {
    "id": "servidor-linux",
    "titulo": "Instalação em servidor Linux",
    "descricao": "O mesmo sistema, com instalador, serviços e atualização próprios para Linux. O Windows continua igual, e as duas instalações recebem as mesmas versões.",
