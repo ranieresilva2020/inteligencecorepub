@@ -3,6 +3,72 @@
  "atualizadoEm": "2026-12-28",
  "versoes": [
   {
+   "versao": "2.157.0",
+   "build": "20261228.1",
+   "canal": "homologacao",
+   "data": "2026-12-28",
+   "titulo": "Telas revisadas uma a uma",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.157.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.157.0/Instalador-Paineis-e-Modulos-2.157.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.157.0/Instalador-Paineis-e-Modulos-2.157.0.zip.assinatura",
+   "sha256": "1f3253523649ad62c2bb900533f93d01ccefb1f5976d038472a17859758d5cd5",
+   "bytes": 155696295,
+   "diferencas": [
+    {
+     "de": "2.156.1",
+     "sha256De": "0be3f65bb0f3da980ed1732aa0c59a6d1dbf14cd76be8d2f5869e6577e48fc7a",
+     "arquivo": "Atualizacao-2.157.0-desde-2.156.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.157.0/Atualizacao-2.157.0-desde-2.156.1.icdif",
+     "sha256": "e963c18664fbce0e2cf3cf4f1b53289b7bab1cf6cab42a31a2a94dbbdf11db76",
+     "bytes": 8210656
+    },
+    {
+     "de": "2.156.0",
+     "sha256De": "69e6bde49e49160f2347867fca07792cafd7f963752a8a2792a816e616f5f544",
+     "arquivo": "Atualizacao-2.157.0-desde-2.156.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.157.0/Atualizacao-2.157.0-desde-2.156.0.icdif",
+     "sha256": "835ae05854fd7e91d01f3434717e15787312b1a376828ea5f3dd13abb4f37a5c",
+     "bytes": 8815977
+    },
+    {
+     "de": "2.155.1",
+     "sha256De": "ed7d73a6c5f8fc4752a53acea53fa1d725735c5b3079335e4cf2f05918a70027",
+     "arquivo": "Atualizacao-2.157.0-desde-2.155.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.157.0/Atualizacao-2.157.0-desde-2.155.1.icdif",
+     "sha256": "781af02c89450f77cc3eafe892aa46b28308d6c529177135dc6a6218ce7b0c00",
+     "bytes": 11140727
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "correcao",
+     "area": "Farmácia, Patrimônio e Visão Geral",
+     "texto": "Os cartões da Farmácia tinham um desenho por cima do número. No Patrimônio, valores altos passavam da borda do cartão. Na Visão Geral, o seletor Faturamento e Recebimentos saía cortado. Os três foram corrigidos."
+    },
+    {
+     "tipo": "melhoria",
+     "area": "Personalizar cartões",
+     "texto": "Na Farmácia, na Internação e nas Requisições havia dois botões com o mesmo nome, e um deles ficava coberto pelo botão de ajuda. Agora os dois ficam no alto: Personalizar painel escolhe os indicadores; Personalizar cartões muda as cores e quantos cartões cabem por linha."
+    },
+    {
+     "tipo": "correcao",
+     "area": "Padrão das telas",
+     "texto": "Datas no formato dia/mês/ano e porcentagens com vírgula em todas as telas. Os botões principais usam a cor da marca. Textos e abas que quase não se liam ganharam contraste. O nome antigo que ainda aparecia no menu de módulos saiu."
+    },
+    {
+     "tipo": "correcao",
+     "area": "Planejamento",
+     "texto": "Itens de versões já liberadas continuavam como Em homologação no Planejamento. A situação agora acompanha a versão liberada."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-28T13:30:28.296Z"
+    }
+   ]
+  },
+  {
    "versao": "2.156.1",
    "build": "20261227.4",
    "canal": "estavel",
@@ -1300,31 +1366,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-22T03:49:17.708Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-22"
-  },
-  {
-   "versao": "2.128.2",
-   "build": "20261221.6",
-   "canal": "estavel",
-   "data": "2026-12-21",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.128.2.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.128.2/Instalador-Paineis-e-Modulos-2.128.2.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.128.2/Instalador-Paineis-e-Modulos-2.128.2.zip.assinatura",
-   "sha256": "3dee67f97428ea21b6a26ffa2e0aee96e5881531366fbec99d53cb1382efd4a6",
-   "bytes": 154823835,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-21T23:20:03.544Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-22T03:51:22.999Z",
      "por": "ranieresilva2020"
     }
    ],
