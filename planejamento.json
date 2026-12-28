@@ -1,13 +1,13 @@
 {
  "aviso": "Previsões sujeitas a alteração. A ordem e as versões podem mudar conforme as prioridades do hospital e a validação de cada entrega.",
- "atualizadoEm": "2026-12-27",
+ "atualizadoEm": "2026-12-28",
  "itens": [
   {
    "id": "des-listas-procedimento",
    "titulo": "Listas de pacientes rápidas em hospitais grandes",
    "descricao": "Fila de espera, Centro Cirúrgico, Internação, Anestesia e Gestão de Contas abrem rápido com milhares de pacientes.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.146.0"
   },
   {
@@ -15,7 +15,7 @@
    "titulo": "Indicador lento não atrasa os demais",
    "descricao": "Um indicador que demora demais é tentado de novo depois, sem segurar a página inicial.",
    "area": "Visão Geral",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.146.0"
   },
   {
@@ -23,7 +23,7 @@
    "titulo": "Glosas: guias sem retorno com muitas contas",
    "descricao": "O quadro de guias sem retorno após 60 dias responde em poucos segundos, também em hospitais com muitas contas.",
    "area": "Faturamento",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.145.0"
   },
   {
@@ -87,7 +87,7 @@
    "titulo": "Pacotes de diferença",
    "descricao": "Atualizações menores, só com os arquivos que mudaram entre duas versões, em vez do pacote completo.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.142.0"
   },
   {
@@ -223,7 +223,7 @@
    "titulo": "Painel de custos: paciente × hospitalar",
    "descricao": "Custos em seções, com o custo do paciente (consumo) separado do custo hospitalar (estrutura), evolução mensal, produtos que mais pesam e despesas por tipo.",
    "area": "Indicadores",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.126.0"
   },
   {
@@ -231,7 +231,7 @@
    "titulo": "Patrimônio",
    "descricao": "Valor do imobilizado, depreciação, inventário, aquisições (conferência com as notas E4), baixas e transferências. Plano em docs/PLANO-PATRIMONIO-MANUTENCAO.md. Em serviço próprio, separado de Compras e Estoque.",
    "area": "Indicadores",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.128.0"
   },
   {
@@ -239,7 +239,7 @@
    "titulo": "Planejamento sempre atualizado",
    "descricao": "O Planejamento de versões passa a ser publicado como as Novidades: o que entra em planejamento ou em desenvolvimento aparece para o hospital sem esperar a próxima versão.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.127.0"
   },
   {
@@ -247,7 +247,7 @@
    "titulo": "Operador em todos os lançamentos",
    "descricao": "Quem lançou cada item do faturamento, buscado também no log de lançamentos e no consumo do paciente; aviso quando o ERP não registrou o operador.",
    "area": "Indicadores",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.126.0"
   },
   {
@@ -255,7 +255,7 @@
    "titulo": "Impressões A4 padronizadas",
    "descricao": "Todas as impressões em folha A4 com fundo branco, as mesmas fontes e tabelas, sem menus e botões no papel e sem páginas com espaço vazio.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.126.0"
   },
   {
@@ -263,7 +263,7 @@
    "titulo": "Manutenção",
    "descricao": "Painel de Manutenção em serviço próprio: solicitações em aberto, OS corretivas e preventivas, tempo de atendimento e de solução, reincidência, equipamento parado, custo (material e terceiros) e horas técnicas, com o detalhe de cada número.",
    "area": "Indicadores",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.127.0"
   },
   {
@@ -271,7 +271,7 @@
    "titulo": "Estoque e Compras separados",
    "descricao": "Cada painel no seu serviço: o código de estoque que ainda estava no serviço de Compras passa para o Estoque, e Manutenção e Patrimônio ganham serviços próprios.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.127.0"
   },
   {
@@ -279,7 +279,7 @@
    "titulo": "Ruptura de estoque (Compras)",
    "descricao": "Produtos em ruptura e em risco, com e sem pedido de compra aberto, e requisições não atendidas por falta. Fica no painel de Compras.",
    "area": "Indicadores",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.128.0"
   },
   {
@@ -287,7 +287,7 @@
    "titulo": "Acuracidade dos estoques",
    "descricao": "Resultado dos balanços (BL): acuracidade do mês, de cada mês e de cada balanço, divergência em valor (para mais e para menos) por setor e por produto. Fica no painel de Estoque.",
    "area": "Indicadores",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.128.1"
   },
   {
@@ -295,7 +295,7 @@
    "titulo": "Dias em ruptura e prescrições não atendidas",
    "descricao": "Quantos dias cada produto ficou sem saldo, pelo movimento diário do estoque, e as prescrições não atendidas por falta na dispensação.",
    "area": "Indicadores",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.141.0"
   },
   {
@@ -359,7 +359,7 @@
    "titulo": "Licença e versão na Administração",
    "descricao": "Plano, validade e módulos da licença em lugar visível, com instalação da chave nova para ampliar o plano.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.118.0"
   },
   {
@@ -367,7 +367,7 @@
    "titulo": "Mesmo cálculo em cartões, tabelas e detalhes",
    "descricao": "Cada número sai de uma única conta em todo o painel, com teste automático de conferência entre seções; na Visão Geral, a janela Detalhes confere a soma da tabela com o card.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.124.1"
   },
   {
@@ -375,7 +375,7 @@
    "titulo": "Repasse efetivo na rentabilidade",
    "descricao": "A margem usa o repasse gerado ao médico, já com glosa descontada e glosa recuperada; o que ainda não foi repassado aparece como previsto.",
    "area": "Faturamento",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.120.2"
   },
   {
@@ -391,7 +391,7 @@
    "titulo": "Modalidades de faturamento",
    "descricao": "O hospital escolhe as modalidades que usa (SUS ambulatorial, SUS internação, convênios e particular); telas, indicadores e consultas seguem a escolha.",
    "area": "Faturamento",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.121.0"
   },
   {
@@ -399,7 +399,7 @@
    "titulo": "Motor de sincronização de dados",
    "descricao": "Os dados usados pelos painéis passam a ser copiados do banco do hospital para o Core, só o que mudou, em horários de pouco uso; os painéis ficam mais rápidos e o servidor do hospital, mais leve.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.123.0"
   },
   {
@@ -407,7 +407,7 @@
    "titulo": "Tutoriais com telas reais e passo a passo",
    "descricao": "Demonstrações da Academy com telas do sistema (dados fictícios), destaque de botões e campos em cada passo, exemplo prático e resultado esperado; Novidades com antes e agora.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.124.0"
   },
   {
@@ -415,7 +415,7 @@
    "titulo": "Módulos novos chegam na atualização",
    "descricao": "A atualização instala os módulos novos da versão e libera o acesso aos administradores; chave de homologação para a máquina de testes. Na 2.128.2, Custos e Infraestrutura saem de Em breve no menu.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.128.1"
   },
   {
@@ -423,7 +423,7 @@
    "titulo": "Painéis lendo do Core: Internação",
    "descricao": "Giro do leito, Permanência, Horas-leito e Consolidado mensal podem ler a cópia dos dados no Core, para não pesar no banco do hospital. A troca exige sete dias de resultados iguais e a autorização do administrador.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.137.0"
   },
   {
@@ -431,7 +431,7 @@
    "titulo": "Painéis lendo do Core: Compras, Estoque, Financeiro e Faturamento",
    "descricao": "Nove grupos de telas desses painéis passam a poder ler do Core, com a mesma comparação diária.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.143.0"
   },
   {
@@ -439,7 +439,7 @@
    "titulo": "Painéis lendo do Core: Faturamento completo e Rentabilidade",
    "descricao": "Painel de faturamento, Glosas e Rentabilidade entram na comparação diária, e a prova passa por todas as abas do Financeiro e do Faturamento.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.147.0"
   },
   {
@@ -447,7 +447,7 @@
    "titulo": "Proteções em toda carga de dados",
    "descricao": "Trava de horário crítico, parada e continuação das cópias e recuo quando o banco do hospital está ocupado.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.148.0"
   },
   {
@@ -455,7 +455,7 @@
    "titulo": "Segunda carga no mesmo dia",
    "descricao": "Configurável por hospital: ligar ou desligar, horário, faixa segura e períodos críticos, com aviso de impacto. O hospital só amplia os períodos críticos; reduzir depende de liberação do fornecedor.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.149.0"
   },
   {
@@ -463,7 +463,7 @@
    "titulo": "Core rápido",
    "descricao": "A leitura do Core leva o mesmo tempo que a do banco do hospital, e um painel só troca de fonte se não ficar mais lento.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.150.0"
   },
   {
@@ -471,7 +471,7 @@
    "titulo": "Licença firme na partida do servidor",
    "descricao": "Reiniciar o servidor nunca faz o sistema recusar uma licença em dia, e uma parada por licença avisa o administrador.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.150.1"
   },
   {
@@ -479,7 +479,7 @@
    "titulo": "Cálculos sem espera no modo Mínimo",
    "descricao": "Com poucas conexões, os indicadores da Visão Geral não esperam mais um pelo outro.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.151.1"
   },
   {
@@ -495,7 +495,7 @@
    "titulo": "Cópia de todas as tabelas usadas",
    "descricao": "Todas as tabelas do ERP que o sistema consulta são copiadas para o Core, sem identificação do paciente.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.153.0"
   },
   {
@@ -503,7 +503,7 @@
    "titulo": "Registros por trás dos cards da Visão Geral",
    "descricao": "Entradas no estoque e contas a pagar e a receber vencidas passam a abrir a lista de registros que forma o valor do card.",
    "area": "Indicadores",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.124.2"
   },
   {
@@ -511,7 +511,7 @@
    "titulo": "Planejamento sempre cumprido",
    "descricao": "Nenhuma versão é gerada com item planejado vencido ou com algo adiado sem item no Planejamento.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.129.0"
   },
   {
@@ -519,7 +519,7 @@
    "titulo": "Usuário de banco só de leitura",
    "descricao": "Script para o hospital criar um usuário de banco só de leitura para os painéis, com escrita apenas nas tabelas que Fila, Centro Cirúrgico, Anestesia, Farmácia e Requisições gravam. O sistema avisa quando a conexão usa um superusuário.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.129.0"
   },
   {
@@ -527,7 +527,7 @@
    "titulo": "Bibliotecas atualizadas",
    "descricao": "Atualização das bibliotecas com falhas de segurança conhecidas em todos os serviços, conferida a cada versão.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.129.0"
   },
   {
@@ -535,7 +535,7 @@
    "titulo": "Testes automáticos a cada versão",
    "descricao": "Todos os testes rodam no repositório a cada mudança e nenhuma versão sai com teste falhando.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.129.0"
   },
   {
@@ -543,7 +543,7 @@
    "titulo": "Backup diário do sistema",
    "descricao": "Cópia diária do banco do sistema, conferida, com 14 dias de retenção e o estado na tela Conexões.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.129.0"
   },
   {
@@ -551,7 +551,7 @@
    "titulo": "Teste de restauração do backup do Core",
    "descricao": "Uma vez por semana, o sistema restaura a cópia diária num banco separado e compara com o original, tabela por tabela. O resultado aparece em Conexões.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.134.0"
   },
   {
@@ -559,7 +559,7 @@
    "titulo": "Serviços protegidos na rede",
    "descricao": "Os módulos são abertos pela Central e deixam de responder na rede do hospital; só a Central e a Pesquisa de Satisfação ficam acessíveis. Em redes públicas, a Central aceita apenas endereços internos.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.130.0"
   },
   {
@@ -567,7 +567,7 @@
    "titulo": "Senhas cifradas, fora dos arquivos",
    "descricao": "As senhas dos bancos e as chaves saem dos arquivos de configuração. A do banco do hospital fica só no Core, cifrada; as demais ficam cifradas pelo Windows e só abrem no servidor. Um kit de recuperação, com senha do administrador, permite abri-las em outro computador.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.131.0"
   },
   {
@@ -575,7 +575,7 @@
    "titulo": "Usuário de banco por serviço",
    "descricao": "Cada serviço passa a acessar o banco do hospital com permissão própria: só leitura para os painéis e escrita apenas nas tabelas de cada módulo que grava. O hospital liga com um script.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.141.0"
   },
   {
@@ -583,7 +583,7 @@
    "titulo": "Acesso seguro (HTTPS)",
    "descricao": "A Central passa a usar conexão cifrada, no mesmo endereço, com um certificado gerado na instalação que os computadores do hospital reconhecem como confiável. O administrador acompanha quem já está pronto e decide quando exigir.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.132.0"
   },
   {
@@ -591,7 +591,7 @@
    "titulo": "Endereço por nome",
    "descricao": "O sistema abre por um nome na rede do hospital, como intelligencecore.saude.br, sem IP nem porta. O administrador define o nome e prepara os computadores pela mesma página do certificado.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.152.1"
   },
   {
@@ -599,7 +599,7 @@
    "titulo": "Nova marca e tela de entrada",
    "descricao": "Novo logotipo em todas as telas e uma só tela de entrada para todos os módulos.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.153.0"
   },
   {
@@ -607,7 +607,7 @@
    "titulo": "Sessão com tempo de inatividade",
    "descricao": "A sessão dos painéis encerra após 12 horas sem uso. As TVs ficam de fora, e o administrador vê e encerra os aparelhos conectados.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.135.0"
   },
   {
@@ -615,7 +615,7 @@
    "titulo": "Cabeçalhos de proteção",
    "descricao": "As páginas recusam ser abertas dentro de outros sites e não enviam o endereço da tela para fora.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.138.0"
   },
   {
@@ -623,7 +623,7 @@
    "titulo": "Testes de invasão por versão",
    "descricao": "Todas as rotas do sistema são testadas sem login, com operador limitado, com pedidos forjados e com texto malicioso.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.140.0"
   },
   {
@@ -639,7 +639,7 @@
    "titulo": "Aviso quando um serviço para",
    "descricao": "Aviso por Telegram ou e-mail quando um serviço ou a sincronização para, e painel de saúde na Central.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.136.0"
   },
   {
@@ -647,7 +647,7 @@
    "titulo": "Teste de carga por versão",
    "descricao": "Toda versão passa por um teste com 50 pessoas usando o sistema ao mesmo tempo. Se as respostas ficarem lentas ou com erro, a versão não é liberada.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.138.0"
   },
   {
@@ -655,7 +655,7 @@
    "titulo": "Painel do fornecedor",
    "descricao": "O hospital gera um arquivo com versão, licença e saúde da instalação, e o fornecedor acompanha todos os hospitais numa tela só. Sem dados de paciente.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.139.0"
   },
   {
@@ -663,7 +663,7 @@
    "titulo": "Envio automático da situação",
    "descricao": "Com a autorização do hospital, a situação da instalação é enviada sozinha ao fornecedor, por e-mail e para uma página que reúne todos os hospitais.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.154.0"
   },
   {
@@ -671,7 +671,7 @@
    "titulo": "Proteção contra a troca do banco do hospital",
    "descricao": "Se a conexão passar a apontar para outro banco, a cópia para e o administrador confirma antes de continuar. Dados de dois bancos não se misturam.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.155.0"
   },
   {
@@ -679,7 +679,7 @@
    "titulo": "Limpeza automática de campos pessoais na cópia",
    "descricao": "O sistema confere as tabelas copiadas e apaga campos pessoais que não podem ficar no Core. Durante uma atualização, tabela nova espera a versão nova.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.155.1"
   },
   {
@@ -687,7 +687,7 @@
    "titulo": "Marca nova em telas, impressos e e-mails, sem opção de troca",
    "descricao": "A marca e o nome IntelligenceCore são fixos em todas as telas, impressos e e-mails. A única escolha é o logotipo do hospital, por filial. O nome do hospital vem do cadastro de filiais.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.156.1"
   },
   {
@@ -695,7 +695,7 @@
    "titulo": "Sino com a saúde do sistema e Exibir na TV",
    "descricao": "O sino da Visão Geral avisa quando algo para. Exibir na TV mostra só os números, em tela cheia.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.156.0"
   },
   {
@@ -703,7 +703,7 @@
    "titulo": "Base fictícia para testes e demonstração",
    "descricao": "Um hospital inventado, com 120 mil registros, para testar e demonstrar o sistema sem dados de pacientes.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.156.0"
   },
   {
@@ -727,7 +727,7 @@
    "titulo": "Proteção do código e da licença: primeiro serviço",
    "descricao": "O painel de Compras é entregue com o código protegido e a licença conferida em dois pontos. Primeiro na máquina de teste.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.142.0"
   },
   {
@@ -735,7 +735,7 @@
    "titulo": "Proteção do código: demais serviços",
    "descricao": "Os 20 serviços e o código comum são entregues com o código protegido, com o mesmo funcionamento.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.151.0"
   }
  ]
