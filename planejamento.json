@@ -707,6 +707,14 @@
    "versaoAlvo": "2.156.0"
   },
   {
+   "id": "revisao-visual",
+   "titulo": "Revisão visual de todas as telas",
+   "descricao": "As 52 telas foram abertas e conferidas uma a uma: números cortados, textos ilegíveis, datas e porcentagens fora do padrão, botões repetidos.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.157.0"
+  },
+  {
    "id": "servidor-linux",
    "titulo": "Instalação em servidor Linux",
    "descricao": "O mesmo sistema, com instalador, serviços e atualização próprios para Linux. O Windows continua igual, e as duas instalações recebem as mesmas versões.",
