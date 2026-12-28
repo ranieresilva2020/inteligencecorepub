@@ -3,6 +3,49 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.158.0",
+   "date": "2026-12-28",
+   "title": "Telas mais limpas: a composição da informação abre em janela",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Todas as telas",
+     "text": "Os textos que explicam de onde vem cada número ocupavam espaço em todas as telas. Agora ficam no link Composição da informação, ao lado do título do quadro. Um clique abre a janela com o critério, a fórmula e as tabelas de origem. Avisos e mensagens de erro continuam na tela, e a impressão sai como antes.",
+     "demo": {
+      "antes": "Parágrafos de critério, tabelas e memorial entre os números.",
+      "agora": "Só os números na tela; a explicação abre em janela, no quadro a que pertence.",
+      "academia": "pp-usar-paineis",
+      "imagens": [
+       {
+        "arquivo": "composicao-link.webp",
+        "legenda": "O link ao lado do título do quadro (dados fictícios)"
+       },
+       {
+        "arquivo": "composicao-janela.webp",
+        "legenda": "A composição da informação na janela (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "melhoria",
+     "area": "Alto das telas",
+     "text": "A linha com versão, servidor e nome do banco saiu do alto das telas. Esses dados estão na mesma janela, no link embaixo do título. O nome do hospital continua à vista.",
+     "demo": {
+      "antes": "Endereço do servidor e nome do banco sempre à mostra.",
+      "agora": "Nome do hospital no alto; dados técnicos na janela.",
+      "academia": "pp-usar-paineis",
+      "imagens": [
+       {
+        "arquivo": "composicao-link.webp",
+        "legenda": "O alto da tela com o nome do hospital e o link (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.157.0",
    "date": "2026-12-28",
    "title": "Telas revisadas uma a uma",
