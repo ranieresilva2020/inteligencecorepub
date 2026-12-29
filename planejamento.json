@@ -319,7 +319,7 @@
    "titulo": "Perguntas com ranking, filiais e metas",
    "descricao": "Perguntar quais convênios, setores ou fornecedores pesam mais, comparar filiais e listar os indicadores fora da meta.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.163.0"
   },
   {
@@ -719,7 +719,7 @@
    "titulo": "Revisão visual de todas as telas",
    "descricao": "As 52 telas foram abertas e conferidas uma a uma: números cortados, textos ilegíveis, datas e porcentagens fora do padrão, botões repetidos.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.157.0"
   },
   {
@@ -727,7 +727,7 @@
    "titulo": "Composição da informação em janela",
    "descricao": "Critério, fórmula e tabelas de origem saem do corpo das telas e abrem em janela, pelo link de cada quadro. Avisos continuam na tela.",
    "area": "Plataforma",
-   "situacao": "em-homologacao",
+   "situacao": "liberado",
    "versaoAlvo": "2.158.0"
   },
   {
