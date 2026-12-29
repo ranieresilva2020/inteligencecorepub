@@ -3,6 +3,62 @@
  "atualizadoEm": "2026-12-29",
  "versoes": [
   {
+   "versao": "2.160.0",
+   "build": "20261229.1",
+   "canal": "homologacao",
+   "data": "2026-12-29",
+   "titulo": "Relatórios do Centro Cirúrgico mais claros",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.160.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.160.0/Instalador-Paineis-e-Modulos-2.160.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.160.0/Instalador-Paineis-e-Modulos-2.160.0.zip.assinatura",
+   "sha256": "d1b35aefca47d04dffa4e18056a48d65af9f2daad28fdf6e49cc039e64576804",
+   "bytes": 154866774,
+   "diferencas": [
+    {
+     "de": "2.159.0",
+     "sha256De": "143a8919d271f67e9d2df2b6a5ec4b30c624389f53feed83e44f249a34a03a6e",
+     "arquivo": "Atualizacao-2.160.0-desde-2.159.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.160.0/Atualizacao-2.160.0-desde-2.159.0.icdif",
+     "sha256": "70e0ede3ed896b9d19f5b8d187952d3faade3d0e3078c54c8971831a0d2dcb69",
+     "bytes": 6366585
+    },
+    {
+     "de": "2.158.0",
+     "sha256De": "ebe7b017cb38337a3efd332627f70a7a51acb5e596860f4aa6b7389942c9ed45",
+     "arquivo": "Atualizacao-2.160.0-desde-2.158.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.160.0/Atualizacao-2.160.0-desde-2.158.0.icdif",
+     "sha256": "d986a74295469b7d2e36110edff69fbc8e35eef0ca0642d74286bf2c83ce1d47",
+     "bytes": 6502966
+    },
+    {
+     "de": "2.157.0",
+     "sha256De": "1f3253523649ad62c2bb900533f93d01ccefb1f5976d038472a17859758d5cd5",
+     "arquivo": "Atualizacao-2.160.0-desde-2.157.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.160.0/Atualizacao-2.160.0-desde-2.157.0.icdif",
+     "sha256": "58eef7de362a6f4216f992f58021eab99650b03bd2b36877b63c8f1360dbad50",
+     "bytes": 7533632
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "correcao",
+     "area": "Centro Cirúrgico",
+     "texto": "No gráfico Movimento por dia, todas as colunas saíam verdes e o cartão Cancelamentos por operador era empurrado para fora da tela. Agora cada coluna tem a cor da legenda e os dois cartões cabem lado a lado."
+    },
+    {
+     "tipo": "correcao",
+     "area": "Centro Cirúrgico",
+     "texto": "No Painel Centro Cirúrgico, o nome da sala aparecia colado na quantidade e os percentuais usavam ponto. Os nomes ganharam espaço, os percentuais usam vírgula e o cartão Critérios de leitura, que ficava vazio, foi para o link Composição da informação."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-29T05:47:25.721Z"
+    }
+   ]
+  },
+  {
    "versao": "2.159.0",
    "build": "20261228.3",
    "canal": "homologacao",
@@ -1403,31 +1459,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-22T11:56:07.761Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-22"
-  },
-  {
-   "versao": "2.131.0",
-   "build": "20261222.2",
-   "canal": "estavel",
-   "data": "2026-12-22",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.131.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.131.0/Instalador-Paineis-e-Modulos-2.131.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.131.0/Instalador-Paineis-e-Modulos-2.131.0.zip.assinatura",
-   "sha256": "df12fc4ddb74681cabff217f79f117fa9e84ea1dc1f255ecf948f4aa8463d6ee",
-   "bytes": 153866426,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-22T03:48:23.009Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-22T11:55:42.675Z",
      "por": "ranieresilva2020"
     }
    ],
