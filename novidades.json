@@ -3,6 +3,61 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.163.0",
+   "date": "2026-12-29",
+   "title": "Perguntas com ranking, comparação entre filiais e metas",
+   "items": [
+    {
+     "type": "evolucao",
+     "area": "Pergunte ao IC",
+     "text": "Agora dá para perguntar \"quais convênios têm mais glosas?\", \"quais setores consomem mais materiais?\" ou \"qual fornecedor mais atrasa?\". A resposta vem em ordem, com os valores e o caminho para o painel completo.",
+     "demo": {
+      "antes": "O Pergunte ao IC respondia só com o total do indicador; para ver quem pesava mais, era preciso abrir o painel.",
+      "agora": "A lista sai na própria resposta, com a mesma conta do painel da área.",
+      "academia": "central-pergunte",
+      "imagens": [
+       {
+        "arquivo": "pergunte-ranking.webp",
+        "legenda": "Quais convênios têm mais glosas"
+       }
+      ]
+     }
+    },
+    {
+     "type": "novo",
+     "area": "Pergunte ao IC",
+     "text": "Pergunte \"compare a ocupação das filiais\" ou \"como está o desempenho das filiais?\" e veja as unidades lado a lado. Também dá para citar a unidade: \"qual a ocupação do Hospital Norte?\".",
+     "demo": {
+      "antes": "A pergunta respondia sempre pelo conjunto das filiais.",
+      "agora": "Cada filial liberada para o operador aparece com o seu valor.",
+      "academia": "central-pergunte",
+      "imagens": [
+       {
+        "arquivo": "pergunte-filiais.webp",
+        "legenda": "Ocupação comparada entre filiais"
+       }
+      ]
+     }
+    },
+    {
+     "type": "novo",
+     "area": "Pergunte ao IC",
+     "text": "\"Quais indicadores estão fora da meta?\" lista do maior desvio para o menor, com o valor e a meta de cada um.",
+     "demo": {
+      "antes": "Era preciso abrir a tela de Metas e comparar um a um.",
+      "agora": "A resposta traz só o que está fora da meta.",
+      "academia": "central-pergunte",
+      "imagens": [
+       {
+        "arquivo": "pergunte-metas.webp",
+        "legenda": "Indicadores fora da meta"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.162.1",
    "date": "2026-12-29",
    "title": "Instalar de novo depois de uma desinstalação",
