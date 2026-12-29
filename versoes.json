@@ -56,7 +56,17 @@
      "canal": "homologacao",
      "em": "2026-12-29T11:54:20.696Z"
     }
-   ]
+   ],
+   "produtos": {
+    "intelligencecore": {
+     "arquivo": "Instalador-IntelligenceCore-2.162.0.zip",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.0/Instalador-IntelligenceCore-2.162.0.zip",
+     "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.0/Instalador-IntelligenceCore-2.162.0.zip.assinatura",
+     "sha256": "3b1e1f57000506f2efb8fe63b47849c16ab008dc2cd28cd3d93cf6f13531ae05",
+     "bytes": 136621585,
+     "diferencas": []
+    }
+   }
   },
   {
    "versao": "2.161.0",
