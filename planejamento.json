@@ -315,6 +315,14 @@
    "versaoAlvo": "2.111.0"
   },
   {
+   "id": "ind-perguntas-ranking",
+   "titulo": "Perguntas com ranking, filiais e metas",
+   "descricao": "Perguntar quais convênios, setores ou fornecedores pesam mais, comparar filiais e listar os indicadores fora da meta.",
+   "area": "Plataforma",
+   "situacao": "em-homologacao",
+   "versaoAlvo": "2.163.0"
+  },
+  {
    "id": "diag-fontes-confiavel",
    "titulo": "Diagnóstico de fontes confiável",
    "descricao": "O diagnóstico confirma por contagem limitada as tabelas cuja estimativa do banco está zerada, para decidir o escopo das próximas versões com dados reais.",
