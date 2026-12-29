@@ -3,6 +3,67 @@
  "atualizadoEm": "2026-12-29",
  "versoes": [
   {
+   "versao": "2.163.0",
+   "build": "20261229.5",
+   "canal": "homologacao",
+   "data": "2026-12-29",
+   "titulo": "Perguntas com ranking, comparação entre filiais e metas",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.163.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.163.0/Instalador-Paineis-e-Modulos-2.163.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.163.0/Instalador-Paineis-e-Modulos-2.163.0.zip.assinatura",
+   "sha256": "9f03a13513b06d556f9758f2fd255f8fc7dd3b9a561323e3643f4479a7545f1c",
+   "bytes": 155346234,
+   "diferencas": [
+    {
+     "de": "2.162.1",
+     "sha256De": "df6ce3717c11cc0fead65f2b4eae9fe5f79f5a9d65dd39ca52ab0c66a6de1dc1",
+     "arquivo": "Atualizacao-2.163.0-desde-2.162.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.163.0/Atualizacao-2.163.0-desde-2.162.1.icdif",
+     "sha256": "e98d6f295295ff7bd3a424b288568c58dff56e4a58e63ce1b8ad695c0cbd3ada",
+     "bytes": 5504570
+    },
+    {
+     "de": "2.162.0",
+     "sha256De": "4fde5a68f5bc30b658d9c60837f6211efb23657967633276d1649678859e58ae",
+     "arquivo": "Atualizacao-2.163.0-desde-2.162.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.163.0/Atualizacao-2.163.0-desde-2.162.0.icdif",
+     "sha256": "89c1be75c80d56f33cd52a5c25ae1261a5ea89f96c8970e451e3f0bd35533832",
+     "bytes": 5558385
+    },
+    {
+     "de": "2.161.0",
+     "sha256De": "8b36f7e0e59e88e79b5e8bae88e81094f77dd81088401635429f3f5b69c017a3",
+     "arquivo": "Atualizacao-2.163.0-desde-2.161.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.163.0/Atualizacao-2.163.0-desde-2.161.0.icdif",
+     "sha256": "598265988ff153f18e2c2a03f0232a8558325a04b16d96e9aa263cc97ec91507",
+     "bytes": 6614474
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "evolucao",
+     "area": "Pergunte ao IC",
+     "texto": "Agora dá para perguntar \"quais convênios têm mais glosas?\", \"quais setores consomem mais materiais?\" ou \"qual fornecedor mais atrasa?\". A resposta vem em ordem, com os valores e o caminho para o painel completo."
+    },
+    {
+     "tipo": "novo",
+     "area": "Pergunte ao IC",
+     "texto": "Pergunte \"compare a ocupação das filiais\" ou \"como está o desempenho das filiais?\" e veja as unidades lado a lado. Também dá para citar a unidade: \"qual a ocupação do Hospital Norte?\"."
+    },
+    {
+     "tipo": "novo",
+     "area": "Pergunte ao IC",
+     "texto": "\"Quais indicadores estão fora da meta?\" lista do maior desvio para o menor, com o valor e a meta de cada um."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-29T20:54:32.496Z"
+    }
+   ]
+  },
+  {
    "versao": "2.162.1",
    "build": "20261229.4",
    "canal": "homologacao",
@@ -1540,31 +1601,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-28T11:54:00.818Z",
-     "por": "rns"
-    }
-   ],
-   "promovidaEm": "2026-12-28"
-  },
-  {
-   "versao": "2.138.0",
-   "build": "20261222.9",
-   "canal": "estavel",
-   "data": "2026-12-22",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.138.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.138.0/Instalador-Paineis-e-Modulos-2.138.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.138.0/Instalador-Paineis-e-Modulos-2.138.0.zip.assinatura",
-   "sha256": "3337924032ae0ccfa2c1979d6a688cb4a1bf1a09dae04599dc18cf7bffa94ade",
-   "bytes": 153971082,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-22T09:39:29.375Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-28T11:54:00.816Z",
      "por": "rns"
     }
    ],
