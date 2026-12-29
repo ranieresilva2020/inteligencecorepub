@@ -3,6 +3,45 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.160.0",
+   "date": "2026-12-29",
+   "title": "Relatórios do Centro Cirúrgico mais claros",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Centro Cirúrgico",
+     "text": "No gráfico Movimento por dia, todas as colunas saíam verdes e o cartão Cancelamentos por operador era empurrado para fora da tela. Agora cada coluna tem a cor da legenda e os dois cartões cabem lado a lado.",
+     "demo": {
+      "antes": "Agendadas, realizadas e canceladas com a mesma cor.",
+      "agora": "Azul, verde e vermelho, como na legenda.",
+      "academia": "cirurgico-relatorios",
+      "imagens": [
+       {
+        "arquivo": "cirurgico-movimento.webp",
+        "legenda": "Movimento por dia no Centro Cirúrgico (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Centro Cirúrgico",
+     "text": "No Painel Centro Cirúrgico, o nome da sala aparecia colado na quantidade e os percentuais usavam ponto. Os nomes ganharam espaço, os percentuais usam vírgula e o cartão Critérios de leitura, que ficava vazio, foi para o link Composição da informação.",
+     "demo": {
+      "antes": "SALA 164 agendadas; 68.7%.",
+      "agora": "SALA 1, 64 agendadas; 68,7%.",
+      "academia": "cirurgico-relatorios",
+      "imagens": [
+       {
+        "arquivo": "cirurgico-salas.webp",
+        "legenda": "Produção e capacidade por sala (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.159.0",
    "date": "2026-12-28",
    "title": "Financeiro sem segunda senha",
