@@ -728,7 +728,7 @@
    "descricao": "Os módulos de operação passam a ser instalados e atualizados separados dos painéis. Quem já usa continua com tudo funcionando, e nenhum dado é apagado.",
    "area": "Plataforma",
    "situacao": "em-desenvolvimento",
-   "versaoAlvo": "2.162.0"
+   "versaoAlvo": "2.165.0"
   },
   {
    "id": "servidor-linux",
