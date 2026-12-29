@@ -1,7 +1,63 @@
 {
  "produto": "IntelligenceCore",
- "atualizadoEm": "2026-12-28",
+ "atualizadoEm": "2026-12-29",
  "versoes": [
+  {
+   "versao": "2.159.0",
+   "build": "20261228.3",
+   "canal": "homologacao",
+   "data": "2026-12-28",
+   "titulo": "Financeiro sem segunda senha",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.159.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.159.0/Instalador-Paineis-e-Modulos-2.159.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.159.0/Instalador-Paineis-e-Modulos-2.159.0.zip.assinatura",
+   "sha256": "143a8919d271f67e9d2df2b6a5ec4b30c624389f53feed83e44f249a34a03a6e",
+   "bytes": 154831576,
+   "diferencas": [
+    {
+     "de": "2.158.0",
+     "sha256De": "ebe7b017cb38337a3efd332627f70a7a51acb5e596860f4aa6b7389942c9ed45",
+     "arquivo": "Atualizacao-2.159.0-desde-2.158.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.159.0/Atualizacao-2.159.0-desde-2.158.0.icdif",
+     "sha256": "27957e0d7772246e636a1035185a3f3febf629e78d0bf05e966a773ae665c489",
+     "bytes": 5398142
+    },
+    {
+     "de": "2.157.0",
+     "sha256De": "1f3253523649ad62c2bb900533f93d01ccefb1f5976d038472a17859758d5cd5",
+     "arquivo": "Atualizacao-2.159.0-desde-2.157.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.159.0/Atualizacao-2.159.0-desde-2.157.0.icdif",
+     "sha256": "66bcb598863efa8f751aa425ce2065f493cdc33138786bec24337a98043a71f0",
+     "bytes": 6599051
+    },
+    {
+     "de": "2.156.1",
+     "sha256De": "0be3f65bb0f3da980ed1732aa0c59a6d1dbf14cd76be8d2f5869e6577e48fc7a",
+     "arquivo": "Atualizacao-2.159.0-desde-2.156.1.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.159.0/Atualizacao-2.159.0-desde-2.156.1.icdif",
+     "sha256": "77b48add6d847b2695ed901cc5bba1e37bc5635a3842ecfd743406a32f0583aa",
+     "bytes": 7652034
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "melhoria",
+     "area": "Financeiro",
+     "texto": "A tela de lançamentos do Financeiro pedia usuário e senha de novo, mesmo para quem já tinha entrado no sistema. Agora ela abre direto, com o seu usuário e a mesma permissão de antes. As datas aparecem no formato dia/mês/ano, e as barras do gráfico voltaram a aparecer."
+    },
+    {
+     "tipo": "correcao",
+     "area": "Tesouraria",
+     "texto": "Em janelas estreitas, valores altos quebravam em duas linhas, com os centavos embaixo. Agora o tamanho da letra acompanha o cartão."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-29T04:59:24.355Z"
+    }
+   ]
+  },
   {
    "versao": "2.158.0",
    "build": "20261228.2",
@@ -1372,31 +1428,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-22T11:55:42.675Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-22"
-  },
-  {
-   "versao": "2.130.0",
-   "build": "20261222.1",
-   "canal": "estavel",
-   "data": "2026-12-22",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.130.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.130.0/Instalador-Paineis-e-Modulos-2.130.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.130.0/Instalador-Paineis-e-Modulos-2.130.0.zip.assinatura",
-   "sha256": "22a41440621dce3e55a05b2d9840a0b5994cfa98cfd1bc72b15ac147c602b838",
-   "bytes": 154321587,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-22T02:49:55.460Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-22T03:49:43.492Z",
      "por": "ranieresilva2020"
     }
    ],
