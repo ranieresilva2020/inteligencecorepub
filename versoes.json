@@ -3,6 +3,62 @@
  "atualizadoEm": "2026-12-29",
  "versoes": [
   {
+   "versao": "2.162.0",
+   "build": "20261229.3",
+   "canal": "homologacao",
+   "data": "2026-12-29",
+   "titulo": "Instalador do IntelligenceCore, só com painéis e indicadores",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.162.0.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.0/Instalador-Paineis-e-Modulos-2.162.0.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.0/Instalador-Paineis-e-Modulos-2.162.0.zip.assinatura",
+   "sha256": "4fde5a68f5bc30b658d9c60837f6211efb23657967633276d1649678859e58ae",
+   "bytes": 155826963,
+   "diferencas": [
+    {
+     "de": "2.161.0",
+     "sha256De": "8b36f7e0e59e88e79b5e8bae88e81094f77dd81088401635429f3f5b69c017a3",
+     "arquivo": "Atualizacao-2.162.0-desde-2.161.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.0/Atualizacao-2.162.0-desde-2.161.0.icdif",
+     "sha256": "58a29a94373246be81cbf03772df77221199f61fed7a7563c43f353e734cb353",
+     "bytes": 7021691
+    },
+    {
+     "de": "2.160.0",
+     "sha256De": "d1b35aefca47d04dffa4e18056a48d65af9f2daad28fdf6e49cc039e64576804",
+     "arquivo": "Atualizacao-2.162.0-desde-2.160.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.0/Atualizacao-2.162.0-desde-2.160.0.icdif",
+     "sha256": "f8f3d9bf1dd63d12f7261813c975d8fbcc3316a48b270b4d3158765ff2770277",
+     "bytes": 7319503
+    },
+    {
+     "de": "2.159.0",
+     "sha256De": "143a8919d271f67e9d2df2b6a5ec4b30c624389f53feed83e44f249a34a03a6e",
+     "arquivo": "Atualizacao-2.162.0-desde-2.159.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.0/Atualizacao-2.162.0-desde-2.159.0.icdif",
+     "sha256": "fc841d4749028d62d734d5855190e775cb5a93fc8189a50d59e0abbaa2f02ab4",
+     "bytes": 8468467
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "novo",
+     "area": "Instalação",
+     "texto": "O IntelligenceCore passou a ter um instalador próprio, só com os painéis, os indicadores e a administração do sistema. Quem já usa os módulos operacionais continua recebendo o pacote completo, e nada é desligado. Um pacote não entra por engano sobre a instalação do outro."
+    },
+    {
+     "tipo": "correcao",
+     "area": "Aplicações",
+     "texto": "A janela Aplicações não mostra mais um botão Imprimir ao lado da busca, e a categoria com um item só passou a dizer \"1 painel\"."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-29T11:54:20.696Z"
+    }
+   ]
+  },
+  {
    "versao": "2.161.0",
    "build": "20261229.2",
    "canal": "homologacao",
@@ -1454,31 +1510,6 @@
     {
      "canal": "estavel",
      "em": "2026-12-22T11:56:53.155Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-22"
-  },
-  {
-   "versao": "2.133.0",
-   "build": "20261222.4",
-   "canal": "estavel",
-   "data": "2026-12-22",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.133.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.133.0/Instalador-Paineis-e-Modulos-2.133.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.133.0/Instalador-Paineis-e-Modulos-2.133.0.zip.assinatura",
-   "sha256": "a2a436ef78ac7105e20bd4a8ed7650e1ea2e922b17e7c9afe3ec8a75d0830ba0",
-   "bytes": 153526824,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-22T05:24:03.246Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-22T11:56:24.058Z",
      "por": "ranieresilva2020"
     }
    ],
