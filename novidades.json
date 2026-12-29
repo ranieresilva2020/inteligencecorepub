@@ -3,6 +3,45 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.159.0",
+   "date": "2026-12-28",
+   "title": "Financeiro sem segunda senha",
+   "items": [
+    {
+     "type": "melhoria",
+     "area": "Financeiro",
+     "text": "A tela de lançamentos do Financeiro pedia usuário e senha de novo, mesmo para quem já tinha entrado no sistema. Agora ela abre direto, com o seu usuário e a mesma permissão de antes. As datas aparecem no formato dia/mês/ano, e as barras do gráfico voltaram a aparecer.",
+     "demo": {
+      "antes": "Segundo login dentro da tela, que falhava quando a Anestesia estava parada.",
+      "agora": "Entra uma vez no sistema e abre os lançamentos.",
+      "academia": "financeiro-modulo",
+      "imagens": [
+       {
+        "arquivo": "lancamentos-financeiro.webp",
+        "legenda": "Lançamentos do Financeiro (dados fictícios)"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Tesouraria",
+     "text": "Em janelas estreitas, valores altos quebravam em duas linhas, com os centavos embaixo. Agora o tamanho da letra acompanha o cartão.",
+     "demo": {
+      "antes": "R$ 527.378, em uma linha e 00 na outra.",
+      "agora": "O valor inteiro em uma linha só.",
+      "academia": "financeiro-tesouraria",
+      "imagens": [
+       {
+        "arquivo": "tesouraria-cartoes.webp",
+        "legenda": "Cartões da Tesouraria (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.158.0",
    "date": "2026-12-28",
    "title": "Telas mais limpas: a composição da informação abre em janela",
