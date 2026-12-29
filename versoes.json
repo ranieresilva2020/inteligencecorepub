@@ -3,6 +3,57 @@
  "atualizadoEm": "2026-12-29",
  "versoes": [
   {
+   "versao": "2.162.1",
+   "build": "20261229.4",
+   "canal": "homologacao",
+   "data": "2026-12-29",
+   "titulo": "Instalar de novo depois de uma desinstalação",
+   "arquivo": "Instalador-Paineis-e-Modulos-2.162.1.zip",
+   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.1/Instalador-Paineis-e-Modulos-2.162.1.zip",
+   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.1/Instalador-Paineis-e-Modulos-2.162.1.zip.assinatura",
+   "sha256": "df6ce3717c11cc0fead65f2b4eae9fe5f79f5a9d65dd39ca52ab0c66a6de1dc1",
+   "bytes": 155129199,
+   "diferencas": [
+    {
+     "de": "2.162.0",
+     "sha256De": "4fde5a68f5bc30b658d9c60837f6211efb23657967633276d1649678859e58ae",
+     "arquivo": "Atualizacao-2.162.1-desde-2.162.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.1/Atualizacao-2.162.1-desde-2.162.0.icdif",
+     "sha256": "ea414420033d6cc70ae5f16ba35fb498134cbded393d30c52316a37f1984dbb3",
+     "bytes": 5237369
+    },
+    {
+     "de": "2.161.0",
+     "sha256De": "8b36f7e0e59e88e79b5e8bae88e81094f77dd81088401635429f3f5b69c017a3",
+     "arquivo": "Atualizacao-2.162.1-desde-2.161.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.1/Atualizacao-2.162.1-desde-2.161.0.icdif",
+     "sha256": "3f6fddfd163738bc94cd1bc141e17f337d24a59d2b244ddcc4458cea7d7040d9",
+     "bytes": 6338613
+    },
+    {
+     "de": "2.160.0",
+     "sha256De": "d1b35aefca47d04dffa4e18056a48d65af9f2daad28fdf6e49cc039e64576804",
+     "arquivo": "Atualizacao-2.162.1-desde-2.160.0.icdif",
+     "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.162.1/Atualizacao-2.162.1-desde-2.160.0.icdif",
+     "sha256": "59dfc08f045b2e3813f9541a2dc5acc68be145bc48a4c6b2bf7231f28ce8ce92",
+     "bytes": 6633445
+    }
+   ],
+   "novidades": [
+    {
+     "tipo": "correcao",
+     "area": "Instalação",
+     "texto": "Quem desinstalava o sistema e mantinha no computador os dados de outros sistemas não conseguia instalar de novo: a instalação parava no primeiro componente. Agora ela segue até o fim, sem tocar nos dados dos outros sistemas."
+    }
+   ],
+   "historicoCanal": [
+    {
+     "canal": "homologacao",
+     "em": "2026-12-29T18:54:01.826Z"
+    }
+   ]
+  },
+  {
    "versao": "2.162.0",
    "build": "20261229.3",
    "canal": "homologacao",
@@ -1499,31 +1550,6 @@
     }
    ],
    "promovidaEm": "2026-12-28"
-  },
-  {
-   "versao": "2.134.0",
-   "build": "20261222.5",
-   "canal": "estavel",
-   "data": "2026-12-22",
-   "titulo": "",
-   "arquivo": "Instalador-Paineis-e-Modulos-2.134.0.zip",
-   "url": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.134.0/Instalador-Paineis-e-Modulos-2.134.0.zip",
-   "assinaturaUrl": "https://github.com/ranieresilva2020/inteligencecorepub/releases/download/v2.134.0/Instalador-Paineis-e-Modulos-2.134.0.zip.assinatura",
-   "sha256": "7e3f570d4cf4490bbf6d5114b8a107fdcbeb7e8b15c5547a5435275128d36d09",
-   "bytes": 153760044,
-   "novidades": [],
-   "historicoCanal": [
-    {
-     "canal": "homologacao",
-     "em": "2026-12-22T06:09:16.941Z"
-    },
-    {
-     "canal": "estavel",
-     "em": "2026-12-22T11:56:53.155Z",
-     "por": "ranieresilva2020"
-    }
-   ],
-   "promovidaEm": "2026-12-22"
   }
  ]
 }
