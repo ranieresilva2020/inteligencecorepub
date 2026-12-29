@@ -3,6 +3,29 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.162.1",
+   "date": "2026-12-29",
+   "title": "Instalar de novo depois de uma desinstalação",
+   "items": [
+    {
+     "type": "correcao",
+     "area": "Instalação",
+     "text": "Quem desinstalava o sistema e mantinha no computador os dados de outros sistemas não conseguia instalar de novo: a instalação parava no primeiro componente. Agora ela segue até o fim, sem tocar nos dados dos outros sistemas.",
+     "demo": {
+      "antes": "A instalação parava no primeiro componente e os demais ficavam pendentes.",
+      "agora": "A instalação segue até o fim, e os dados dos outros sistemas ficam como estão.",
+      "academia": "impl-arquitetura",
+      "imagens": [
+       {
+        "arquivo": "edicao-core-instalador.webp",
+        "legenda": "Componentes do IntelligenceCore no instalador"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.162.0",
    "date": "2026-12-29",
    "title": "Instalador do IntelligenceCore, só com painéis e indicadores",
