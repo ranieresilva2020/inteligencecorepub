@@ -3,6 +3,45 @@
  "regra": "Novidades e Evoluções: somente o que foi publicado por um desenvolvedor autorizado, em linguagem funcional. Gerado a partir do registro privado; não editar à mão.",
  "releases": [
   {
+   "version": "2.162.0",
+   "date": "2026-12-29",
+   "title": "Instalador do IntelligenceCore, só com painéis e indicadores",
+   "items": [
+    {
+     "type": "novo",
+     "area": "Instalação",
+     "text": "O IntelligenceCore passou a ter um instalador próprio, só com os painéis, os indicadores e a administração do sistema. Quem já usa os módulos operacionais continua recebendo o pacote completo, e nada é desligado. Um pacote não entra por engano sobre a instalação do outro.",
+     "demo": {
+      "antes": "Um pacote só, com painéis e módulos, e a escolha do tipo de instalação.",
+      "agora": "Pacote do IntelligenceCore com 15 componentes, sem escolha de tipo.",
+      "academia": "impl-arquitetura",
+      "imagens": [
+       {
+        "arquivo": "edicao-core-instalador.webp",
+        "legenda": "Componentes do IntelligenceCore no instalador"
+       }
+      ]
+     }
+    },
+    {
+     "type": "correcao",
+     "area": "Aplicações",
+     "text": "A janela Aplicações não mostra mais um botão Imprimir ao lado da busca, e a categoria com um item só passou a dizer \"1 painel\".",
+     "demo": {
+      "antes": "Botão Imprimir sem função na lista de aplicações.",
+      "agora": "Só a busca e as categorias.",
+      "academia": "pp-primeiro-acesso",
+      "imagens": [
+       {
+        "arquivo": "edicao-core-aplicacoes.webp",
+        "legenda": "Aplicações do IntelligenceCore (dados fictícios)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "version": "2.161.0",
    "date": "2026-12-29",
    "title": "Painel Centro Cirúrgico e senhas independentes dos módulos",
